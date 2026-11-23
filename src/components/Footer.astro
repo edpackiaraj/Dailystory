@@ -22,7 +22,7 @@ const isHi = currentLang === 'hi';
       
       <!-- Brand & Mission Column -->
       <div class="lg:col-span-2 space-y-4">
-        <a href={`/${currentLang}/`} class="inline-flex items-center gap-3">
+        <a href={currentLang === 'en' ? '/en/collections/' : `/${currentLang}/`} class="inline-flex items-center gap-3">
           <div class="w-10 h-10 rounded-2xl bg-[#D97706] flex items-center justify-center text-white font-bold shadow-md">
             🦉
           </div>
@@ -65,8 +65,8 @@ const isHi = currentLang === 'hi';
           {t.stories}
         </h3>
         <ul class="space-y-2.5 text-xs sm:text-sm">
-          <li><a href={`/${currentLang}/`} class="hover:text-[#D97706] transition-colors">{t.storyOfTheDay}</a></li>
-          <li><a href={`/${currentLang}/collections/`} class="hover:text-[#D97706] transition-colors">{t.collections}</a></li>
+          {currentLang !== 'en' && <li><a href={`/${currentLang}/`} class="hover:text-[#D97706] transition-colors">{t.storyOfTheDay}</a></li>}
+          <li><a href={`/${currentLang}/collections/`} class="hover:text-[#D97706] transition-colors">{currentLang === 'en' ? 'Categories' : t.collections}</a></li>
           <li><a href={`/${currentLang}/search/`} class="hover:text-[#D97706] transition-colors">{t.search}</a></li>
           <li><a href={`/${currentLang}/favorites/`} class="hover:text-[#D97706] transition-colors">⭐ {t.favourites}</a></li>
           <li><a href={`/${currentLang}/search/?length=short`} class="hover:text-[#D97706] transition-colors">{t.shortStoriesUnder3Min}</a></li>

@@ -25,6 +25,11 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const currentLang = lang || 'en';
+
+if (currentLang === 'en') {
+  return Astro.redirect('/en/collections/', 301);
+}
+
 const t = getT(currentLang);
 const currentLangObj = getLanguageMeta(currentLang);
 

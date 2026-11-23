@@ -166,9 +166,11 @@ if (view === 'search') {
   pageDesc = "Your saved storybook collection for offline reading.";
 } else if (view === 'collections') {
   pageTitle = currentLang === 'ta'
-    ? `13 பாரம்பரியக் கதைத் தொகுப்புகள் (பஞ்சதந்திரம், தெனாலிராமன், விக்கிரமாதித்தன்) — ${brandConfig.name}`
-    : `13 Classic Folklore Collections (Panchatantra, Aesop, Akbar–Birbal) — ${brandConfig.name}`;
-  pageDesc = "Explore all timeless cultural folklore collections on Daily Tale.";
+    ? `15 பாரம்பரியக் கதைத் தொகுப்புகள் (பஞ்சதந்திரம், தெனாலிராமன், விக்கிரமாதித்தன்) — ${brandConfig.name}`
+    : `15 Classic Folklore Collections & Categories (Akbar–Birbal, Panchatantra, Science, Debates) — ${brandConfig.name}`;
+  pageDesc = currentLang === 'ta'
+    ? "பஞ்சதந்திரம், தெனாலிராமன், அக்பர்–பீர்பால், விக்கிரமாதித்தன் மற்றும் உலகக் கதைத் தொகுப்புகளை வாசியுங்கள்."
+    : "Explore all 15 timeless cultural folklore collections, fables, science discoveries, and debate categories on Daily Tale.";
 } else if (view === 'guide') {
   pageTitle = currentLang === 'ta'
     ? `பயனர் & கல்விக் கையேடு (தூக்கம் & பயண ஆடியோ வழிகாட்டி) — ${brandConfig.name}`

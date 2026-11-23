@@ -27,7 +27,7 @@ const currentLangObj = getLanguageMeta(currentLang);
       
       <!-- Left: Brand Logo & Wordmark -->
       <a
-        href={`/${currentLang}/`}
+        href={currentLang === 'en' ? '/en/collections/' : `/${currentLang}/`}
         class="flex items-center gap-2 sm:gap-2.5 shrink-0 group focus:outline-none focus:ring-2 focus:ring-[#D97706] rounded-xl p-1 -ml-1 transition-all"
         aria-label={`${brandConfig.name} - Home`}
       >
@@ -125,16 +125,16 @@ const currentLangObj = getLanguageMeta(currentLang);
     <div class="py-1.5 overflow-x-auto scrollbar-none">
       <nav class="flex items-center justify-start md:justify-center gap-1 sm:gap-2 text-xs sm:text-sm font-semibold text-[#4A3B2C] dark:text-[#E2D9CC] min-w-max mx-auto px-1" aria-label="Main Navigation">
         <a
-          href={`/${currentLang}/`}
+          href={currentLang === 'en' ? '/en/collections/' : `/${currentLang}/`}
           class="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg hover:text-[#D97706] dark:hover:text-[#F59E0B] hover:bg-[#FFF4E0] dark:hover:bg-[#25243E] transition-all whitespace-nowrap shrink-0"
         >
-          {t.storyOfTheDay || "Today's Story"}
+          {currentLang === 'en' ? 'Categories' : (t.storyOfTheDay || "Today's Story")}
         </a>
         <a
-          href={`/${currentLang}/collections/`}
+          href={currentLang === 'en' ? '/en/search/' : `/${currentLang}/collections/`}
           class="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-lg hover:text-[#D97706] dark:hover:text-[#F59E0B] hover:bg-[#FFF4E0] dark:hover:bg-[#25243E] transition-all whitespace-nowrap shrink-0"
         >
-          {t.stories || "Stories"}
+          {currentLang === 'en' ? 'Search' : (t.stories || "Stories")}
         </a>
         <a
           href={`/${currentLang}/classroom/`}

@@ -1,7 +1,9 @@
 # Cloudflare Pages 301 Redirect Rules for Legacy & Clean URLs
 
-# Canonical homepage redirect: consolidate root to /en/ to prevent duplicate indexing
-/ /en/ 301
+# Canonical homepage redirect: consolidate root and /en/ to /en/collections/
+/ /en/collections/ 301
+/en /en/collections/ 301
+/en/ /en/collections/ 301
 
 /classroom /en/classroom/ 301
 /classroom/ /en/classroom/ 301
@@ -34,7 +36,7 @@
 /en/en-parent-guide/ /en/guide/ 301
 /en/en-editorial-policy/ /en/about/ 301
 
-/en.html /en/ 301
+/en.html /en/collections/ 301
 /ta.html /ta/ 301
 /hi.html /hi/ 301
 /zh.html /zh/ 301
