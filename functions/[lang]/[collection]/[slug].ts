@@ -8,9 +8,9 @@ interface Env {
   };
 }
 
-function escapeHtml(str: string): string {
-  if (!str) return '';
-  return str
+function escapeHtml(str: any): string {
+  if (str === null || str === undefined) return '';
+  return String(str)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -18,9 +18,9 @@ function escapeHtml(str: string): string {
     .replace(/'/g, '&#39;');
 }
 
-function escapeAttr(str: string): string {
-  if (!str) return '';
-  return str
+function escapeAttr(str: any): string {
+  if (str === null || str === undefined) return '';
+  return String(str)
     .replace(/&/g, '&amp;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;')
@@ -29,7 +29,8 @@ function escapeAttr(str: string): string {
 }
 
 export const onRequestGet: PagesFunction<Env> = async (context) => {
-  const { request, params, env } = context;
+  try {
+    const { request, params, env } = context;
   const lang = (params.lang as string) || 'en';
   const rawCol = (params.collection as string) || '';
 
@@ -201,9 +202,10 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
 
   // Reading time
   const readingTimeRaw = story.reading_time || '4 min';
+  const readingTimeStr = typeof readingTimeRaw === 'number' ? `${readingTimeRaw} min` : String(readingTimeRaw);
   const localizedReadingTime = lang === 'ta'
-    ? String(readingTimeRaw).replace('min', 'நிமிடம்').replace('m', ' நிமிடம்')
-    : readingTimeRaw;
+    ? readingTimeStr.replace('min', 'நிமிடம்').replace('m', ' நிமிடம்')
+    : readingTimeStr;
 
   // Culture / Region
   const cultureRaw = story.culture_region || '';
@@ -275,7 +277,8 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const sidebarHtml = relatedStories.slice(0, 4).map((rel: any) => {
     const rTitle = escapeHtml((rel.title || '').replace(/\s*\[[A-Za-z]{2}\]/g, '').trim());
     const rUrl = `/${lang}/${collection}/${rel.slug}/`;
-    const rTime = escapeHtml(rel.reading_time || '2 min');
+    const relReadingTime = rel.reading_time ? (typeof rel.reading_time === 'number' ? `${rel.reading_time} min` : String(rel.reading_time)) : '2 min';
+    const rTime = escapeHtml(relReadingTime);
     return `
       <a href="${rUrl}" class="p-2.5 rounded-xl bg-[#FFF8EC]/60 dark:bg-[#1B1A2E]/60 border border-[#EEDFC8]/60 dark:border-[#383659]/60 hover:border-[#D97706] transition-all flex items-center gap-2.5 group">
         <span class="text-base shrink-0">📖</span>
@@ -300,12 +303,19 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
           <span class="text-xs transition-transform group-open:rotate-180">▼</span>
         </summary>
         <div class="pt-4 space-y-3 text-sm text-[#6B5644] dark:text-[#C8BFAF]">
-          ${story.discussion_questions.map((q: any) => `
-            <div class="p-3 rounded-xl bg-[#FFF8EC] dark:bg-[#1B1A2E] border border-[#EEDFC8]/60 dark:border-[#383659]/60">
-              <span class="text-xs font-bold text-[#D97706] uppercase">${escapeHtml(q.tier || q.type || 'QUESTION')}:</span>
-              <p class="mt-0.5 text-[#3B2A1A] dark:text-[#F3EBDD] font-medium">${escapeHtml(q.prompt || q.question || '')}</p>
-            </div>
-          `).join('')}
+          ${story.discussion_questions.map((q: any) => {
+            const isStr = typeof q === 'string';
+            const tierText = isStr
+              ? (lang === 'ta' ? 'சிந்தனை வினா' : 'Question')
+              : (q.tier || q.type || (lang === 'ta' ? 'சிந்தனை வினா' : 'Question'));
+            const promptText = isStr ? q : (q.prompt || q.question || '');
+            return `
+              <div class="p-3 rounded-xl bg-[#FFF8EC] dark:bg-[#1B1A2E] border border-[#EEDFC8]/60 dark:border-[#383659]/60">
+                <span class="text-xs font-bold text-[#D97706] uppercase">${escapeHtml(tierText)}:</span>
+                <p class="mt-0.5 text-[#3B2A1A] dark:text-[#F3EBDD] font-medium">${escapeHtml(promptText)}</p>
+              </div>
+            `;
+          }).join('')}
         </div>
       </details>`
     : '';
@@ -319,12 +329,17 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
           <span class="text-xs transition-transform group-open:rotate-180">▼</span>
         </summary>
         <div class="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
-          ${story.vocabulary.map((v: any) => `
-            <div class="p-3 rounded-xl bg-[#FFF8EC] dark:bg-[#1B1A2E] border border-[#EEDFC8]/60 dark:border-[#383659]/60">
-              <strong class="text-[#0F766E] dark:text-[#2DD4BF]">${escapeHtml(v.word || '')}</strong>
-              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] mt-0.5">${escapeHtml(v.meaning || '')}</p>
-            </div>
-          `).join('')}
+          ${story.vocabulary.map((v: any) => {
+            const isStr = typeof v === 'string';
+            const wordText = isStr ? v : (v.word || '');
+            const meaningText = isStr ? '' : (v.meaning || '');
+            return `
+              <div class="p-3 rounded-xl bg-[#FFF8EC] dark:bg-[#1B1A2E] border border-[#EEDFC8]/60 dark:border-[#383659]/60">
+                <strong class="text-[#0F766E] dark:text-[#2DD4BF]">${escapeHtml(wordText)}</strong>
+                ${meaningText ? `<p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] mt-0.5">${escapeHtml(meaningText)}</p>` : ''}
+              </div>
+            `;
+          }).join('')}
         </div>
       </details>`
     : '';
@@ -350,29 +365,33 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
               ${classroomText}
             </a>
           </div>
-          ${story.quiz.map((q: any, qIdx: number) => `
-            <div class="quiz-question-card p-4 rounded-xl bg-[#FFF8EC] dark:bg-[#1B1A2E] border border-[#EEDFC8]/60 dark:border-[#383659]/60 space-y-3" data-qindex="${qIdx}">
-              <p class="text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
-                ${qIdx + 1}. ${escapeHtml(q.question || '')}
-              </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                ${(q.options || []).map((opt: string, optIdx: number) => `
-                  <button
-                    type="button"
-                    class="quiz-option-btn p-3 rounded-xl border border-[#EEDFC8] dark:border-[#383659] bg-white dark:bg-[#25243E] hover:border-[#D97706] text-xs font-semibold text-start text-[#3B2A1A] dark:text-[#F3EBDD] transition-all flex items-center justify-between min-h-[44px]"
-                    data-question-idx="${qIdx}"
-                    data-option-idx="${optIdx}"
-                    data-is-correct="${optIdx === q.answerIndex ? 'true' : 'false'}"
-                    data-correct="${optIdx === q.answerIndex ? 'true' : 'false'}"
-                    data-hint="${escapeAttr(q.hint || '')}"
-                  >
-                    <span>${escapeHtml(opt)}</span>
-                    <span class="quiz-feedback-icon hidden"></span>
-                  </button>
-                `).join('')}
+          ${story.quiz.map((q: any, qIdx: number) => {
+            const answerIdx = typeof q.answerIndex === 'number' ? q.answerIndex : (typeof q.correct_answer === 'number' ? q.correct_answer : 0);
+            const hintText = q.hint || q.explanation || '';
+            return `
+              <div class="quiz-question-card p-4 rounded-xl bg-[#FFF8EC] dark:bg-[#1B1A2E] border border-[#EEDFC8]/60 dark:border-[#383659]/60 space-y-3" data-qindex="${qIdx}">
+                <p class="text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
+                  ${qIdx + 1}. ${escapeHtml(q.question || '')}
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  ${(q.options || []).map((opt: string, optIdx: number) => `
+                    <button
+                      type="button"
+                      class="quiz-option-btn p-3 rounded-xl border border-[#EEDFC8] dark:border-[#383659] bg-white dark:bg-[#25243E] hover:border-[#D97706] text-xs font-semibold text-start text-[#3B2A1A] dark:text-[#F3EBDD] transition-all flex items-center justify-between min-h-[44px]"
+                      data-question-idx="${qIdx}"
+                      data-option-idx="${optIdx}"
+                      data-is-correct="${optIdx === answerIdx ? 'true' : 'false'}"
+                      data-correct="${optIdx === answerIdx ? 'true' : 'false'}"
+                      data-hint="${escapeAttr(hintText)}"
+                    >
+                      <span>${escapeHtml(opt)}</span>
+                      <span class="quiz-feedback-icon hidden"></span>
+                    </button>
+                  `).join('')}
+                </div>
               </div>
-            </div>
-          `).join('')}
+            `;
+          }).join('')}
         </div>
       </details>`
     : '';
@@ -534,7 +553,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     })
     .on('#initial-story-payload', {
       element(el) {
-        el.setInnerContent(JSON.stringify(story).replace(/<\//g, '<\\/'));
+        el.setInnerContent(JSON.stringify(story).replace(/<\//g, '<\\/'), { html: true });
       }
     })
     .on('#story-crumb-col-link', {
@@ -750,7 +769,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     // Collection Playlist (Embeds actual collection playlist, fixes Aesop bedtime bleed)
     .on('#story-collection-playlist', {
       element(el) {
-        el.setInnerContent(JSON.stringify(playlistItems).replace(/<\//g, '<\\/'));
+        el.setInnerContent(JSON.stringify(playlistItems).replace(/<\//g, '<\\/'), { html: true });
       }
     })
     .on('#story-nav-prev-link', {
@@ -893,4 +912,8 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     status: 200,
     headers
   });
+  } catch (err) {
+    console.error('[Edge Story Renderer Error]', err);
+    return context.env.ASSETS.fetch(context.request);
+  }
 };
