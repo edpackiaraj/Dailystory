@@ -917,3 +917,5 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     return context.env.ASSETS.fetch(context.request);
   }
 };
+
+export const onRequestHead: PagesFunction<Env> = onRequestGet;

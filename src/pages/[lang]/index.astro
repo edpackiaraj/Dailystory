@@ -16,19 +16,18 @@ import {
 } from '../../lib/stories';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StoryIllustration from '../../components/StoryIllustration.astro';
+import { getStoryVisual } from '../../lib/story-visuals';
 
 export function getStaticPaths() {
-  return brandConfig.supportedLanguages.map(l => ({
-    params: { lang: l.code }
-  }));
+  return brandConfig.supportedLanguages
+    .filter(l => l.code !== 'en')
+    .map(l => ({
+      params: { lang: l.code }
+    }));
 }
 
 const { lang } = Astro.params;
-const currentLang = lang || 'en';
-
-if (currentLang === 'en') {
-  return Astro.redirect('/en/collections/', 301);
-}
+const currentLang = lang || 'ta';
 
 const t = getT(currentLang);
 const currentLangObj = getLanguageMeta(currentLang);
@@ -510,23 +509,49 @@ if (recentStories.length < 16) {
         </a>
       </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-        {collectionList.map(col => {
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3.5">
+        {collectionList.map((col, idx) => {
           const colSlug = getCollectionSlug(col.name);
+          const localizedName = localizedCollectionNames[currentLang]?.[colSlug] || getLocalizedCollectionName(col.name, currentLang);
+          const visual = getStoryVisual({ collection: col.name });
+          const singleIcon = visual.icon ? visual.icon.split(' ')[0] : '📚';
           return (
             <a
               href={`/${currentLang}/collections/${colSlug}/`}
-              class="group p-4 rounded-2xl bg-white dark:bg-[#25243E] border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] hover:shadow-md transition-all flex flex-col justify-between"
+              class={`group relative overflow-hidden rounded-2xl border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] dark:hover:border-[#F59E0B] shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between bg-white dark:bg-[#201F38] hover:-translate-y-0.5 ${idx === 14 ? 'col-span-2 sm:col-span-1' : ''}`}
             >
-              <div class="space-y-2.5">
-                <StoryIllustration story={{ collection: col.name, title: col.name }} size="card" lang={currentLang} />
-                <h3 class="text-sm sm:text-base font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] group-hover:text-[#D97706] transition-colors leading-tight pt-1">
-                  {getLocalizedCollectionName(col.name, currentLang)}
-                </h3>
+              {/* Compact Sleek Thumbnail Banner with Reduced Height */}
+              <div class="relative w-full aspect-[16/8] sm:aspect-[16/7] max-h-36 overflow-hidden bg-gradient-to-br from-[#2D1B4E] to-[#161224]">
+                <img
+                  src={col.image}
+                  alt={localizedName}
+                  width="400"
+                  height="160"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500 ease-out"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/15 group-hover:from-black/90 transition-colors"></div>
+
+                <!-- Category Icon Pill (Top-Left) -->
+                <div class="absolute top-2 left-2 z-10 flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-xs text-white shadow-xs">
+                  <span>{singleIcon}</span>
+                </div>
+
+                <!-- Story Count Badge (Top-Right) -->
+                <div class="absolute top-2 right-2 z-10 px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-[10px] sm:text-[11px] font-bold text-amber-300 shadow-xs">
+                  {col.count} {t.stories}
+                </div>
               </div>
-              <span class="text-xs font-semibold text-[#0F766E] dark:text-[#2DD4BF] mt-3">
-                {col.count} {t.stories} →
-              </span>
+
+              {/* Compact Title & Indicator Row (Zero Wasted Space) */}
+              <div class="p-2.5 sm:p-3 flex items-center justify-between gap-2 min-h-[46px] sm:min-h-[50px]">
+                <h3 class="text-xs sm:text-[13px] font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] group-hover:text-[#D97706] dark:group-hover:text-[#F59E0B] transition-colors line-clamp-2 leading-tight">
+                  {localizedName}
+                </h3>
+                <span class="w-5 h-5 rounded-full bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] group-hover:bg-[#D97706] group-hover:border-[#D97706] text-[#D97706] group-hover:text-white flex items-center justify-center text-[10px] font-bold shrink-0 transition-all">
+                  →
+                </span>
+              </div>
             </a>
           );
         })}

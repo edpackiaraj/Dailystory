@@ -99,18 +99,23 @@ for (const lang of languages) {
   xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n';
 
   // 1. Core pages (clean URLs)
-  const syncDate = '2026-11-15';
+  const syncDate = '2026-11-25';
   for (const route of coreRoutes) {
-    const loc = route ? `${siteUrl}/${lang}/${route}/` : `${siteUrl}/${lang}/`;
+    const isHome = !route;
+    const loc = isHome
+      ? (lang === 'en' ? `${siteUrl}/` : `${siteUrl}/${lang}/`)
+      : `${siteUrl}/${lang}/${route}/`;
     xml += '  <url>\n';
     xml += `    <loc>${loc}</loc>\n`;
     xml += `    <lastmod>${syncDate}</lastmod>\n`;
 
     for (const altLang of languages) {
-      const altLoc = route ? `${siteUrl}/${altLang}/${route}/` : `${siteUrl}/${altLang}/`;
+      const altLoc = isHome
+        ? (altLang === 'en' ? `${siteUrl}/` : `${siteUrl}/${altLang}/`)
+        : `${siteUrl}/${altLang}/${route}/`;
       xml += `    <xhtml:link rel="alternate" hreflang="${altLang}" href="${altLoc}"/>\n`;
     }
-    const xDefaultLoc = route ? `${siteUrl}/en/${route}/` : `${siteUrl}/en/`;
+    const xDefaultLoc = isHome ? `${siteUrl}/` : `${siteUrl}/en/${route}/`;
     xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${xDefaultLoc}"/>\n`;
     xml += '  </url>\n';
   }
@@ -171,7 +176,7 @@ for (const lang of languages) {
   console.log(`[Sitemap Generator] Generated ${sitemapFilename}: ${coreRoutes.length} core, ${collectionsIndexed} collections, ${storiesIndexed} stories.`);
 }
 
-const todayIsoDate = '2026-11-15';
+const todayIsoDate = '2026-11-25';
 let indexXml = '<?xml version="1.0" encoding="UTF-8"?>\n';
 indexXml += '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 for (const fn of sitemapFilenames) {

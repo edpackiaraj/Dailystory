@@ -1,4 +1,614 @@
 ---
-// Canonical redirect from root / to default English category list page as home page
-return Astro.redirect('/en/collections/', 301);
+import brandConfig from '../../config/brand.json';
+import { getT, getLanguageMeta } from '../lib/i18n';
+import {
+  getAllReviewedStories,
+  getTodaysStory,
+  getCollectionSlug,
+  getAudienceCategory,
+  getLengthCategory,
+  getStoryUrl,
+  isStoryTranslated,
+  getLocalizedCollectionName,
+  cleanStorySummary,
+  getStoryOgImage,
+  type Story
+} from '../lib/stories';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import StoryIllustration from '../components/StoryIllustration.astro';
+import { getStoryVisual } from '../lib/story-visuals';
+
+const currentLang = 'en';
+const t = getT(currentLang);
+const currentLangObj = getLanguageMeta(currentLang);
+
+const allStories = getAllReviewedStories(currentLang);
+const todaysStory = getTodaysStory(currentLang);
+
+// Short stories under 3 min (word count <= 350)
+const shortStories = allStories.filter(s => (s.word_count || 400) <= 350).slice(0, 8);
+
+// Core cultural collections
+const collectionsMap: Record<string, { name: string; count: number; image: string }> = {};
+for (const s of allStories) {
+  if (!collectionsMap[s.collection]) {
+    collectionsMap[s.collection] = {
+      name: s.collection,
+      count: 0,
+      image: s.image || '/images/og-default.png'
+    };
+  }
+  collectionsMap[s.collection].count++;
+}
+const collectionList = Object.values(collectionsMap);
+
+const localizedCollectionNames: Record<string, Record<string, string>> = {
+  ta: {
+    "cinderella-stories": "சிண்ட்ரெல்லா உலகக் கதைகள்",
+    "akbar-birbal": "அக்பர்–பீர்பால் கதைகள்",
+    "panchatantra": "பஞ்சதந்திரக் கதைகள்",
+    "tenali-rama": "தெனாலிராமன் கதைகள்",
+    "aesop-s-fables": "ஈசாப் நீதிக்கதைகள்",
+    "aesops-fables": "ஈசாப் நீதிக்கதைகள்",
+    "grimm-fairy-tales": "கிரிம் சகோதரர்கள் கதைகள்",
+    "hans-christian-andersen": "ஹான்ஸ் கிறிஸ்டியன் ஆண்டர்சன் கதைகள்",
+    "mulla-nasruddin": "முல்லா நஸ்ருதீன் கதைகள்",
+    "jataka-tales": "ஜாதகக் கதைகள் (புத்தர் நீதிக்கதைகள்)",
+    "arabian-nights": "ஆயிரத்தொரு இரவுகள் (அரேபிய இரவுகள்)",
+    "paramartha-guru": "பரமார்த்த குரு கதைகள் (வீரமாமுனிவர்)",
+    "vikram-vetal": "விக்கிரமாதித்தன்–வேதாளம் கதைகள்",
+    "charles-perrault": "சார்லஸ் பெரோ கதைகள்",
+    "science-stories": "200 அறிவியல் கண்டுபிடிப்புக் கதைகள்",
+    "science-discovery": "200 அறிவியல் கண்டுபிடிப்புக் கதைகள்",
+    "witty-debates": "விசித்திர விவாதங்கள்"
+  },
+  hi: {
+    "cinderella-stories": "सिंड्रेला की कहानियाँ",
+    "akbar-birbal": "अकबर–बीरबल की कहानियाँ",
+    "panchatantra": "पंचतंत्र की कहानियाँ",
+    "tenali-rama": "तेनालीराम की कहानियाँ",
+    "aesops-fables": "ईसप की नीतिकथाएँ",
+    "grimm-fairy-tales": "ग्रिम्स की परिकथाएँ",
+    "hans-christian-andersen": "हंस एंडरसन की कहानियाँ",
+    "mulla-nasruddin": "मुल्ला नसरुद्दीन के किस्से",
+    "jataka-tales": "जातक कथाएँ",
+    "arabian-nights": "अलिफ लैला (1001 रातें)",
+    "paramartha-guru": "परमार्थ गुरु की कहानियाँ",
+    "vikram-vetal": "विक्रम और बेताल",
+    "charles-perrault": "चार्ल्स पेरोट की कहानियाँ",
+    "science-stories": "100 प्रामाणिक विज्ञान कहानियाँ",
+    "science-discovery": "100 प्रामाणिक विज्ञान कहानियाँ",
+    "witty-debates": "विश्व नेताओं के रोचक संवाद व तर्क"
+  }
+};
+
+const translatedFirst = allStories;
+
+// Diversify stories across collections for deep internal linking across all traditions
+const colGroupMap: Record<string, Story[]> = {};
+for (const s of translatedFirst) {
+  const col = s.collection || 'World';
+  if (!colGroupMap[col]) colGroupMap[col] = [];
+  colGroupMap[col].push(s);
+}
+
+// Exclude stories already featured in Story of the Day and Short Stories to avoid homepage duplicates
+const excludedStoryIds = new Set<string>();
+if (todaysStory?.id) excludedStoryIds.add(todaysStory.id);
+for (const s of shortStories) {
+  if (s.id) excludedStoryIds.add(s.id);
+}
+
+const recentStories: Story[] = [];
+const groupKeys = Object.keys(colGroupMap);
+for (let round = 0; round < 3; round++) {
+  for (const c of groupKeys) {
+    const candidate = colGroupMap[c][round];
+    if (candidate && !excludedStoryIds.has(candidate.id) && recentStories.length < 24) {
+      recentStories.push(candidate);
+      excludedStoryIds.add(candidate.id);
+    }
+  }
+}
+if (recentStories.length < 16) {
+  for (const s of translatedFirst) {
+    if (!excludedStoryIds.has(s.id)) {
+      recentStories.push(s);
+      excludedStoryIds.add(s.id);
+      if (recentStories.length >= 16) break;
+    }
+  }
+}
 ---
+
+<BaseLayout
+  lang={currentLang}
+  canonicalUrl={`${brandConfig.siteUrl}/`}
+  ogImage="/images/og-default.png"
+  activeNavTab="home"
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-10 sm:space-y-14">
+    
+    <!-- Stable Primary Topical Heading for Search Engines (H1) -->
+    <header class="space-y-2">
+      <h1 class="text-2xl sm:text-4xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] tracking-tight">
+        2,873+ Moral Stories &amp; Folktales for Kids, Teens &amp; Families
+      </h1>
+      <p class="text-xs sm:text-base text-[#6B5644] dark:text-[#C8BFAF]">
+        Discover timeless folklore, animal fables, courtly humor, and bedside wisdom across 15 world traditions.
+      </p>
+    </header>
+
+    <!-- Multilingual Quick Switcher Banner -->
+    <div class="p-3 sm:p-4 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+      <div class="flex items-center gap-2 font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
+        <span class="text-base">🌐</span>
+        <span>{t.selectLanguage || "Language"}:</span>
+      </div>
+      <div class="flex items-center gap-1.5 flex-wrap justify-center font-bold">
+        {brandConfig.supportedLanguages.map(l => (
+          <a
+            href={l.code === 'en' ? '/' : `/${l.code}/`}
+            class={`px-3 py-1.5 rounded-xl border transition-all text-xs ${
+              l.code === currentLang
+                ? 'bg-[#D97706] text-white border-[#D97706] shadow-2xs'
+                : 'bg-[#FFF8EC] dark:bg-[#151426] border-[#EEDFC8] dark:border-[#383659] text-[#3B2A1A] dark:text-[#F3EBDD] hover:border-[#D97706]'
+            }`}
+          >
+            {l.native}
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- Hero: "Story of the Day" -->
+    {todaysStory && (
+      <section class="relative rounded-3xl bg-linear-to-br from-amber-100/80 via-[#FFFDF9] to-amber-50 dark:from-[#25243E] dark:via-[#1B1A2E] dark:to-[#25243E] p-6 sm:p-10 border border-[#EEDFC8] dark:border-[#383659] shadow-md overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Story Info (lg:col-span-7) -->
+          <div class="lg:col-span-7 space-y-4">
+            
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3.5 py-1 rounded-full bg-[#D97706] text-white font-black text-xs uppercase tracking-wider shadow-xs">
+                ⭐ {t.storyOfTheDay}
+              </span>
+              <span class="px-3 py-1 rounded-full bg-white dark:bg-[#1B1A2E] border border-[#EEDFC8] dark:border-[#383659] text-xs font-bold text-[#6B5644] dark:text-[#C8BFAF]">
+                {getLocalizedCollectionName(todaysStory.collection, currentLang)}
+              </span>
+              <span class="px-3 py-1 rounded-full bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] text-xs font-semibold">
+                {getAudienceCategory(todaysStory) === 'kids' ? t.kids : (getAudienceCategory(todaysStory) === 'teens' ? t.teens : t.everyone)}
+              </span>
+              <span class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">
+                ⏱ {todaysStory.reading_time || '4 min'}
+              </span>
+            </div>
+
+            <h2 class="text-2xl sm:text-4xl lg:text-5xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] tracking-tight leading-tight">
+              {todaysStory.title}
+            </h2>
+
+            <p class="text-sm sm:text-base text-[#6B5644] dark:text-[#C8BFAF] leading-relaxed line-clamp-3">
+              {cleanStorySummary(todaysStory.summary)}
+            </p>
+
+            <!-- Actions -->
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a
+                href={getStoryUrl(todaysStory, currentLang)}
+                class="px-6 py-3.5 rounded-full bg-[#D97706] hover:bg-[#B45309] text-white font-black text-sm shadow-md hover:scale-105 transition-all flex items-center gap-2 min-h-[48px]"
+              >
+                <span>📖</span>
+                <span>{t.readStory || "Read Story →"}</span>
+              </a>
+
+              <a
+                href={`${getStoryUrl(todaysStory, currentLang)}#listen`}
+                class="px-6 py-3.5 rounded-full bg-white dark:bg-[#2E2D4D] border border-[#EEDFC8] dark:border-[#383659] text-[#0F766E] dark:text-[#2DD4BF] hover:border-[#0F766E] font-bold text-sm shadow-xs transition-all flex items-center gap-2 min-h-[48px]"
+              >
+                <span>▶</span>
+                <span>{t.listen}</span>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Story Visual (lg:col-span-5) -->
+          <div class="lg:col-span-5">
+            <StoryIllustration story={todaysStory} size="hero" lang={currentLang} />
+          </div>
+
+        </div>
+      </section>
+    )}
+
+    <!-- Dynamic "Continue Reading / Listening" Section (Populated via client-side localStorage) -->
+    <section id="continue-reading-section" class="hidden p-5 sm:p-6 rounded-3xl bg-linear-to-r from-amber-50 via-orange-50/50 to-amber-50 dark:from-[#25243E] dark:via-[#1F1E38] dark:to-[#25243E] border-2 border-amber-300 dark:border-amber-600/50 shadow-md transition-all">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div id="continue-icon-box" class="w-12 h-12 rounded-2xl bg-[#D97706] text-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+            📖
+          </div>
+          <div class="space-y-1">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span id="continue-type-badge" class="px-2.5 py-0.5 rounded-full bg-[#D97706]/15 text-[#D97706] dark:text-[#F59E0B] text-[11px] font-black uppercase tracking-wider">
+                Continue Reading
+              </span>
+              <span id="continue-progress-badge" class="px-2 py-0.5 rounded-full bg-white dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-[11px] font-mono font-bold text-[#6B5644] dark:text-[#C8BFAF]">
+                0%
+              </span>
+            </div>
+            <p id="continue-reading-title" class="text-base sm:text-lg font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] line-clamp-1"></p>
+            <p id="continue-reading-collection" class="text-xs text-[#6B5644] dark:text-[#C8BFAF] font-medium"></p>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 self-end sm:self-center shrink-0">
+          <a
+            id="continue-read-link"
+            href={todaysStory ? getStoryUrl(todaysStory, currentLang) : '/'}
+            class="px-4 py-2.5 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white text-xs font-black shadow-xs transition-all flex items-center gap-1.5 min-h-[40px]"
+          >
+            <span>📖</span>
+            <span>Read</span>
+          </a>
+          <a
+            id="continue-listen-link"
+            href={todaysStory ? `${getStoryUrl(todaysStory, currentLang)}#listen` : '/'}
+            class="px-4 py-2.5 rounded-xl bg-[#0F766E] hover:bg-[#0D655E] text-white text-xs font-black shadow-xs transition-all flex items-center gap-1.5 min-h-[40px]"
+          >
+            <span>🎧</span>
+            <span>Listen</span>
+          </a>
+          <button
+            id="continue-dismiss-btn"
+            type="button"
+            aria-label="Dismiss Continue Reading"
+            class="p-2.5 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] hover:bg-red-50 dark:hover:bg-red-950/30 text-slate-400 hover:text-red-500 transition-colors"
+            title="Dismiss"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Welcome & How to Effectively Use Section -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-sm space-y-6">
+      
+      <!-- Welcome Header -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#D97706]/15 text-[#D97706] dark:text-[#F59E0B] text-xs font-black uppercase tracking-wider">
+            <span>🦉</span>
+            <span>Welcome to Daily Tale</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl lg:text-3xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] tracking-tight">
+            Welcome to Daily Tale — Timeless Wisdom for Every Generation
+          </h2>
+          <p class="text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF] max-w-2xl leading-relaxed">
+            An ad-free, child-safe sanctuary offering timeless moral fables, cultural folktales, and bilingual bedtime stories across 9 world languages.
+          </p>
+        </div>
+
+        <a
+          href="/en/guide/"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-bold text-[#D97706] hover:border-[#D97706] transition-all self-start md:self-auto shrink-0 shadow-2xs"
+        >
+          <span>📘</span>
+          <span>Reading Guide →</span>
+        </a>
+      </div>
+
+      <!-- How to Effectively Use (4 Educational Pillars) -->
+      <div class="space-y-3">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-[#6B5644] dark:text-[#C8BFAF]">
+          💡 How to Get the Most Out of Every Story
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <!-- Card 1: Audio Read-Along -->
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/80 dark:border-[#383659] space-y-2">
+            <div class="w-9 h-9 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg font-bold">
+              🎧
+            </div>
+            <h4 class="text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
+              1. Listen &amp; Read-Along
+            </h4>
+            <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] leading-relaxed">
+              Click Play to hear speech narration while words highlight in sync — boosting fluency, pronunciation, and listening comprehension.
+            </p>
+          </div>
+
+          <!-- Card 2: Bilingual Mode -->
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/80 dark:border-[#383659] space-y-2">
+            <div class="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-lg font-bold">
+              🌐
+            </div>
+            <h4 class="text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
+              2. Bilingual Mode
+            </h4>
+            <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] leading-relaxed">
+              Switch side-by-side between regional folklore and English to build vocabulary and contextual translation skills effortlessly.
+            </p>
+          </div>
+
+          <!-- Card 3: Think & Talk Quizzes -->
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/80 dark:border-[#383659] space-y-2">
+            <div class="w-9 h-9 rounded-xl bg-orange-500/15 text-orange-600 dark:text-orange-400 flex items-center justify-center text-lg font-bold">
+              💡
+            </div>
+            <h4 class="text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
+              3. Think &amp; Talk Quizzes
+            </h4>
+            <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] leading-relaxed">
+              Check understanding with 3 quick interactive quiz questions and thoughtful conversation prompts after each tale.
+            </p>
+          </div>
+
+          <!-- Card 4: Calming Bedtime & Focus -->
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/80 dark:border-[#383659] space-y-2">
+            <div class="w-9 h-9 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-lg font-bold">
+              🌙
+            </div>
+            <h4 class="text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
+              4. Bedtime &amp; Aa Focus
+            </h4>
+            <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] leading-relaxed">
+              Toggle dyslexia-friendly fonts, adjust text sizes (Aa), or switch to calming night tones for restful bedtime reading.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Audience Filter Chips: Everyone, Kids, Teens -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD]">
+            Explore by Reader
+          </h2>
+          <p class="text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
+            Thoughtfully curated fables, folktales and wisdom for every stage of life
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        {brandConfig.audiences.map(aud => (
+          <a
+            href={`/en/search/?audience=${aud.id}`}
+            class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#25243E] border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] hover:scale-[1.02] transition-all group flex items-center gap-3 shadow-xs"
+          >
+            <span class="text-3xl group-hover:scale-110 transition-transform">{aud.icon}</span>
+            <div>
+              <h3 class="text-base font-black text-[#3B2A1A] dark:text-[#F3EBDD] group-hover:text-[#D97706] transition-colors">
+                {aud.label === 'Everyone' ? t.everyone : (aud.label === 'Kids' ? t.kids : t.teens)}
+              </h3>
+              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">
+                {aud.id === 'everyone' ? 'Universal wisdom & folktales' : (aud.id === 'kids' ? 'Gentle fables & fun animals' : 'Moral dilemmas & sharp wit')}
+              </p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- Short Stories Under 3 Min (Quick Bedtime / Commute Reads) -->
+    {shortStories.length > 0 && (
+      <section class="space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-xl sm:text-2xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD]">
+              {t.shortStoriesUnder3Min}
+            </h2>
+            <p class="text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
+              Bite-sized life lessons perfect for a 2-minute tea break or bedtime pause
+            </p>
+          </div>
+          <a href="/en/search/?length=short" class="text-xs sm:text-sm font-bold text-[#D97706] hover:underline">
+            View all →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+          {shortStories.map(story => (
+            <a
+              href={getStoryUrl(story, currentLang)}
+              class="group p-3.5 rounded-2xl bg-white dark:bg-[#25243E] border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] hover:shadow-md transition-all flex flex-col justify-between"
+            >
+              <div class="space-y-2">
+                <StoryIllustration story={story} size="compact" lang={currentLang} />
+                <div class="flex items-center justify-between text-[11px] text-[#6B5644] dark:text-[#C8BFAF]">
+                  <span class="font-bold text-[#D97706]">{getLocalizedCollectionName(story.collection, currentLang)}</span>
+                  <span>⏱ {story.reading_time || '2m'}</span>
+                </div>
+                <h3 class="text-xs sm:text-sm font-bold text-[#3B2A1A] dark:text-[#F3EBDD] line-clamp-2 leading-snug group-hover:text-[#D97706] transition-colors">
+                  {story.title}
+                </h3>
+              </div>
+              <p class="text-[11px] text-[#6B5644] dark:text-[#C8BFAF] line-clamp-2 mt-2 pedagogy-learning-suite">
+                {story.moral}
+              </p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- Classic Cultural Story Collections -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD]">
+            {t.collections}
+          </h2>
+          <p class="text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
+            Treasures of world folklore faithfully retold with cultural reverence and timeless warmth
+          </p>
+        </div>
+        <a href="/en/collections/" class="text-xs sm:text-sm font-bold text-[#D97706] hover:underline">
+          {t.collections} →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3.5">
+        {collectionList.map((col, idx) => {
+          const colSlug = getCollectionSlug(col.name);
+          const localizedName = localizedCollectionNames[currentLang]?.[colSlug] || getLocalizedCollectionName(col.name, currentLang);
+          const visual = getStoryVisual({ collection: col.name });
+          const singleIcon = visual.icon ? visual.icon.split(' ')[0] : '📚';
+          return (
+            <a
+              href={`/en/collections/${colSlug}/`}
+              class={`group relative overflow-hidden rounded-2xl border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] dark:hover:border-[#F59E0B] shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between bg-white dark:bg-[#201F38] hover:-translate-y-0.5 ${idx === 14 ? 'col-span-2 sm:col-span-1' : ''}`}
+            >
+              {/* Compact Sleek Thumbnail Banner with Reduced Height */}
+              <div class="relative w-full aspect-[16/8] sm:aspect-[16/7] max-h-36 overflow-hidden bg-gradient-to-br from-[#2D1B4E] to-[#161224]">
+                <img
+                  src={col.image}
+                  alt={localizedName}
+                  width="400"
+                  height="160"
+                  loading="lazy"
+                  class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500 ease-out"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/15 group-hover:from-black/90 transition-colors"></div>
+
+                <!-- Category Icon Pill (Top-Left) -->
+                <div class="absolute top-2 left-2 z-10 flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-xs text-white shadow-xs">
+                  <span>{singleIcon}</span>
+                </div>
+
+                <!-- Story Count Badge (Top-Right) -->
+                <div class="absolute top-2 right-2 z-10 px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-[10px] sm:text-[11px] font-bold text-amber-300 shadow-xs">
+                  {col.count} {t.stories}
+                </div>
+              </div>
+
+              {/* Compact Title & Indicator Row (Zero Wasted Space) */}
+              <div class="p-2.5 sm:p-3 flex items-center justify-between gap-2 min-h-[46px] sm:min-h-[50px]">
+                <h3 class="text-xs sm:text-[13px] font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] group-hover:text-[#D97706] dark:group-hover:text-[#F59E0B] transition-colors line-clamp-2 leading-tight">
+                  {localizedName}
+                </h3>
+                <span class="w-5 h-5 rounded-full bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] group-hover:bg-[#D97706] group-hover:border-[#D97706] text-[#D97706] group-hover:text-white flex items-center justify-center text-[10px] font-bold shrink-0 transition-all">
+                  →
+                </span>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- Latest Stories Grid (Responsive: 2-col Phone, 3-col Tablet, 4-col PC) -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-xl sm:text-2xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD]">
+            Timeless Stories to Read
+          </h2>
+          <p class="text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
+            Stories of wit, virtue, courage and laughter
+          </p>
+        </div>
+        <a href="/en/search/" class="text-xs sm:text-sm font-bold text-[#D97706] hover:underline">
+          {t.stories} →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+        {recentStories.map(story => (
+          <a
+            href={getStoryUrl(story, currentLang)}
+            class="group p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#25243E] border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] hover:shadow-lg transition-all flex flex-col justify-between"
+          >
+            <div class="space-y-2.5">
+              <StoryIllustration story={story} size="card" lang={currentLang} />
+
+              <div class="flex items-center justify-between text-[11px] text-[#6B5644] dark:text-[#C8BFAF]">
+                <span class="font-bold text-[#D97706] truncate max-w-[55%]">{getLocalizedCollectionName(story.collection, currentLang)}</span>
+                <span>⏱ {story.reading_time || '4m'}</span>
+              </div>
+
+              <h3 class="text-xs sm:text-sm font-black text-[#3B2A1A] dark:text-[#F3EBDD] line-clamp-2 leading-snug group-hover:text-[#D97706] transition-colors">
+                {story.title}
+              </h3>
+
+              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] line-clamp-2 leading-relaxed">
+                {cleanStorySummary(story.summary)}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t border-[#EEDFC8]/60 dark:border-[#383659]/60 flex items-center justify-between text-xs mt-3">
+              <span class="text-[11px] font-semibold text-[#0F766E] dark:text-[#2DD4BF]">
+                {getAudienceCategory(story) === 'kids' ? t.kids : (getAudienceCategory(story) === 'teens' ? t.teens : t.everyone)}
+              </span>
+              <span class="font-bold text-[#D97706] group-hover:translate-x-1 transition-transform">
+                Read →
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  // Check for "Continue Reading / Listening" from localStorage
+  (function initContinueWidget() {
+    try {
+      const raw = localStorage.getItem('dailytale_last_read');
+      if (!raw) return;
+      const data = JSON.parse(raw);
+      if (!data || !data.title || !data.url) return;
+
+      const section = document.getElementById('continue-reading-section');
+      const titleEl = document.getElementById('continue-reading-title');
+      const collectionEl = document.getElementById('continue-reading-collection');
+      const typeBadge = document.getElementById('continue-type-badge');
+      const progressBadge = document.getElementById('continue-progress-badge');
+      const iconBox = document.getElementById('continue-icon-box');
+      const readLink = document.getElementById('continue-read-link');
+      const listenLink = document.getElementById('continue-listen-link');
+      const dismissBtn = document.getElementById('continue-dismiss-btn');
+
+      if (!section) return;
+
+      if (titleEl) titleEl.textContent = data.title;
+      if (collectionEl) collectionEl.textContent = data.collection ? '📚 ' + data.collection : '';
+
+      const isListening = data.type === 'listening';
+      if (iconBox) iconBox.textContent = isListening ? '🎧' : '📖';
+      if (typeBadge) {
+        typeBadge.textContent = isListening ? 'Continue Listening' : 'Continue Reading';
+      }
+
+      const pct = isListening ? (data.listeningPercent || 0) : (data.scrollPercent || 0);
+      if (progressBadge) {
+        progressBadge.textContent = pct > 0 ? pct + '% ' + (isListening ? 'listened' : 'read') : 'In Progress';
+      }
+
+      if (readLink) readLink.href = data.url + '#resume';
+      if (listenLink) listenLink.href = data.url + '#listen';
+
+      if (dismissBtn) {
+        dismissBtn.addEventListener('click', function() {
+          localStorage.removeItem('dailytale_last_read');
+          section.classList.add('hidden');
+        });
+      }
+
+      section.classList.remove('hidden');
+    } catch(e) {
+      console.warn('Error loading continue reading widget:', e);
+    }
+  })();
+</script>

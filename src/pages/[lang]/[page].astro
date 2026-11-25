@@ -10,10 +10,12 @@ import {
   getCollectionSlug,
   getAudienceCategory,
   getLengthCategory,
-  isStoryTranslated
+  isStoryTranslated,
+  getLocalizedCollectionName
 } from '../../lib/stories';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StoryIllustration from '../../components/StoryIllustration.astro';
+import { getStoryVisual } from '../../lib/story-visuals';
 import AboutView from '../../components/AboutView.astro';
 import ContactView from '../../components/ContactView.astro';
 import PedagogyGuideView from '../../components/PedagogyGuideView.astro';
@@ -107,7 +109,10 @@ const localizedCollectionNames: Record<string, Record<string, string>> = {
     "arabian-nights": "ஆயிரத்தொரு இரவுகள் (அரேபிய இரவுகள்)",
     "paramartha-guru": "பரமார்த்த குரு கதைகள் (வீரமாமுனிவர்)",
     "vikram-vetal": "விக்கிரமாதித்தன்–வேதாளம் கதைகள்",
-    "charles-perrault": "சார்லஸ் பெரோ கதைகள்"
+    "charles-perrault": "சார்லஸ் பெரோ கதைகள்",
+    "science-stories": "200 அறிவியல் கண்டுபிடிப்புக் கதைகள்",
+    "science-discovery": "200 அறிவியல் கண்டுபிடிப்புக் கதைகள்",
+    "witty-debates": "விசித்திர விவாதங்கள்"
   },
   hi: {
     "cinderella-stories": "सिंड्रेला की कहानियाँ",
@@ -123,7 +128,10 @@ const localizedCollectionNames: Record<string, Record<string, string>> = {
     "arabian-nights": "अलिफ लैला (1001 रातें)",
     "paramartha-guru": "परमार्थ गुरु की कहानियाँ",
     "vikram-vetal": "विक्रम और बेताल",
-    "charles-perrault": "चार्ल्स पेरोट की कहानियाँ"
+    "charles-perrault": "चार्ल्स पेरोट की कहानियाँ",
+    "science-stories": "200 प्रामाणिक विज्ञान कहानियाँ",
+    "science-discovery": "200 प्रामाणिक विज्ञान कहानियाँ",
+    "witty-debates": "विश्व नेताओं के रोचक संवाद"
   }
 };
 
@@ -407,33 +415,47 @@ if (view === 'search') {
           </p>
         </header>
 
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
-          {collectionList.map(col => {
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3.5">
+          {collectionList.map((col, idx) => {
             const colSlug = getCollectionSlug(col.name);
+            const localizedName = localizedCollectionNames[currentLang]?.[colSlug] || getLocalizedCollectionName(col.name, currentLang);
+            const visual = getStoryVisual({ collection: col.name });
+            const singleIcon = visual.icon ? visual.icon.split(' ')[0] : '📖';
             return (
               <a
                 href={`/${currentLang}/collections/${colSlug}/`}
-                class="group p-4 sm:p-5 rounded-3xl bg-white dark:bg-[#25243E] border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] hover:shadow-xl transition-all flex flex-col justify-between"
+                class={`group relative overflow-hidden rounded-2xl border border-[#EEDFC8] dark:border-[#383659] hover:border-[#D97706] dark:hover:border-[#F59E0B] shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between bg-white dark:bg-[#201F38] hover:-translate-y-0.5 ${idx === 14 ? 'col-span-2 sm:col-span-1' : ''}`}
               >
-                <div class="space-y-3">
-                  <div class="aspect-4/3 rounded-2xl overflow-hidden bg-[#EEDFC8]/30">
-                    <img
-                      src={col.image}
-                      alt={col.name}
-                      width="400"
-                      height="300"
-                      loading="lazy"
-                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    />
+                {/* Compact Sleek Thumbnail Banner with Reduced Height */}
+                <div class="relative w-full aspect-[16/8] sm:aspect-[16/7] max-h-36 overflow-hidden bg-gradient-to-br from-[#2D1B4E] to-[#161224]">
+                  <img
+                    src={col.image}
+                    alt={localizedName}
+                    width="400"
+                    height="160"
+                    loading="lazy"
+                    class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500 ease-out"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/15 group-hover:from-black/90 transition-colors"></div>
+
+                  <!-- Category Icon Pill (Top-Left) -->
+                  <div class="absolute top-2 left-2 z-10 flex items-center gap-1 px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-xs text-white shadow-xs">
+                    <span>{singleIcon}</span>
                   </div>
-                  <h2 class="text-base sm:text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD] group-hover:text-[#D97706] transition-colors leading-snug">
-                    {localizedCollectionNames[currentLang]?.[colSlug] || col.name}
-                  </h2>
+
+                  <!-- Story Count Badge (Top-Right) -->
+                  <div class="absolute top-2 right-2 z-10 px-2 py-0.5 rounded-full bg-black/75 border border-white/20 text-[10px] sm:text-[11px] font-bold text-amber-300 shadow-xs">
+                    {col.count} {t.stories}
+                  </div>
                 </div>
-                <div class="pt-3 border-t border-[#EEDFC8]/60 dark:border-[#383659]/60 flex items-center justify-between text-xs mt-4">
-                  <span class="font-bold text-[#0F766E] dark:text-[#2DD4BF]">{col.count} {t.stories}</span>
-                  <span class="font-bold text-[#D97706] group-hover:translate-x-1 transition-transform">
-                    {currentLang === 'ta' ? 'வாசிக்க →' : (currentLang === 'hi' ? 'पढ़ें →' : 'Browse →')}
+
+                {/* Compact Title & Indicator Row (Zero Wasted Space) */}
+                <div class="p-2.5 sm:p-3 flex items-center justify-between gap-2 min-h-[46px] sm:min-h-[50px]">
+                  <h2 class="text-xs sm:text-[13px] font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] group-hover:text-[#D97706] dark:group-hover:text-[#F59E0B] transition-colors line-clamp-2 leading-tight">
+                    {localizedName}
+                  </h2>
+                  <span class="w-5 h-5 rounded-full bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] group-hover:bg-[#D97706] group-hover:border-[#D97706] text-[#D97706] group-hover:text-white flex items-center justify-center text-[10px] font-bold shrink-0 transition-all">
+                    →
                   </span>
                 </div>
               </a>

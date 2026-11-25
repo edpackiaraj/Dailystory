@@ -1,9 +1,8 @@
 # Cloudflare Pages 301 Redirect Rules for Legacy & Clean URLs
 
-# Canonical homepage redirect: consolidate root and /en/ to /en/collections/
-/ /en/collections/ 301
-/en /en/collections/ 301
-/en/ /en/collections/ 301
+# Canonical homepage: root / serves English directly; consolidate /en and /en/ to /
+/en / 301
+/en/ / 301
 
 /classroom /en/classroom/ 301
 /classroom/ /en/classroom/ 301
@@ -36,7 +35,7 @@
 /en/en-parent-guide/ /en/guide/ 301
 /en/en-editorial-policy/ /en/about/ 301
 
-/en.html /en/collections/ 301
+/en.html / 301
 /ta.html /ta/ 301
 /hi.html /hi/ 301
 /zh.html /zh/ 301
@@ -47,12 +46,12 @@
 /ur.html /ur/ 301
 
 # EN Legacy Collections
-/en/collections/en-collection-aesop-s-fables /en/collections/aesops-fables/ 301
-/en/collections/en-collection-aesop-s-fables.html /en/collections/aesops-fables/ 301
-/en/collections/en-collection-aesop-s-fables/ /en/collections/aesops-fables/ 301
-/en/collections/en-collection-aesops-fables /en/collections/aesops-fables/ 301
-/en/collections/en-collection-aesops-fables.html /en/collections/aesops-fables/ 301
-/en/collections/en-collection-aesops-fables/ /en/collections/aesops-fables/ 301
+/en/collections/en-collection-aesop-s-fables /en/collections/aesop-s-fables/ 301
+/en/collections/en-collection-aesop-s-fables.html /en/collections/aesop-s-fables/ 301
+/en/collections/en-collection-aesop-s-fables/ /en/collections/aesop-s-fables/ 301
+/en/collections/en-collection-aesops-fables /en/collections/aesop-s-fables/ 301
+/en/collections/en-collection-aesops-fables.html /en/collections/aesop-s-fables/ 301
+/en/collections/en-collection-aesops-fables/ /en/collections/aesop-s-fables/ 301
 /en/collections/en-collection-akbar-birbal /en/collections/akbar-birbal/ 301
 /en/collections/en-collection-akbar-birbal.html /en/collections/akbar-birbal/ 301
 /en/collections/en-collection-akbar-birbal/ /en/collections/akbar-birbal/ 301
@@ -89,16 +88,14 @@
 /en/collections/en-collection-vikram-vetal /en/collections/vikram-vetal/ 301
 /en/collections/en-collection-vikram-vetal.html /en/collections/vikram-vetal/ 301
 /en/collections/en-collection-vikram-vetal/ /en/collections/vikram-vetal/ 301
-/en/collections/aesop-s-fables /en/collections/aesops-fables/ 301
-/en/collections/aesop-s-fables/ /en/collections/aesops-fables/ 301
 
 # TA Legacy Collections
-/ta/collections/ta-collection-aesop-s-fables /ta/collections/aesops-fables/ 301
-/ta/collections/ta-collection-aesop-s-fables.html /ta/collections/aesops-fables/ 301
-/ta/collections/ta-collection-aesop-s-fables/ /ta/collections/aesops-fables/ 301
-/ta/collections/ta-collection-aesops-fables /ta/collections/aesops-fables/ 301
-/ta/collections/ta-collection-aesops-fables.html /ta/collections/aesops-fables/ 301
-/ta/collections/ta-collection-aesops-fables/ /ta/collections/aesops-fables/ 301
+/ta/collections/ta-collection-aesop-s-fables /ta/collections/aesop-s-fables/ 301
+/ta/collections/ta-collection-aesop-s-fables.html /ta/collections/aesop-s-fables/ 301
+/ta/collections/ta-collection-aesop-s-fables/ /ta/collections/aesop-s-fables/ 301
+/ta/collections/ta-collection-aesops-fables /ta/collections/aesop-s-fables/ 301
+/ta/collections/ta-collection-aesops-fables.html /ta/collections/aesop-s-fables/ 301
+/ta/collections/ta-collection-aesops-fables/ /ta/collections/aesop-s-fables/ 301
 /ta/collections/ta-collection-akbar-birbal /ta/collections/akbar-birbal/ 301
 /ta/collections/ta-collection-akbar-birbal.html /ta/collections/akbar-birbal/ 301
 /ta/collections/ta-collection-akbar-birbal/ /ta/collections/akbar-birbal/ 301
@@ -135,16 +132,14 @@
 /ta/collections/ta-collection-vikram-vetal /ta/collections/vikram-vetal/ 301
 /ta/collections/ta-collection-vikram-vetal.html /ta/collections/vikram-vetal/ 301
 /ta/collections/ta-collection-vikram-vetal/ /ta/collections/vikram-vetal/ 301
-/ta/collections/aesop-s-fables /ta/collections/aesops-fables/ 301
-/ta/collections/aesop-s-fables/ /ta/collections/aesops-fables/ 301
 
 # HI Legacy Collections
-/hi/collections/hi-collection-aesop-s-fables /hi/collections/aesops-fables/ 301
-/hi/collections/hi-collection-aesop-s-fables.html /hi/collections/aesops-fables/ 301
-/hi/collections/hi-collection-aesop-s-fables/ /hi/collections/aesops-fables/ 301
-/hi/collections/hi-collection-aesops-fables /hi/collections/aesops-fables/ 301
-/hi/collections/hi-collection-aesops-fables.html /hi/collections/aesops-fables/ 301
-/hi/collections/hi-collection-aesops-fables/ /hi/collections/aesops-fables/ 301
+/hi/collections/hi-collection-aesop-s-fables /hi/collections/aesop-s-fables/ 301
+/hi/collections/hi-collection-aesop-s-fables.html /hi/collections/aesop-s-fables/ 301
+/hi/collections/hi-collection-aesop-s-fables/ /hi/collections/aesop-s-fables/ 301
+/hi/collections/hi-collection-aesops-fables /hi/collections/aesop-s-fables/ 301
+/hi/collections/hi-collection-aesops-fables.html /hi/collections/aesop-s-fables/ 301
+/hi/collections/hi-collection-aesops-fables/ /hi/collections/aesop-s-fables/ 301
 /hi/collections/hi-collection-akbar-birbal /hi/collections/akbar-birbal/ 301
 /hi/collections/hi-collection-akbar-birbal.html /hi/collections/akbar-birbal/ 301
 /hi/collections/hi-collection-akbar-birbal/ /hi/collections/akbar-birbal/ 301
@@ -181,16 +176,14 @@
 /hi/collections/hi-collection-vikram-vetal /hi/collections/vikram-vetal/ 301
 /hi/collections/hi-collection-vikram-vetal.html /hi/collections/vikram-vetal/ 301
 /hi/collections/hi-collection-vikram-vetal/ /hi/collections/vikram-vetal/ 301
-/hi/collections/aesop-s-fables /hi/collections/aesops-fables/ 301
-/hi/collections/aesop-s-fables/ /hi/collections/aesops-fables/ 301
 
 # ZH Legacy Collections
-/zh/collections/zh-collection-aesop-s-fables /zh/collections/aesops-fables/ 301
-/zh/collections/zh-collection-aesop-s-fables.html /zh/collections/aesops-fables/ 301
-/zh/collections/zh-collection-aesop-s-fables/ /zh/collections/aesops-fables/ 301
-/zh/collections/zh-collection-aesops-fables /zh/collections/aesops-fables/ 301
-/zh/collections/zh-collection-aesops-fables.html /zh/collections/aesops-fables/ 301
-/zh/collections/zh-collection-aesops-fables/ /zh/collections/aesops-fables/ 301
+/zh/collections/zh-collection-aesop-s-fables /zh/collections/aesop-s-fables/ 301
+/zh/collections/zh-collection-aesop-s-fables.html /zh/collections/aesop-s-fables/ 301
+/zh/collections/zh-collection-aesop-s-fables/ /zh/collections/aesop-s-fables/ 301
+/zh/collections/zh-collection-aesops-fables /zh/collections/aesop-s-fables/ 301
+/zh/collections/zh-collection-aesops-fables.html /zh/collections/aesop-s-fables/ 301
+/zh/collections/zh-collection-aesops-fables/ /zh/collections/aesop-s-fables/ 301
 /zh/collections/zh-collection-akbar-birbal /zh/collections/akbar-birbal/ 301
 /zh/collections/zh-collection-akbar-birbal.html /zh/collections/akbar-birbal/ 301
 /zh/collections/zh-collection-akbar-birbal/ /zh/collections/akbar-birbal/ 301
@@ -227,16 +220,14 @@
 /zh/collections/zh-collection-vikram-vetal /zh/collections/vikram-vetal/ 301
 /zh/collections/zh-collection-vikram-vetal.html /zh/collections/vikram-vetal/ 301
 /zh/collections/zh-collection-vikram-vetal/ /zh/collections/vikram-vetal/ 301
-/zh/collections/aesop-s-fables /zh/collections/aesops-fables/ 301
-/zh/collections/aesop-s-fables/ /zh/collections/aesops-fables/ 301
 
 # ML Legacy Collections
-/ml/collections/ml-collection-aesop-s-fables /ml/collections/aesops-fables/ 301
-/ml/collections/ml-collection-aesop-s-fables.html /ml/collections/aesops-fables/ 301
-/ml/collections/ml-collection-aesop-s-fables/ /ml/collections/aesops-fables/ 301
-/ml/collections/ml-collection-aesops-fables /ml/collections/aesops-fables/ 301
-/ml/collections/ml-collection-aesops-fables.html /ml/collections/aesops-fables/ 301
-/ml/collections/ml-collection-aesops-fables/ /ml/collections/aesops-fables/ 301
+/ml/collections/ml-collection-aesop-s-fables /ml/collections/aesop-s-fables/ 301
+/ml/collections/ml-collection-aesop-s-fables.html /ml/collections/aesop-s-fables/ 301
+/ml/collections/ml-collection-aesop-s-fables/ /ml/collections/aesop-s-fables/ 301
+/ml/collections/ml-collection-aesops-fables /ml/collections/aesop-s-fables/ 301
+/ml/collections/ml-collection-aesops-fables.html /ml/collections/aesop-s-fables/ 301
+/ml/collections/ml-collection-aesops-fables/ /ml/collections/aesop-s-fables/ 301
 /ml/collections/ml-collection-akbar-birbal /ml/collections/akbar-birbal/ 301
 /ml/collections/ml-collection-akbar-birbal.html /ml/collections/akbar-birbal/ 301
 /ml/collections/ml-collection-akbar-birbal/ /ml/collections/akbar-birbal/ 301
@@ -273,16 +264,14 @@
 /ml/collections/ml-collection-vikram-vetal /ml/collections/vikram-vetal/ 301
 /ml/collections/ml-collection-vikram-vetal.html /ml/collections/vikram-vetal/ 301
 /ml/collections/ml-collection-vikram-vetal/ /ml/collections/vikram-vetal/ 301
-/ml/collections/aesop-s-fables /ml/collections/aesops-fables/ 301
-/ml/collections/aesop-s-fables/ /ml/collections/aesops-fables/ 301
 
 # TE Legacy Collections
-/te/collections/te-collection-aesop-s-fables /te/collections/aesops-fables/ 301
-/te/collections/te-collection-aesop-s-fables.html /te/collections/aesops-fables/ 301
-/te/collections/te-collection-aesop-s-fables/ /te/collections/aesops-fables/ 301
-/te/collections/te-collection-aesops-fables /te/collections/aesops-fables/ 301
-/te/collections/te-collection-aesops-fables.html /te/collections/aesops-fables/ 301
-/te/collections/te-collection-aesops-fables/ /te/collections/aesops-fables/ 301
+/te/collections/te-collection-aesop-s-fables /te/collections/aesop-s-fables/ 301
+/te/collections/te-collection-aesop-s-fables.html /te/collections/aesop-s-fables/ 301
+/te/collections/te-collection-aesop-s-fables/ /te/collections/aesop-s-fables/ 301
+/te/collections/te-collection-aesops-fables /te/collections/aesop-s-fables/ 301
+/te/collections/te-collection-aesops-fables.html /te/collections/aesop-s-fables/ 301
+/te/collections/te-collection-aesops-fables/ /te/collections/aesop-s-fables/ 301
 /te/collections/te-collection-akbar-birbal /te/collections/akbar-birbal/ 301
 /te/collections/te-collection-akbar-birbal.html /te/collections/akbar-birbal/ 301
 /te/collections/te-collection-akbar-birbal/ /te/collections/akbar-birbal/ 301
@@ -319,16 +308,14 @@
 /te/collections/te-collection-vikram-vetal /te/collections/vikram-vetal/ 301
 /te/collections/te-collection-vikram-vetal.html /te/collections/vikram-vetal/ 301
 /te/collections/te-collection-vikram-vetal/ /te/collections/vikram-vetal/ 301
-/te/collections/aesop-s-fables /te/collections/aesops-fables/ 301
-/te/collections/aesop-s-fables/ /te/collections/aesops-fables/ 301
 
 # KN Legacy Collections
-/kn/collections/kn-collection-aesop-s-fables /kn/collections/aesops-fables/ 301
-/kn/collections/kn-collection-aesop-s-fables.html /kn/collections/aesops-fables/ 301
-/kn/collections/kn-collection-aesop-s-fables/ /kn/collections/aesops-fables/ 301
-/kn/collections/kn-collection-aesops-fables /kn/collections/aesops-fables/ 301
-/kn/collections/kn-collection-aesops-fables.html /kn/collections/aesops-fables/ 301
-/kn/collections/kn-collection-aesops-fables/ /kn/collections/aesops-fables/ 301
+/kn/collections/kn-collection-aesop-s-fables /kn/collections/aesop-s-fables/ 301
+/kn/collections/kn-collection-aesop-s-fables.html /kn/collections/aesop-s-fables/ 301
+/kn/collections/kn-collection-aesop-s-fables/ /kn/collections/aesop-s-fables/ 301
+/kn/collections/kn-collection-aesops-fables /kn/collections/aesop-s-fables/ 301
+/kn/collections/kn-collection-aesops-fables.html /kn/collections/aesop-s-fables/ 301
+/kn/collections/kn-collection-aesops-fables/ /kn/collections/aesop-s-fables/ 301
 /kn/collections/kn-collection-akbar-birbal /kn/collections/akbar-birbal/ 301
 /kn/collections/kn-collection-akbar-birbal.html /kn/collections/akbar-birbal/ 301
 /kn/collections/kn-collection-akbar-birbal/ /kn/collections/akbar-birbal/ 301
@@ -365,16 +352,14 @@
 /kn/collections/kn-collection-vikram-vetal /kn/collections/vikram-vetal/ 301
 /kn/collections/kn-collection-vikram-vetal.html /kn/collections/vikram-vetal/ 301
 /kn/collections/kn-collection-vikram-vetal/ /kn/collections/vikram-vetal/ 301
-/kn/collections/aesop-s-fables /kn/collections/aesops-fables/ 301
-/kn/collections/aesop-s-fables/ /kn/collections/aesops-fables/ 301
 
 # MR Legacy Collections
-/mr/collections/mr-collection-aesop-s-fables /mr/collections/aesops-fables/ 301
-/mr/collections/mr-collection-aesop-s-fables.html /mr/collections/aesops-fables/ 301
-/mr/collections/mr-collection-aesop-s-fables/ /mr/collections/aesops-fables/ 301
-/mr/collections/mr-collection-aesops-fables /mr/collections/aesops-fables/ 301
-/mr/collections/mr-collection-aesops-fables.html /mr/collections/aesops-fables/ 301
-/mr/collections/mr-collection-aesops-fables/ /mr/collections/aesops-fables/ 301
+/mr/collections/mr-collection-aesop-s-fables /mr/collections/aesop-s-fables/ 301
+/mr/collections/mr-collection-aesop-s-fables.html /mr/collections/aesop-s-fables/ 301
+/mr/collections/mr-collection-aesop-s-fables/ /mr/collections/aesop-s-fables/ 301
+/mr/collections/mr-collection-aesops-fables /mr/collections/aesop-s-fables/ 301
+/mr/collections/mr-collection-aesops-fables.html /mr/collections/aesop-s-fables/ 301
+/mr/collections/mr-collection-aesops-fables/ /mr/collections/aesop-s-fables/ 301
 /mr/collections/mr-collection-akbar-birbal /mr/collections/akbar-birbal/ 301
 /mr/collections/mr-collection-akbar-birbal.html /mr/collections/akbar-birbal/ 301
 /mr/collections/mr-collection-akbar-birbal/ /mr/collections/akbar-birbal/ 301
@@ -411,8 +396,6 @@
 /mr/collections/mr-collection-vikram-vetal /mr/collections/vikram-vetal/ 301
 /mr/collections/mr-collection-vikram-vetal.html /mr/collections/vikram-vetal/ 301
 /mr/collections/mr-collection-vikram-vetal/ /mr/collections/vikram-vetal/ 301
-/mr/collections/aesop-s-fables /mr/collections/aesops-fables/ 301
-/mr/collections/aesop-s-fables/ /mr/collections/aesops-fables/ 301
 
 /en/collections/en-collection-:name /en/collections/:name/ 301
 /ta/collections/ta-collection-:name /ta/collections/:name/ 301

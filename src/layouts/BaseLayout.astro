@@ -48,7 +48,8 @@ const {
 const siteUrl = brandConfig.siteUrl.replace(/\/$/, '');
 const rawPath = Astro.url.pathname || '/';
 const normalizedPath = rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
-const fullCanonicalUrl = canonicalUrl || `${siteUrl}${normalizedPath}`;
+const isRootHome = normalizedPath === '/' || rawPath === '';
+const fullCanonicalUrl = canonicalUrl || (isRootHome ? `${siteUrl}/` : `${siteUrl}${normalizedPath}`);
 const localizedInfo = (brandConfig.localizedBrand as Record<string, any>)[lang] || brandConfig.localizedBrand.en;
 const defaultTitle = localizedInfo?.title || brandConfig.homeTitle;
 const defaultDesc = localizedInfo?.metaDescription || brandConfig.homeMetaDescription;
@@ -61,11 +62,18 @@ const currentLangObj = getLanguageMeta(lang);
 
 // Compute alternate hreflang links
 const cleanSubPath = normalizedPath.replace(/^\/[a-z]{2}(\/|$)/, '/');
-const hreflangLinks = supportedLanguages.map(l => ({
-  code: l.code,
-  href: `${siteUrl}/${l.code}${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`
-}));
-const xDefaultHref = `${siteUrl}/en${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`;
+const isSubHome = cleanSubPath === '/' || cleanSubPath === '';
+
+const hreflangLinks = supportedLanguages.map(l => {
+  if (l.code === 'en' && isSubHome) {
+    return { code: l.code, href: `${siteUrl}/` };
+  }
+  return {
+    code: l.code,
+    href: `${siteUrl}/${l.code}${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`
+  };
+});
+const xDefaultHref = isSubHome ? `${siteUrl}/` : `${siteUrl}/en${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`;
 
 // Locales mapping for Open Graph
 const ogLocaleMap: Record<string, string> = {

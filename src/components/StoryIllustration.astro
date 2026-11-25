@@ -11,7 +11,7 @@ interface Props {
     keywords?: string[];
     image?: string;
   };
-  size?: 'card' | 'hero' | 'compact';
+  size?: 'card' | 'hero' | 'compact' | 'category';
   lang?: string;
   class?: string;
 }
@@ -22,15 +22,19 @@ const localizedLabel = visual.label[lang] || visual.label['en'] || visual.label[
 
 const isHero = size === 'hero';
 const isCompact = size === 'compact';
+const isCategory = size === 'category';
+const primaryIcon = visual.icon ? visual.icon.split(' ')[0] : '📖';
 ---
 
 <div
   class={`relative overflow-hidden flex items-center justify-center select-none bg-linear-to-br ${visual.bgGradient} ${
     isHero
       ? 'w-full aspect-16/9 sm:aspect-21/9 rounded-3xl shadow-2xl border-2 border-white/30 dark:border-white/15'
-      : (isCompact
-          ? 'w-full aspect-16/10 rounded-xl shadow-xs border border-white/15'
-          : 'w-full aspect-16/10 rounded-2xl shadow-md border border-white/20 hover:shadow-xl transition-shadow')
+      : (isCategory
+          ? 'w-full aspect-21/9 sm:aspect-16/7 rounded-xl shadow-xs border border-white/20'
+          : (isCompact
+              ? 'w-full aspect-16/10 rounded-xl shadow-xs border border-white/15'
+              : 'w-full aspect-16/10 rounded-2xl shadow-md border border-white/20 hover:shadow-xl transition-shadow'))
   } ${extraClass}`}
 >
   <!-- Real Story / Collection Illustration Thumbnail (when available) -->
@@ -121,35 +125,57 @@ const isCompact = size === 'compact';
   </svg>
 
   <!-- Central Character & Motif Emblem -->
-  <div class="relative z-10 flex flex-col items-center justify-center p-3 text-center space-y-2 transition-transform duration-300 group-hover:scale-105">
-    
-    <!-- Iconic Floating Medallion with Glowing Halo -->
-    <div
-      class={`flex items-center justify-center rounded-2xl bg-black/25 backdrop-blur-md border border-white/40 shadow-xl ${
-        isHero
-          ? 'w-24 h-24 sm:w-28 sm:h-28 text-4xl sm:text-5xl ring-4 ring-white/30 shadow-2xl'
-          : (isCompact ? 'w-12 h-12 text-2xl' : 'w-16 h-16 sm:w-18 sm:h-18 text-3xl ring-2 ring-white/30 shadow-lg')
-      }`}
-      style={{ borderColor: visual.accentColor }}
-    >
-      <span class="filter drop-shadow-lg tracking-widest leading-none">{visual.icon}</span>
-    </div>
-
-    <!-- Motif Title Tag (Hero & Card) -->
-    {!isCompact && (
-      <div class="max-w-[92%] pt-0.5">
+  {story.image ? (
+    <div class="relative z-10 w-full h-full p-2.5 sm:p-3 flex flex-col justify-between pointer-events-none">
+      <div class="flex items-center justify-between">
         <span
-          class={`inline-block font-black tracking-wide px-3 py-1 rounded-full text-white bg-black/50 backdrop-blur-md border border-white/25 shadow-md line-clamp-1 ${
-            isHero ? 'text-xs sm:text-sm font-bold' : 'text-[10px] sm:text-[11px]'
-          }`}
-          style={{ borderColor: `${visual.accentColor}B3` }}
+          class="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-black/50 backdrop-blur-md border border-white/30 text-base shadow-md"
+          style={{ borderColor: visual.accentColor }}
         >
-          {localizedLabel}
+          {primaryIcon}
         </span>
       </div>
-    )}
+      {!isCompact && !isCategory && (
+        <div class="max-w-[95%]">
+          <span
+            class={`inline-block font-bold px-2.5 py-0.5 rounded-full text-white bg-black/60 backdrop-blur-md border border-white/25 shadow-sm line-clamp-1 ${
+              isHero ? 'text-xs sm:text-sm' : 'text-[10px]'
+            }`}
+          >
+            {localizedLabel}
+          </span>
+        </div>
+      )}
+    </div>
+  ) : (
+    <div class="relative z-10 flex flex-col items-center justify-center p-2 text-center space-y-1.5 transition-transform duration-300 group-hover:scale-105">
+      <!-- Iconic Floating Medallion with Glowing Halo -->
+      <div
+        class={`flex items-center justify-center rounded-2xl bg-black/25 backdrop-blur-md border border-white/40 shadow-xl ${
+          isHero
+            ? 'w-24 h-24 sm:w-28 sm:h-28 text-4xl sm:text-5xl ring-4 ring-white/30 shadow-2xl'
+            : (isCompact || isCategory ? 'w-10 h-10 text-xl' : 'w-14 h-14 sm:w-16 sm:h-16 text-2xl ring-2 ring-white/30 shadow-lg')
+        }`}
+        style={{ borderColor: visual.accentColor }}
+      >
+        <span class="filter drop-shadow-lg leading-none">{primaryIcon}</span>
+      </div>
 
-  </div>
+      <!-- Motif Title Tag (Hero & Card) -->
+      {!isCompact && !isCategory && (
+        <div class="max-w-[92%] pt-0.5">
+          <span
+            class={`inline-block font-black tracking-wide px-3 py-1 rounded-full text-white bg-black/50 backdrop-blur-md border border-white/25 shadow-md line-clamp-1 ${
+              isHero ? 'text-xs sm:text-sm font-bold' : 'text-[10px] sm:text-[11px]'
+            }`}
+            style={{ borderColor: `${visual.accentColor}B3` }}
+          >
+            {localizedLabel}
+          </span>
+        </div>
+      )}
+    </div>
+  )}
 
   <!-- Ambient Bottom Decorative Lighting Edge -->
   <div
