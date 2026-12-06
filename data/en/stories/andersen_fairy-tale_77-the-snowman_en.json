@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "\"It crackles so delightfully within me!\" said the Snowman, gazing with coal-black eyes across the snowy yard. \"The biting frost is delicious! But tell me, old watchdog, what is tha...",
+  "summary": "\"It crackles so delightfully within me!\" said the Snowman, gazing with coal-black eyes across the snowy yard.",
   "keywords": [
     "hans christian andersen",
     "the snowman",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "watching",
+      "meaning": "a key descriptive term expressing watching in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "gazing",
+      "meaning": "a key descriptive term expressing gazing in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "across",
+      "meaning": "an essential word used in the narrative of this fable"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Which moment in \"The Snowman\" stayed with you the longest, and why?",
+  "activity": "Pick one sentence from \"The Snowman\" that you found especially poetic and copy it into a notebook.",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In Baghdad lived a wealthy silk merchant whose daughter, Safiya, was renowned for her mastery of mathematics, commerce, and strategic games. Many suitors sought her hand, but sh...",
+  "summary": "In Baghdad lived a wealthy silk merchant whose daughter, Safiya, was renowned for her mastery of mathematics, commerce, and strategic games.",
   "keywords": [
     "arabian nights",
     "the merchant's daughter and the prince of al-irak",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "disguised",
+      "meaning": "a key descriptive term expressing disguised in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "traveling",
+      "meaning": "a key descriptive term expressing traveling in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "ministers",
+      "meaning": "a key descriptive term expressing ministers in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Merchant's Daughter and the Prince of Al-Irak\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Merchant's Daughter and the Prince of Al-Irak\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

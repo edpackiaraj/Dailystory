@@ -28,7 +28,7 @@
   "moral": "Keen observation and disciplined scientific reasoning can solve difficult challenges that physical force cannot.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Archimedes conducting water displacement experiment with the golden crown in ancient Syracuse.",
-  "word_count": 650,
+  "word_count": 627,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -81,20 +81,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "word": "density",
-      "meaning": "the amount of mass contained within a given unit of physical volume"
-    },
-    {
-      "word": "displacement",
-      "meaning": "the moving of water or liquid out of its place when an object is submerged"
-    },
-    {
-      "word": "buoyancy",
-      "meaning": "the upward force exerted by a fluid that opposes the weight of an immersed object"
-    },
-    {
       "word": "consecrated",
       "meaning": "declared sacred or dedicated solemnly to a religious or noble purpose"
+    },
+    {
+      "word": "magnificent",
+      "meaning": "an essential word used in the narrative of this fable"
+    },
+    {
+      "word": "philosopher",
+      "meaning": "a key descriptive term expressing philosopher in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,7 +109,11 @@
   ],
   "reflection_prompt": "Think of a time when a simple everyday observation helped you understand a puzzling problem.",
   "activity": "Fill a transparent glass brim-full with water over a shallow plate. Gently lower an apple, a stone, and a metal spoon to observe how much water each displaces.",
-  "mood": "wonder",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How a warm bath in Syracuse led to the most famous shout in scientific history.",
   "series_id": "science-pioneers",
   "part_number": 1,

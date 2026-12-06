@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In an ancient city lived a poor weaver who was celebrated among his neighbors for his profound piety, contentment, and unwavering trust in divine providence. Though he laboured ...",
+  "summary": "In an ancient city lived a poor weaver who was celebrated among his neighbors for his profound piety, contentment, and unwavering trust in divine providence.",
   "keywords": [
     "arabian nights",
     "the devout israelite",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "astonishment",
+      "meaning": "great surprise or amazement"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "celebrated",
+      "meaning": "an essential word used in the narrative of this fable"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "providence",
+      "meaning": "protective care and guidance provided by nature or destiny"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Devout Weaver\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Devout Weaver\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

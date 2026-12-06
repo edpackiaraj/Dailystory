@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In Damascus lived an eminent scholar and poet named Al-Muntajib, celebrated for his profound learning in philosophy and his unyielding defense of the rights of the common people...",
+  "summary": "In Damascus lived an eminent scholar and poet named Al-Muntajib, celebrated for his profound learning in philosophy and his unyielding defense of the rights of the common people.",
   "keywords": [
     "arabian nights",
     "the mad lover",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "marketplace",
+      "meaning": "a key descriptive term expressing marketplace in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "philosopher",
+      "meaning": "a key descriptive term expressing philosopher in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "celebrated",
+      "meaning": "an essential word used in the narrative of this fable"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Wise Poet of Damascus\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Wise Poet of Damascus\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

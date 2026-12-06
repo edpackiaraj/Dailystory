@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "philosopher",
+      "meaning": "a key descriptive term expressing philosopher in the narrative"
+    },
+    {
+      "word": "eradicated",
+      "meaning": "completely destroyed, wiped out, or eliminated from existence"
+    },
+    {
+      "word": "village",
+      "meaning": "a key descriptive term expressing village in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

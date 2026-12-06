@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "In a quiet village, little Knud and little Johanne grew up as playmates under the shade of an old weeping willow tree. Knud loved Johanne with all his tender heart; they shared gin...",
+  "summary": "In a quiet village, little Knud and little Johanne grew up as playmates under the shade of an old weeping willow tree.",
   "keywords": [
     "hans christian andersen",
     "under the willow tree",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "exhausted",
+      "meaning": "drained of all physical strength or energy; completely tired"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "nobleman",
+      "meaning": "a key descriptive term expressing nobleman in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "village",
+      "meaning": "a key descriptive term expressing village in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Which moment in \"Under the Willow Tree\" stayed with you the longest, and why?",
+  "activity": "Pick one sentence from \"Under the Willow Tree\" that you found especially poetic and copy it into a notebook.",
   "mood": [
     "calm",
     "curious",

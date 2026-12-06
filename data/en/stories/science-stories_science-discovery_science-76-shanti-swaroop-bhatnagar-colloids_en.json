@@ -14,7 +14,7 @@
   "source_edition": "CSIR Diamond Jubilee Archives (2002); Biographical Memoirs of Fellows of the Royal Society (1962)",
   "authenticity_note": "Documents Bhatnagar's invention of the Bhatnagar-Mathur magnetic balance to study chemical reactions and diamagnetism, his industrial solution to mud coagulation in oil drilling, and his establishment of twelve national CSIR laboratories.",
   "summary": "An imaginative physical chemist invented a super-sensitive magnetic balance to study molecules, solved industrial oil drilling crises, and built twelve premier national research institutes across independent India.",
-  "content": "In 1928, at the chemical laboratories of Punjab University in Lahore, Professor Shanti Swaroop Bhatnagar was fascinated by the subtle magnetic forces that govern molecules. When matter is placed in a magnetic field, it either aligns with the field (**paramagnetism**) or is faintly repelled (**diamagnetism**).\n\nTo measure these infinitesimal magnetic changes during chemical reactions, Bhatnagar partnered with physicist K. N. Mathur.\n\nTogether, they invented the **Bhatnagar-Mathur Magnetic Interference Balance** (1928). By combining magnetic deflection with optical interference fringes, their apparatus achieved a sensitivity orders of magnitude greater than any existing device.\n\nWith this instrument, Bhatnagar pioneered a brand new branch of physical chemistry: **Magnetochemistry**. In 1934, he authored the world's first definitive textbook on the subject, *Physical Principles and Applications of Magnetochemistry*, published by Macmillan in London.\n\nBhatnagar was not only a theorist; he had an uncanny knack for industrial problem-solving.\n\nWhen the Attock Oil Company in Rawalpindi drilled for petroleum, their drill bits encountered heavy saline mud that instantly solidified into a jelly-like mass, seizing drilling machinery and costing millions. Experts from England threw up their hands.\n\nBhatnagar visited the oil wells. He recognized the crisis as a problem in **colloid chemistry**. He introduced an organic protective colloid: an extract of Indian gum (*Indian gum acacia*). The gum molecules coated the mud particles, preventing coagulation and keeping the slurry flowing smoothly even under high salinity!\n\nThe overjoyed oil company awarded Bhatnagar a massive personal fortune of 100,000 rupees. Bhatnagar refused to keep a single penny for himself, donating the entire sum to university research laboratories.\n\nIn 1940, seeing World War II isolate India from global supplies, Bhatnagar collaborated with Sir A. Ramaswami Mudaliar to establish the **Council of Scientific and Industrial Research (CSIR)**.\n\nWith Prime Minister Nehru's enthusiastic support after 1947, Bhatnagar became a tireless builder of scientific infrastructure. In just a few years, he established twelve world-class national laboratories across India—including the National Physical Laboratory in New Delhi, the National Chemical Laboratory in Pune, the Central Drug Research Institute in Lucknow, and the Central Glass and Ceramic Research Institute in Kolkata. Today, India's most prestigious annual prize for young scientists bears his name: the **Shanti Swaroop Bhatnagar Award**.",
+  "content": "In 1928, at the chemical laboratories of Punjab University in Lahore, Professor Shanti Swaroop Bhatnagar was fascinated by the subtle magnetic forces that govern molecules. When matter is placed in a magnetic field, it either aligns with the field (paramagnetism) or is faintly repelled (diamagnetism).\n\nTo measure these infinitesimal magnetic changes during chemical reactions, Bhatnagar partnered with physicist K. N. Mathur.\n\nTogether, they invented the Bhatnagar-Mathur Magnetic Interference Balance (1928). By combining magnetic deflection with optical interference fringes, their apparatus achieved a sensitivity orders of magnitude greater than any existing device.\n\nWith this instrument, Bhatnagar pioneered a brand new branch of physical chemistry: Magnetochemistry. In 1934, he authored the world's first definitive textbook on the subject, Physical Principles and Applications of Magnetochemistry, published by Macmillan in London.\n\nBhatnagar was not only a theorist; he had an uncanny knack for industrial problem-solving.\n\nWhen the Attock Oil Company in Rawalpindi drilled for petroleum, their drill bits encountered heavy saline mud that instantly solidified into a jelly-like mass, seizing drilling machinery and costing millions. Experts from England threw up their hands.\n\nBhatnagar visited the oil wells. He recognized the crisis as a problem in colloid chemistry. He introduced an organic protective colloid: an extract of Indian gum (Indian gum acacia). The gum molecules coated the mud particles, preventing coagulation and keeping the slurry flowing smoothly even under high salinity!\n\nThe overjoyed oil company awarded Bhatnagar a massive personal fortune of 100,000 rupees. Bhatnagar refused to keep a single penny for himself, donating the entire sum to university research laboratories.\n\nIn 1940, seeing World War II isolate India from global supplies, Bhatnagar collaborated with Sir A. Ramaswami Mudaliar to establish the Council of Scientific and Industrial Research (CSIR).\n\nWith Prime Minister Nehru's enthusiastic support after 1947, Bhatnagar became a tireless builder of scientific infrastructure. In just a few years, he established twelve world-class national laboratories across India—including the National Physical Laboratory in New Delhi, the National Chemical Laboratory in Pune, the Central Drug Research Institute in Lucknow, and the Central Glass and Ceramic Research Institute in Kolkata. Today, India's most prestigious annual prize for young scientists bears his name: the Shanti Swaroop Bhatnagar Award.",
   "stem_vocabulary": [
     {
       "term": "Magnetochemistry",
@@ -51,9 +51,9 @@
         "Textile dyeing",
         "Food gastronomy"
       ],
-      "correct_index": 0,
       "explanation": "Bhatnagar pioneered magnetochemistry, studying how magnetic fields interact with chemical bonds.",
-      "hint": "The chemistry of magnetic properties."
+      "hint": "The chemistry of magnetic properties.",
+      "answerIndex": 0
     },
     {
       "question": "What premier national scientific organization did Bhatnagar build, establishing twelve national laboratories across India?",
@@ -63,19 +63,78 @@
         "British Royal Mint",
         "Federal Reserve"
       ],
-      "correct_index": 0,
       "explanation": "Bhatnagar was the founding director-general of CSIR, establishing national labs across India.",
-      "hint": "Council of Scientific and Industrial Research."
+      "hint": "Council of Scientific and Industrial Research.",
+      "answerIndex": 0
     }
   ],
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Shanti Swaroop Bhatnagar and CSIR Laboratories",
-  "full_text": "In 1928, at the chemical laboratories of Punjab University in Lahore, Professor Shanti Swaroop Bhatnagar was fascinated by the subtle magnetic forces that govern molecules. When matter is placed in a magnetic field, it either aligns with the field (**paramagnetism**) or is faintly repelled (**diamagnetism**).\n\nTo measure these infinitesimal magnetic changes during chemical reactions, Bhatnagar partnered with physicist K. N. Mathur.\n\nTogether, they invented the **Bhatnagar-Mathur Magnetic Interference Balance** (1928). By combining magnetic deflection with optical interference fringes, their apparatus achieved a sensitivity orders of magnitude greater than any existing device.\n\nWith this instrument, Bhatnagar pioneered a brand new branch of physical chemistry: **Magnetochemistry**. In 1934, he authored the world's first definitive textbook on the subject, *Physical Principles and Applications of Magnetochemistry*, published by Macmillan in London.\n\nBhatnagar was not only a theorist; he had an uncanny knack for industrial problem-solving.\n\nWhen the Attock Oil Company in Rawalpindi drilled for petroleum, their drill bits encountered heavy saline mud that instantly solidified into a jelly-like mass, seizing drilling machinery and costing millions. Experts from England threw up their hands.\n\nBhatnagar visited the oil wells. He recognized the crisis as a problem in **colloid chemistry**. He introduced an organic protective colloid: an extract of Indian gum (*Indian gum acacia*). The gum molecules coated the mud particles, preventing coagulation and keeping the slurry flowing smoothly even under high salinity!\n\nThe overjoyed oil company awarded Bhatnagar a massive personal fortune of 100,000 rupees. Bhatnagar refused to keep a single penny for himself, donating the entire sum to university research laboratories.\n\nIn 1940, seeing World War II isolate India from global supplies, Bhatnagar collaborated with Sir A. Ramaswami Mudaliar to establish the **Council of Scientific and Industrial Research (CSIR)**.\n\nWith Prime Minister Nehru's enthusiastic support after 1947, Bhatnagar became a tireless builder of scientific infrastructure. In just a few years, he established twelve world-class national laboratories across India—including the National Physical Laboratory in New Delhi, the National Chemical Laboratory in Pune, the Central Drug Research Institute in Lucknow, and the Central Glass and Ceramic Research Institute in Kolkata. Today, India's most prestigious annual prize for young scientists bears his name: the **Shanti Swaroop Bhatnagar Award**.",
-  "moral": "",
+  "full_text": "In 1928, at the chemical laboratories of Punjab University in Lahore, Professor Shanti Swaroop Bhatnagar was fascinated by the subtle magnetic forces that govern molecules. When matter is placed in a magnetic field, it either aligns with the field (paramagnetism) or is faintly repelled (diamagnetism).\n\nTo measure these infinitesimal magnetic changes during chemical reactions, Bhatnagar partnered with physicist K. N. Mathur.\n\nTogether, they invented the Bhatnagar-Mathur Magnetic Interference Balance (1928). By combining magnetic deflection with optical interference fringes, their apparatus achieved a sensitivity orders of magnitude greater than any existing device.\n\nWith this instrument, Bhatnagar pioneered a brand new branch of physical chemistry: Magnetochemistry. In 1934, he authored the world's first definitive textbook on the subject, Physical Principles and Applications of Magnetochemistry, published by Macmillan in London.\n\nBhatnagar was not only a theorist; he had an uncanny knack for industrial problem-solving.\n\nWhen the Attock Oil Company in Rawalpindi drilled for petroleum, their drill bits encountered heavy saline mud that instantly solidified into a jelly-like mass, seizing drilling machinery and costing millions. Experts from England threw up their hands.\n\nBhatnagar visited the oil wells. He recognized the crisis as a problem in colloid chemistry. He introduced an organic protective colloid: an extract of Indian gum (Indian gum acacia). The gum molecules coated the mud particles, preventing coagulation and keeping the slurry flowing smoothly even under high salinity!\n\nThe overjoyed oil company awarded Bhatnagar a massive personal fortune of 100,000 rupees. Bhatnagar refused to keep a single penny for himself, donating the entire sum to university research laboratories.\n\nIn 1940, seeing World War II isolate India from global supplies, Bhatnagar collaborated with Sir A. Ramaswami Mudaliar to establish the Council of Scientific and Industrial Research (CSIR).\n\nWith Prime Minister Nehru's enthusiastic support after 1947, Bhatnagar became a tireless builder of scientific infrastructure. In just a few years, he established twelve world-class national laboratories across India—including the National Physical Laboratory in New Delhi, the National Chemical Laboratory in Pune, the Central Drug Research Institute in Lucknow, and the Central Glass and Ceramic Research Institute in Kolkata. Today, India's most prestigious annual prize for young scientists bears his name: the Shanti Swaroop Bhatnagar Award.",
+  "moral": "Creative problem-solving in the laboratory can transform raw science into practical solutions for society and industry.",
   "status": "published",
   "reviewed": true,
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "moral_reflection": "",
-  "language": "en"
+  "language": "en",
+  "word_count": 360,
+  "listen_time": "3 min",
+  "reading_level": "Intermediate",
+  "teaser": "An imaginative physical chemist invented a super-sensitive magnetic balance to study molecules, solved industrial oil drilling crises, and built twelve premier national research institutes across independent India.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What high-precision scientific instrument did Bhatnagar and Mathur invent in 1928?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "How did Bhatnagar's knowledge of colloid chemistry solve the petroleum drilling mud problem?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "Why is an autonomous network of public research laboratories (like CSIR) critical for national industrial sovereignty?"
+    }
+  ],
+  "reflection_prompt": "How does the discovery in \"Shanti Swaroop Bhatnagar: Magnetochemistry and the Chain of National Labs\" affect the way we live or understand the universe today?",
+  "activity": "Look up one real-world technology today that depends on the breakthrough in \"Shanti Swaroop Bhatnagar: Magnetochemistry and the Chain of National Labs\".",
+  "vocabulary": [
+    {
+      "word": "Magnetochemistry",
+      "meaning": "The branch of chemistry that studies the magnetic properties of chemical compounds and how magnetic fields interact with electronic structures."
+    },
+    {
+      "word": "Colloid Chemistry",
+      "meaning": "The study of heterogeneous mixtures where microscopic insoluble particles are dispersed throughout another substance."
+    },
+    {
+      "word": "infinitesimal",
+      "meaning": "extremely small, minute, or immeasurably tiny"
+    }
+  ],
+  "keywords": [
+    "magnetochemistry",
+    "colloid chemistry",
+    "infinitesimal",
+    "shanti",
+    "swaroop",
+    "bhatnagar"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

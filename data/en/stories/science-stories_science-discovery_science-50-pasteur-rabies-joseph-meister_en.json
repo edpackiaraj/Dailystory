@@ -51,9 +51,9 @@
         "He exposed it to direct sunlight for a month",
         "He froze it in Arctic ice"
       ],
-      "correct_index": 1,
       "explanation": "Pasteur desiccated spinal cords in sterile glass bottles; longer drying times resulted in progressively weaker virus.",
-      "hint": "He dried nervous tissue inside special sterile flasks."
+      "hint": "He dried nervous tissue inside special sterile flasks.",
+      "answerIndex": 1
     },
     {
       "question": "Why was Louis Pasteur deeply hesitant to administer his vaccine to young Joseph Meister?",
@@ -63,9 +63,9 @@
         "The vaccine was too expensive to make",
         "The boy's mother refused the treatment"
       ],
-      "correct_index": 1,
       "explanation": "As a chemist, Pasteur faced immense legal and ethical liability testing an unproven human vaccine without medical licensing.",
-      "hint": "He lacked medical credentials and feared being branded a murderer if the experiment failed."
+      "hint": "He lacked medical credentials and feared being branded a murderer if the experiment failed.",
+      "answerIndex": 1
     },
     {
       "question": "What famous research institution was founded in Paris using international donations following this victory?",
@@ -75,9 +75,9 @@
         "The Nobel Institute",
         "The Royal Society"
       ],
-      "correct_index": 1,
       "explanation": "Global gratitude for the rabies vaccine funded the creation of the Institut Pasteur in Paris in 1887.",
-      "hint": "It carries Louis Pasteur's own name and remains a premier biomedical institute today."
+      "hint": "It carries Louis Pasteur's own name and remains a premier biomedical institute today.",
+      "answerIndex": 1
     }
   ],
   "moral_reflection": {
@@ -95,5 +95,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 667,
+  "listen_time": "5 min",
+  "reading_level": "Intermediate",
+  "teaser": "On a sweltering July morning in Paris, a terrified mother brought her nine-year-old son, mauled by a rabid dog, to chemist Louis Pasteur.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What was the name of the nine-year-old boy whom Pasteur successfully treated for rabies?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was Pasteur able to vaccinate Joseph Meister *after* he had already been bitten, whereas most modern vaccines must be given before exposure?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "Think about pets in your community today. How did Pasteur's rabies vaccine make our relationship with dogs and cats so much safer?"
+    }
+  ],
+  "reflection_prompt": "What obstacle or skepticism did the scientist in \"Louis Pasteur and the Boy Who Faced the Rabid Wolf\" have to overcome, and how can that inspire your own learning?",
+  "activity": "Draw a simple labeled diagram showing how the discovery or experiment in \"Louis Pasteur and the Boy Who Faced the Rabid Wolf\" works.",
+  "vocabulary": [
+    {
+      "word": "Virulence",
+      "meaning": "The degree of pathogenicity or ability of a microorganism to cause damage and disease to its host."
+    },
+    {
+      "word": "microscope",
+      "meaning": "an optical instrument used for viewing very small objects"
+    },
+    {
+      "word": "compassion",
+      "meaning": "sympathetic concern for the suffering or troubles of others"
+    }
+  ],
+  "keywords": [
+    "virulence",
+    "microscope",
+    "compassion",
+    "louis",
+    "pasteur",
+    "faced"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

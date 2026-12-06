@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "A witty thief in Baghdad broke into the house of an affluent, stingy merchant who never gave a copper to charity. The thief took an embroidered silk coat, a silver washbasin, an...",
+  "summary": "A witty thief in Baghdad broke into the house of an affluent, stingy merchant who never gave a copper to charity.",
   "keywords": [
     "arabian nights",
     "a merry jest of a clever thief",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "conscience",
+      "meaning": "an inner feeling or voice viewed as acting as a guide to the rightness or wrongness of one’s behavior"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "merchant",
+      "meaning": "a person involved in wholesale trade, commerce, and goods exchange"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "midnight",
+      "meaning": "a key descriptive term expressing midnight in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Merry Jest of the Remorseful Thief\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Merry Jest of the Remorseful Thief\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

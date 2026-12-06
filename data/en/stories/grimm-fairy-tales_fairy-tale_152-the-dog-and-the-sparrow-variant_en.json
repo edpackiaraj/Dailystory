@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "A loyal sheepdog, having served a stingy shepherd until his teeth wore down, was cast out into the highway to starve. Sitting weepingly in a ditch, he was befriended by a clever sp...",
+  "summary": "A loyal sheepdog, having served a stingy shepherd until his teeth wore down, was cast out into the highway to starve.",
   "keywords": [
     "grimm fairy tales",
     "the dog and the sparrow variant",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "accidentally",
+      "meaning": "a key descriptive term expressing accidentally in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "destitute",
+      "meaning": "a key descriptive term expressing destitute in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "shepherd",
+      "meaning": "a person who tends, herds, guides, and guards sheep"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What challenge did the hero face in \"The Dog and the Sparrow variant\", and what quality helped them endure?",
+  "activity": "Design a book cover for \"The Dog and the Sparrow variant\" showing its most magical or courageous moment.",
   "mood": [
     "calm",
     "curious",

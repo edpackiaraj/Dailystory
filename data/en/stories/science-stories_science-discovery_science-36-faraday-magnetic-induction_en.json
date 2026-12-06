@@ -51,9 +51,9 @@
         "Only when the iron ring was heated to high temperatures",
         "Only in total darkness under vacuum"
       ],
-      "correct_index": 1,
       "explanation": "Faraday observed that current was induced only when the magnetic field changed—either expanding or collapsing across the conductor.",
-      "hint": "Notice what happened to the galvanometer needle when the battery current was completely steady."
+      "hint": "Notice what happened to the galvanometer needle when the battery current was completely steady.",
+      "answerIndex": 1
     },
     {
       "question": "What childhood occupation gave Faraday access to scientific books despite having no formal schooling?",
@@ -63,9 +63,9 @@
         "Glassblower's assistant",
         "Telegraph operator"
       ],
-      "correct_index": 1,
       "explanation": "Faraday apprenticed to a London bookbinder for seven years, reading science books and encyclopedia articles brought in for binding.",
-      "hint": "He handled pages, stitched bindings, and folded sheets before becoming a chemist's assistant."
+      "hint": "He handled pages, stitched bindings, and folded sheets before becoming a chemist's assistant.",
+      "answerIndex": 1
     },
     {
       "question": "What term did Faraday coin to visualize the invisible magnetic influence curving around a magnet?",
@@ -75,9 +75,9 @@
         "Quantum filaments",
         "Aether vortices"
       ],
-      "correct_index": 1,
       "explanation": "Faraday visualized and named 'lines of force' filling space around magnets and charges, laying the foundation for modern field theory.",
-      "hint": "Think of the iron filings that form curved lines between north and south poles."
+      "hint": "Think of the iron filings that form curved lines between north and south poles.",
+      "answerIndex": 1
     }
   ],
   "moral_reflection": {
@@ -95,5 +95,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 520,
+  "listen_time": "4 min",
+  "reading_level": "Intermediate",
+  "teaser": "A blacksmith's apprentice with no formal schooling coiled insulated copper wire around a soft-iron ring, moved a bar magnet through a hollow coil, and made a galvanometer needle twitch—discovering electromagnetic induction and giving the modern world electric power.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What instrument did Faraday use to detect the small electric currents generated in his coils?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why did earlier scientists fail to produce electricity from magnets when placing a magnet permanently next to a wire?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "Design a simple hand-crank flashlight using a coil of copper wire, a strong neodymium magnet, and an LED bulb. How does continuous shaking or turning keep the light shining?"
+    }
+  ],
+  "reflection_prompt": "How does the discovery in \"Michael Faraday and the Spark from a Magnet\" affect the way we live or understand the universe today?",
+  "activity": "Look up one real-world technology today that depends on the breakthrough in \"Michael Faraday and the Spark from a Magnet\".",
+  "vocabulary": [
+    {
+      "word": "Electromagnetic Induction",
+      "meaning": "The production of an electromotive force (voltage) across an electrical conductor in a changing magnetic field."
+    },
+    {
+      "word": "Lines of Force",
+      "meaning": "Imaginary lines representing the direction and strength of an electric or magnetic field at any point in space."
+    },
+    {
+      "word": "Galvanometer",
+      "meaning": "An instrument for detecting and measuring small electric currents using the deflection of a magnetic needle."
+    }
+  ],
+  "keywords": [
+    "electromagnetic induction",
+    "lines of force",
+    "galvanometer",
+    "michael",
+    "faraday",
+    "spark"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

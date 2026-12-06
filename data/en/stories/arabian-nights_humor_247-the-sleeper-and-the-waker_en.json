@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "Abu al-Hasan was a merry bachelor of Baghdad who inherited a modest fortune, dividing his life with eccentric order: he lived frugally by day, and every evening invited one stra...",
+  "summary": "Abu al-Hasan was a merry bachelor of Baghdad who inherited a modest fortune, dividing his life with eccentric order: he lived frugally by day, and every evening invited one stranger to dine with him in his garden pavilion, under the rule that they should never meet again.",
   "keywords": [
     "arabian nights",
     "the sleeper and the waker",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "eccentric",
+      "meaning": "a key descriptive term expressing eccentric in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "ministers",
+      "meaning": "a key descriptive term expressing ministers in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "courtiers",
+      "meaning": "officials and noble companions attending a royal court"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"The Sleeper and the Waker\", how did resourcefulness or patience change the outcome? Have you ever solved a tricky problem by staying calm?",
+  "activity": "Create a story map of \"The Sleeper and the Waker\" showing the setting, the main challenge, and how clever thinking resolved it.",
   "mood": [
     "calm",
     "curious",

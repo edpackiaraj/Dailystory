@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In the city of Basra lived an affluent merchant named Abu Ali, who fell into such a deep and persistent melancholy that he ceased to smile, closed his shop, and sat in his court...",
+  "summary": "In the city of Basra lived an affluent merchant named Abu Ali, who fell into such a deep and persistent melancholy that he ceased to smile, closed his shop, and sat in his courtyard wrapped in black wool, weeping for no reason whatsoever.",
   "keywords": [
     "arabian nights",
     "tale of the melancholist and the sharper",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "courtyard",
+      "meaning": "a key descriptive term expressing courtyard in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "traveling",
+      "meaning": "a key descriptive term expressing traveling in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "physician",
+      "meaning": "a person qualified to practice medicine"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"The Melancholic Gentleman and the Witty Traveler\", how did resourcefulness or patience change the outcome? Have you ever solved a tricky problem by staying calm?",
+  "activity": "Create a story map of \"The Melancholic Gentleman and the Witty Traveler\" showing the setting, the main challenge, and how clever thinking resolved it.",
   "mood": [
     "calm",
     "curious",

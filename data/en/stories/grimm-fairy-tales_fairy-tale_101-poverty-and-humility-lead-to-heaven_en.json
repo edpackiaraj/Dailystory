@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "There was once a king's son who went out into the world full of thoughtful sorrow, reflecting upon the vanity of earthly pomp and the burdens of worldly crowns. Walking across lone...",
+  "summary": "There was once a king's son who went out into the world full of thoughtful sorrow, reflecting upon the vanity of earthly pomp and the burdens of worldly crowns.",
   "keywords": [
     "grimm fairy tales",
     "poverty and humility lead to heaven",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "humility",
+      "meaning": "a modest or low view of one's own importance"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "walking",
+      "meaning": "a key descriptive term expressing walking in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "sitting",
+      "meaning": "a key descriptive term expressing sitting in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What challenge did the hero face in \"Poverty and Humility Lead to Heaven\", and what quality helped them endure?",
+  "activity": "Design a book cover for \"Poverty and Humility Lead to Heaven\" showing its most magical or courageous moment.",
   "mood": [
     "calm",
     "curious",

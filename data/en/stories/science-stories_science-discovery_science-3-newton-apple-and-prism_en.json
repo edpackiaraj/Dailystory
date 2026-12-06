@@ -27,7 +27,7 @@
   "moral": "Solitude and adversity can become fertile soil for wonder and breakthrough discoveries.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Isaac Newton observing a rainbow spectrum cast by a glass prism in a darkened room.",
-  "word_count": 670,
+  "word_count": 607,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -88,12 +88,8 @@
       "meaning": "a transparent optical element with flat polished surfaces that refracts light"
     },
     {
-      "word": "spectrum",
-      "meaning": "the band of colors produced when light is separated into its component wavelengths"
-    },
-    {
-      "word": "refraction",
-      "meaning": "the bending of light waves as they pass from one transparent medium into another"
+      "word": "bedchamber",
+      "meaning": "a key descriptive term expressing bedchamber in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,7 +108,11 @@
   ],
   "reflection_prompt": "Notice how Newton turned a time of forced isolation into the most productive intellectual period of his life.",
   "activity": "Fill a clear glass bowl with water and lean a small pocket mirror against the inside wall. Angle sunlight from a window onto a white paper to make your own rainbow.",
-  "mood": "wonder",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How a plague quarantine, a falling apple, and a piece of glass reshaped modern science.",
   "series_id": "science-pioneers",
   "part_number": 3,

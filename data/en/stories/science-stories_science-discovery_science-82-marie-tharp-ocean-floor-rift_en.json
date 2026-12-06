@@ -64,7 +64,8 @@
         "An accidental myth",
         "A discarded rumor"
       ],
-      "answer": 0
+      "hint": "Re-read the key turning point of \"Marie Tharp: Mapping the Rift at the Bottom of the Sea\" carefully.",
+      "answerIndex": 0
     }
   ],
   "moral_reflection": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
@@ -78,5 +79,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 295,
+  "listen_time": "2 min",
+  "reading_level": "Medium",
+  "teaser": "Forbidden from boarding research ships because of her gender, cartographer Marie Tharp meticulously plotted thousands of sonar depth soundings in a basement office.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What key discovery or event happened in \"Marie Tharp: Mapping the Rift at the Bottom of the Sea\"?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was the breakthrough in \"Marie Tharp: Mapping the Rift at the Bottom of the Sea\" so difficult to achieve?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "How could you demonstrate or explain the idea in \"Marie Tharp: Mapping the Rift at the Bottom of the Sea\" to a classmate?"
+    }
+  ],
+  "reflection_prompt": "How does the discovery in \"Marie Tharp: Mapping the Rift at the Bottom of the Sea\" affect the way we live or understand the universe today?",
+  "activity": "Look up one real-world technology today that depends on the breakthrough in \"Marie Tharp: Mapping the Rift at the Bottom of the Sea\".",
+  "vocabulary": [
+    {
+      "word": "Sonar",
+      "meaning": "A system for the detection of objects and measuring water depth by emitting sound pulses."
+    },
+    {
+      "word": "Rift Valley",
+      "meaning": "A linear shaped lowland between several highlands or mountain ranges created by tectonic spreading."
+    },
+    {
+      "word": "prejudice",
+      "meaning": "preconceived opinion that is not based on reason or actual experience"
+    }
+  ],
+  "keywords": [
+    "sonar",
+    "rift valley",
+    "prejudice",
+    "marie",
+    "tharp",
+    "mapping"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

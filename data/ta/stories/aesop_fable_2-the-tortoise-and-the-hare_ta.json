@@ -26,7 +26,7 @@
   "moral": "நீதி: தொடர்ச்சியான கடின உழைப்பும் விடாமுயற்சியும் எப்பேர்ப்பட்ட திறமையையும் வெல்லும்; கர்வம் வீழ்ச்சியைத் தரும்.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Tortoise and the Hare illustration from the Aesop's Fables collection.",
-  "word_count": 168,
+  "word_count": 126,
   "reading_time": "3 min",
   "listen_time": "3 min",
   "audio_url": null,
@@ -84,20 +84,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "word": "அடர்ந்த",
-      "meaning": "அடர்ந்த என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
-    },
-    {
-      "word": "அயர்ந்து",
-      "meaning": "எச்சரிக்கை உணர்வின்றி மிகவும் ஆழ்ந்து தூங்குதல்"
-    },
-    {
       "word": "காட்டில்",
       "meaning": "காட்டில் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
     },
     {
-      "word": "ஏளனமாகச்",
-      "meaning": "மற்றவர்களின் குறையைச் சுட்டிக்காட்டி பரிகாசம் அல்லது கேலி செய்தல்"
+      "word": "தற்பெருமை",
+      "meaning": "தன்னைப் பற்றித் தானே பெருமையாகப் பேசும் இறுமாப்பு"
+    },
+    {
+      "word": "சவாலை",
+      "meaning": "திறமையை வெளிப்படுத்துவதற்காக விடுக்கப்படும் கடினமான போட்டியை"
     }
   ],
   "discussion_questions": [

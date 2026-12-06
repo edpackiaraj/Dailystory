@@ -27,7 +27,7 @@
   "moral": "Do not take common sights for granted; questioning everyday phenomena leads to profound understanding.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Young Galileo timing the swinging cathedral lamp using his own pulse in Pisa.",
-  "word_count": 610,
+  "word_count": 551,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -112,7 +112,11 @@
   ],
   "reflection_prompt": "Notice how Galileo used his own body's heartbeat as a scientific tool when no clocks were available.",
   "activity": "Tie a small metal key to a 30-centimeter thread. Hold the top still and count how many times it swings back and forth in thirty seconds. Now try with a 60-centimeter thread.",
-  "mood": "inspiring",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How a seventeen-year-old student turned his own heartbeat into the world's first precision stopwatch.",
   "series_id": "science-pioneers",
   "part_number": 4,

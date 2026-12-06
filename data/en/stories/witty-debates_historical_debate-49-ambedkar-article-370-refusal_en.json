@@ -26,7 +26,7 @@
   "witty_quote": "A durable constitutional union must be founded upon mutual equality and shared reciprocal responsibilities.",
   "image": "/images/stories/witty-debates.webp",
   "image_alt": "Article 370: Dr. Ambedkar's Principled Stand",
-  "word_count": 302,
+  "word_count": 230,
   "reading_time": "5 min",
   "listen_time": "5 min",
   "audio_url": null,
@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "constitution",
+      "meaning": "a body of fundamental principles according to which a state is governed"
+    },
+    {
+      "word": "parliament",
+      "meaning": "the highest legislature, consisting of elected or appointed representatives"
+    },
+    {
+      "word": "philosophy",
+      "meaning": "Search for fundamental truth"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

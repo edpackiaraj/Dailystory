@@ -26,7 +26,7 @@
   "moral": "சுயநலமற்ற எல்லையற்ற தியாகமும் ஈகையுமே மனிதனைப் புனித நிலைக்கு உயர்த்திப் பிரபஞ்சத்தின் முழு ஞானத்தைப் பெற வைக்கிறது.",
   "image": "/images/stories/jataka.webp",
   "image_alt": "Vessantara Jataka - The Prince Who Gave Everything illustration from the Jataka Tales collection.",
-  "word_count": 1,
+  "word_count": 160,
   "reading_time": "1 min",
   "listen_time": "4 mins",
   "audio_url": null,
@@ -85,23 +85,15 @@
   "vocabulary": [
     {
       "word": "மங்கல",
-      "meaning": "மங்களகரமான அல்லது சகல நற்பேறுகளையும் அள்ளித் தரும் தெய்வீகமான",
-      "gloss": "auspicious, sacred"
-    },
-    {
-      "word": "அந்தணர்",
-      "meaning": "வேத நெறிகளை ஓதும் முதிய பிராமணர் அல்லது யாசகம் கேட்டு வந்த துறவி",
-      "gloss": "brahmin, ascetic"
+      "meaning": "மங்களகரமான அல்லது சகல நற்பேறுகளையும் அள்ளித் தரும் தெய்வீகமான"
     },
     {
       "word": "தவக்குடில்",
-      "meaning": "காட்டில் முனிவர்களும் துறவிகளும் தவமிருக்க அமைத்த எளிய புல் குடிசை",
-      "gloss": "hermitage, ascetic hut"
+      "meaning": "காட்டில் முனிவர்களும் துறவிகளும் தவமிருக்க அமைத்த எளிய புல் குடிசை"
     },
     {
       "word": "பாரமிதையின்",
-      "meaning": "போதிசத்துவர் போதிஞானம் பெறப் பயிலும் ஆன்மீக முழுமை நற்பண்புகளின்",
-      "gloss": "perfections, paramitas"
+      "meaning": "போதிசத்துவர் போதிஞானம் பெறப் பயிலும் ஆன்மீக முழுமை நற்பண்புகளின்"
     }
   ],
   "discussion_questions": [

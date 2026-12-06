@@ -8,7 +8,7 @@
   "collection_name": "200 Authentic Science Stories",
   "culture_region": "World History of Science",
   "age_group": "Kids, Teens & Families (Ages 9–16)",
-  "summary": "With world famine looming due to depleted natural guano deposits, German chemists subjected inert atmospheric nitrogen to 200 atmospheres of pressure at $500^circ\\text{C}$ over iron catalysts, synthesizing ammonia fertilizer that feeds nearly half of Earth's human population today.",
+  "summary": "With world famine looming due to depleted natural guano deposits, German chemists subjected inert atmospheric nitrogen to 200 atmospheres of pressure at 500^circC over iron catalysts, synthesizing ammonia fertilizer that feeds nearly half of Earth's human population today.",
   "keywords": [
     "Fritz Haber, Carl Bosch and the Bread from Thin Air",
     "Fritz Haber & Carl Bosch",
@@ -24,8 +24,8 @@
     "history-of-science",
     "nobel-pioneers"
   ],
-  "full_text": "In 1909 CE, the frontiers of human understanding were transformed through the indomitable persistence of Fritz Haber & Carl Bosch.\n\nAt the time, the reigning scientific establishment in the field of Chemical Engineering was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Fritz Haber & Carl Bosch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in *Über die synthetische Darstellung des Ammoniaks aus den Elementen (Zeitschrift für Elektrochemie, 1910)* (Vol. 16, pp. 244–246; Nobel Prizes (1918 & 1931)), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWith world famine looming due to depleted natural guano deposits, German chemists subjected inert atmospheric nitrogen to 200 atmospheres of pressure at $500^circ\\text{C}$ over iron catalysts, synthesizing ammonia fertilizer that feeds nearly half of Earth's human population today.\n\nThe discovery of Haber-Bosch Process for Synthetic Ammonia and Global Nitrogen Fertilizers did not merely answer a localized puzzle; it triggered a profound paradigm shift across Chemical Engineering. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
-  "content": "In 1909 CE, the frontiers of human understanding were transformed through the indomitable persistence of Fritz Haber & Carl Bosch.\n\nAt the time, the reigning scientific establishment in the field of Chemical Engineering was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Fritz Haber & Carl Bosch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in *Über die synthetische Darstellung des Ammoniaks aus den Elementen (Zeitschrift für Elektrochemie, 1910)* (Vol. 16, pp. 244–246; Nobel Prizes (1918 & 1931)), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWith world famine looming due to depleted natural guano deposits, German chemists subjected inert atmospheric nitrogen to 200 atmospheres of pressure at $500^circ\\text{C}$ over iron catalysts, synthesizing ammonia fertilizer that feeds nearly half of Earth's human population today.\n\nThe discovery of Haber-Bosch Process for Synthetic Ammonia and Global Nitrogen Fertilizers did not merely answer a localized puzzle; it triggered a profound paradigm shift across Chemical Engineering. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
+  "full_text": "In 1909 CE, the frontiers of human understanding were transformed through the indomitable persistence of Fritz Haber & Carl Bosch.\n\nAt the time, the reigning scientific establishment in the field of Chemical Engineering was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Fritz Haber & Carl Bosch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in Über die synthetische Darstellung des Ammoniaks aus den Elementen (Zeitschrift für Elektrochemie, 1910) (Vol. 16, pp. 244–246; Nobel Prizes (1918 & 1931)), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWith world famine looming due to depleted natural guano deposits, German chemists subjected inert atmospheric nitrogen to 200 atmospheres of pressure at 500^circC over iron catalysts, synthesizing ammonia fertilizer that feeds nearly half of Earth's human population today.\n\nThe discovery of Haber-Bosch Process for Synthetic Ammonia and Global Nitrogen Fertilizers did not merely answer a localized puzzle; it triggered a profound paradigm shift across Chemical Engineering. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
+  "content": "In 1909 CE, the frontiers of human understanding were transformed through the indomitable persistence of Fritz Haber & Carl Bosch.\n\nAt the time, the reigning scientific establishment in the field of Chemical Engineering was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Fritz Haber & Carl Bosch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in Über die synthetische Darstellung des Ammoniaks aus den Elementen (Zeitschrift für Elektrochemie, 1910) (Vol. 16, pp. 244–246; Nobel Prizes (1918 & 1931)), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWith world famine looming due to depleted natural guano deposits, German chemists subjected inert atmospheric nitrogen to 200 atmospheres of pressure at 500^circC over iron catalysts, synthesizing ammonia fertilizer that feeds nearly half of Earth's human population today.\n\nThe discovery of Haber-Bosch Process for Synthetic Ammonia and Global Nitrogen Fertilizers did not merely answer a localized puzzle; it triggered a profound paradigm shift across Chemical Engineering. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
   "moral": "Dual Edges of Scientific Mastery - The same process that makes fertilizers to feed billions was also used to manufacture wartime explosives.",
   "moral_reflection": "Dual Edges of Scientific Mastery - The same process that makes fertilizers to feed billions was also used to manufacture wartime explosives.",
   "image": "/images/stories/science-stories.webp",
@@ -61,20 +61,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "term": "Chemical Engineering",
-      "definition": "The rigorous discipline and methodologies associated with Haber-Bosch Process for Synthetic Ammonia and Global Nitrogen Fertilizers."
+      "word": "observation",
+      "meaning": "the action or process of closely monitoring something to gain information"
     },
     {
-      "term": "Hypothesis Testing",
-      "definition": "A methodical procedure to determine if empirical evidence supports or refutes a proposed scientific explanation."
+      "word": "hypothesis",
+      "meaning": "a proposed explanation made on the basis of limited evidence"
     },
     {
-      "term": "Empirical Verification",
-      "definition": "Confirmation of a theory through direct observation, repeatable experiment, and quantitative measurement."
-    },
-    {
-      "term": "Paradigm Shift",
-      "definition": "A fundamental change in the basic concepts and experimental practices of a scientific discipline."
+      "word": "discovery",
+      "meaning": "the action or process of finding something for the first time"
     }
   ],
   "discussion_questions": [

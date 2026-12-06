@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In Baghdad, during the reign of Harun al-Rashid, lived an extraordinarily clever woman named Dalilah, whose sharp mind and theatrical agility were famous across the markets. Fol...",
+  "summary": "In Baghdad, during the reign of Harun al-Rashid, lived an extraordinarily clever woman named Dalilah, whose sharp mind and theatrical agility were famous across the markets.",
   "keywords": [
     "arabian nights",
     "the rogueries of dalilah the crafty",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "performing",
+      "meaning": "a key descriptive term expressing performing in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "following",
+      "meaning": "a key descriptive term expressing following in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "ministers",
+      "meaning": "a key descriptive term expressing ministers in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"The Rogueries of Dalilah the Crafty\", how did resourcefulness or patience change the outcome? Have you ever solved a tricky problem by staying calm?",
+  "activity": "Create a story map of \"The Rogueries of Dalilah the Crafty\" showing the setting, the main challenge, and how clever thinking resolved it.",
   "mood": [
     "calm",
     "curious",

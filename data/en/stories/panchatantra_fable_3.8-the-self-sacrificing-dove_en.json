@@ -7,7 +7,7 @@
   "collection": "Panchatantra",
   "culture_region": "India",
   "age_group": "Below 13",
-  "summary": "A cruel and ruthless fowler spent his life wandering the forests with nets and lime-twigs, capturing songbirds, tearing their wings, and selling them to slaughterhouses. He knew...",
+  "summary": "A cruel and ruthless fowler spent his life wandering the forests with nets and lime-twigs, capturing songbirds, tearing their wings, and selling them to slaughterhouses.",
   "keywords": [
     "panchatantra",
     "the self-sacrificing dove",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "wilderness",
+      "meaning": "a key descriptive term expressing wilderness in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "afternoon",
+      "meaning": "a key descriptive term expressing afternoon in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "starving",
+      "meaning": "an essential word used in the narrative of this fable"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"The Self-sacrificing Dove\", what mistake could have been avoided with better foresight?",
+  "activity": "Share \"The Self-sacrificing Dove\" with a younger sibling or friend and ask them what they would do in that situation.",
   "mood": [
     "calm",
     "curious",

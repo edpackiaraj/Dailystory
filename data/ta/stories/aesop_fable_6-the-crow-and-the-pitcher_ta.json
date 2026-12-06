@@ -26,7 +26,7 @@
   "moral": "சிக்கல்களுக்குக் கூரிய அறிவும் தளராத முயற்சியுமே தீர்வு தரும்.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Crow and the Pitcher illustration from the Aesop's Fables collection.",
-  "word_count": 154,
+  "word_count": 87,
   "reading_time": "2 min",
   "listen_time": "2 min",
   "audio_url": null,
@@ -84,20 +84,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "word": "கூஜா",
-      "meaning": "நீர் ஊற்றி வைப்பதற்குப் பயன்படும் குறுகிய கழுத்துடைய மண்பாண்டம்"
-    },
-    {
       "word": "கூழாங்கல்",
       "meaning": "ஆற்று நீரால் உருண்டையாகவும் வழுவழுப்பாகவும் தேய்க்கப்பட்ட சிறு கல்"
     },
     {
-      "word": "மனம் தளராமல்",
-      "meaning": "தடைகளைக் கண்டு சோர்வடையாமல் உறுதியோடு இருத்தல்"
+      "word": "கொல்லைப்புறத்தில்",
+      "meaning": "வீட்டின் பின்புறத்தில் அமைந்துள்ள தோட்டம் அல்லது திறந்தவெளி"
     },
     {
-      "word": "கொளுத்தும்",
-      "meaning": "கொளுத்தும் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
+      "word": "மண்பாண்ட",
+      "meaning": "மண்ணால் செய்யப்பட்ட எளிதில் உடையக்கூடிய"
     }
   ],
   "discussion_questions": [

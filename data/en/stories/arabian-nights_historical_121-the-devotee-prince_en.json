@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "Prince Harun, a royal prince of the Abbasid dynasty, grew weary of the luxury, flattering courtiers, and political intrigues of the Baghdad court. Realizing that worldly crowns ...",
+  "summary": "Prince Harun, a royal prince of the Abbasid dynasty, grew weary of the luxury, flattering courtiers, and political intrigues of the Baghdad court.",
   "keywords": [
     "arabian nights",
     "the devotee prince",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "conscience",
+      "meaning": "an inner feeling or voice viewed as acting as a guide to the rightness or wrongness of one’s behavior"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "courtiers",
+      "meaning": "officials and noble companions attending a royal court"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "diligence",
+      "meaning": "careful and persistent work or effort"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"The Devotee Prince\", how did resourcefulness or patience change the outcome? Have you ever solved a tricky problem by staying calm?",
+  "activity": "Create a story map of \"The Devotee Prince\" showing the setting, the main challenge, and how clever thinking resolved it.",
   "mood": [
     "calm",
     "curious",

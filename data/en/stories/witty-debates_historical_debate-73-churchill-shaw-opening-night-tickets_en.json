@@ -21,7 +21,7 @@
     "dialogues",
     "wisdom"
   ],
-  "full_text": "In early twentieth-century Britain, two towering masters of the English language sparred with dazzling wit: Nobel Prize-winning dramatist George Bernard Shaw and statesman Winston Churchill.\n\nPreparing to premiere a new play in the West End, Shaw decided to test Churchill's composure. He mailed Churchill two complimentary tickets accompanied by a brief note:\n\n**\"My dear Churchill,\nEnclosed are two tickets to the opening night of my new play.\nBring a friend... if you have one!\nYours, G. B. Shaw.\"**\n\nThe insinuation was clear: that Churchill was an abrasive, friendless politician!\n\nChurchill received the letter, grinned broadly, and immediately dictated a return telegram:\n\n**\"My dear Shaw,\nCannot possibly attend first night; am too busy.\nWill attend second night... if there is one!\nYours, Winston Churchill.\"**\n\nThe counter-punch was devastating: Churchill implied that Shaw's play was so dreadful that it would close after opening night!\n\nTheir verbal fencing remains an immortal classic of literary banter.",
+  "full_text": "In early twentieth-century Britain, two towering masters of the English language sparred with dazzling wit: Nobel Prize-winning dramatist George Bernard Shaw and statesman Winston Churchill.\n\nPreparing to premiere a new play in the West End, Shaw decided to test Churchill's composure. He mailed Churchill two complimentary tickets accompanied by a brief note:\n\n\"My dear Churchill,\nEnclosed are two tickets to the opening night of my new play.\nBring a friend... if you have one!\nYours, G. B. Shaw.\"\n\nThe insinuation was clear: that Churchill was an abrasive, friendless politician!\n\nChurchill received the letter, grinned broadly, and immediately dictated a return telegram:\n\n\"My dear Shaw,\nCannot possibly attend first night; am too busy.\nWill attend second night... if there is one!\nYours, Winston Churchill.\"\n\nThe counter-punch was devastating: Churchill implied that Shaw's play was so dreadful that it would close after opening night!\n\nTheir verbal fencing remains an immortal classic of literary banter.",
   "moral": "Refined wit and intellectual fencing between titans demonstrate how humor can celebrate genius without breeding malice.",
   "witty_quote": "Cannot attend first night; will attend second night, if there is one!",
   "image": "/images/stories/witty-debates.webp",
@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "towering",
+      "meaning": "a key descriptive term expressing towering in the narrative"
+    },
+    {
+      "word": "tickets",
+      "meaning": "printed pieces of paper or cards giving the holder a right to enter an event"
+    },
+    {
+      "word": "friend",
+      "meaning": "a person whom one knows and has a bond of mutual affection with"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",
@@ -81,7 +94,7 @@
   "source_author": "Attributed to George Bernard Shaw & Winston Churchill",
   "source_year": "c. 1920s",
   "source_context": "The widely recounted comedic telegram exchange between Bernard Shaw and Winston Churchill.",
-  "content": "In early twentieth-century Britain, two towering masters of the English language sparred with dazzling wit: Nobel Prize-winning dramatist George Bernard Shaw and statesman Winston Churchill.\n\nPreparing to premiere a new play in the West End, Shaw decided to test Churchill's composure. He mailed Churchill two complimentary tickets accompanied by a brief note:\n\n**\"My dear Churchill,\nEnclosed are two tickets to the opening night of my new play.\nBring a friend... if you have one!\nYours, G. B. Shaw.\"**\n\nThe insinuation was clear: that Churchill was an abrasive, friendless politician!\n\nChurchill received the letter, grinned broadly, and immediately dictated a return telegram:\n\n**\"My dear Shaw,\nCannot possibly attend first night; am too busy.\nWill attend second night... if there is one!\nYours, Winston Churchill.\"**\n\nThe counter-punch was devastating: Churchill implied that Shaw's play was so dreadful that it would close after opening night!\n\nTheir verbal fencing remains an immortal classic of literary banter.",
+  "content": "In early twentieth-century Britain, two towering masters of the English language sparred with dazzling wit: Nobel Prize-winning dramatist George Bernard Shaw and statesman Winston Churchill.\n\nPreparing to premiere a new play in the West End, Shaw decided to test Churchill's composure. He mailed Churchill two complimentary tickets accompanied by a brief note:\n\n\"My dear Churchill,\nEnclosed are two tickets to the opening night of my new play.\nBring a friend... if you have one!\nYours, G. B. Shaw.\"\n\nThe insinuation was clear: that Churchill was an abrasive, friendless politician!\n\nChurchill received the letter, grinned broadly, and immediately dictated a return telegram:\n\n\"My dear Shaw,\nCannot possibly attend first night; am too busy.\nWill attend second night... if there is one!\nYours, Winston Churchill.\"\n\nThe counter-punch was devastating: Churchill implied that Shaw's play was so dreadful that it would close after opening night!\n\nTheir verbal fencing remains an immortal classic of literary banter.",
   "moral_reflection": "Refined wit and intellectual fencing between titans demonstrate how humor can celebrate genius without breeding malice.",
   "provenance_tier": "attributed",
   "authenticity_note": "A celebrated staple of British 20th-century wit. While widely circulated in popular anthologies and attributed to Shaw and Churchill, Churchill scholars (including the Churchill Project) classify it as popular folklore/apocrypha rather than a verified archival exchange."

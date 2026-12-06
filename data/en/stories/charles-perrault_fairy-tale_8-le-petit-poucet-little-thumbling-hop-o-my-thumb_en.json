@@ -7,7 +7,7 @@
   "collection": "Charles Perrault",
   "culture_region": "France",
   "age_group": "Below 13",
-  "summary": "Once upon a time, a poor woodcutter and his wife lived in a humble thatched hut in the heart of a great, shadowy forest. They had seven sons, born in rapid succession: the eldes...",
+  "summary": "Once upon a time, a poor woodcutter and his wife lived in a humble thatched hut in the heart of a great, shadowy forest.",
   "keywords": [
     "charles perrault",
     "le petit poucet - little thumbling / hop-o'-my-thumb",
@@ -79,16 +79,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "woodcutter",
+      "meaning": "a key descriptive term expressing woodcutter in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "wilderness",
+      "meaning": "a key descriptive term expressing wilderness in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "compassion",
+      "meaning": "sympathetic concern for the suffering or troubles of others"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What timeless warning or encouragement does \"Le Petit Poucet - Little Thumbling / Hop-o'-My-Thumb\" offer to young readers?",
+  "activity": "Compare \"Le Petit Poucet - Little Thumbling / Hop-o'-My-Thumb\" with a movie or modern book you know that shares a similar theme.",
   "mood": [
     "calm",
     "curious",

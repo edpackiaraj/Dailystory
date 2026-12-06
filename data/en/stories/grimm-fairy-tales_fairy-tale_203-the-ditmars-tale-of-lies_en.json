@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "I will tell you a tale of absolute truth from the land of Ditmars, where two crows sat upon an oak tree mowing grass with sharp scythes!...",
+  "summary": "I will tell you a tale of absolute truth from the land of Ditmars, where two crows sat upon an oak tree mowing grass with sharp scythes!",
   "keywords": [
     "grimm fairy tales",
     "the ditmars tale of lies",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "breakfast",
+      "meaning": "a key descriptive term expressing breakfast in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "winter",
+      "meaning": "a key descriptive term expressing winter in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "middle",
+      "meaning": "a key descriptive term expressing middle in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What challenge did the hero face in \"The Ditmars Tale of Lies\", and what quality helped them endure?",
+  "activity": "Design a book cover for \"The Ditmars Tale of Lies\" showing its most magical or courageous moment.",
   "mood": [
     "calm",
     "curious",

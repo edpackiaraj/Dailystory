@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "extraordinary",
+      "meaning": "a key descriptive term expressing extraordinary in the narrative"
+    },
+    {
+      "word": "presented",
+      "meaning": "a key descriptive term expressing presented in the narrative"
+    },
+    {
+      "word": "outskirts",
+      "meaning": "a key descriptive term expressing outskirts in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

@@ -24,8 +24,8 @@
     "history-of-science",
     "nobel-pioneers"
   ],
-  "full_text": "In 1900 CE, the frontiers of human understanding were transformed through the indomitable persistence of Max Planck.\n\nAt the time, the reigning scientific establishment in the field of Quantum Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Max Planck recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in *Verhandlungen der Deutschen Physikalischen Gesellschaft (1900)* (Ueber eine Verbesserung der Wien'schen Spectralgleichung), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWhen classical physics predicted an impossible catastrophe of infinite ultraviolet light, a quiet German professor made a desperate mathematical leap: energy does not flow in smooth streams, but in tiny indivisible packets called quanta.\n\nThe discovery of Discovery of Energy Quanta ($E = h\\nu$) and Planck's Constant ($h = 6.626 \\times 10^{-34}\\text{ J s}$) did not merely answer a localized puzzle; it triggered a profound paradigm shift across Quantum Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
-  "content": "In 1900 CE, the frontiers of human understanding were transformed through the indomitable persistence of Max Planck.\n\nAt the time, the reigning scientific establishment in the field of Quantum Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Max Planck recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in *Verhandlungen der Deutschen Physikalischen Gesellschaft (1900)* (Ueber eine Verbesserung der Wien'schen Spectralgleichung), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWhen classical physics predicted an impossible catastrophe of infinite ultraviolet light, a quiet German professor made a desperate mathematical leap: energy does not flow in smooth streams, but in tiny indivisible packets called quanta.\n\nThe discovery of Discovery of Energy Quanta ($E = h\\nu$) and Planck's Constant ($h = 6.626 \\times 10^{-34}\\text{ J s}$) did not merely answer a localized puzzle; it triggered a profound paradigm shift across Quantum Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
+  "full_text": "In 1900 CE, the frontiers of human understanding were transformed through the indomitable persistence of Max Planck.\n\nAt the time, the reigning scientific establishment in the field of Quantum Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Max Planck recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in Verhandlungen der Deutschen Physikalischen Gesellschaft (1900) (Ueber eine Verbesserung der Wien'schen Spectralgleichung), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWhen classical physics predicted an impossible catastrophe of infinite ultraviolet light, a quiet German professor made a desperate mathematical leap: energy does not flow in smooth streams, but in tiny indivisible packets called quanta.\n\nThe discovery of Discovery of Energy Quanta (E = hnu) and Planck's Constant (h = 6.626 × 10⁻³⁴ J s) did not merely answer a localized puzzle; it triggered a profound paradigm shift across Quantum Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
+  "content": "In 1900 CE, the frontiers of human understanding were transformed through the indomitable persistence of Max Planck.\n\nAt the time, the reigning scientific establishment in the field of Quantum Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Max Planck recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in Verhandlungen der Deutschen Physikalischen Gesellschaft (1900) (Ueber eine Verbesserung der Wien'schen Spectralgleichung), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nWhen classical physics predicted an impossible catastrophe of infinite ultraviolet light, a quiet German professor made a desperate mathematical leap: energy does not flow in smooth streams, but in tiny indivisible packets called quanta.\n\nThe discovery of Discovery of Energy Quanta (E = hnu) and Planck's Constant (h = 6.626 × 10⁻³⁴ J s) did not merely answer a localized puzzle; it triggered a profound paradigm shift across Quantum Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
   "moral": "Courage to Challenge Comfortable Assumptions - When facts contradict old theories, follow the evidence wherever it leads.",
   "moral_reflection": "Courage to Challenge Comfortable Assumptions - When facts contradict old theories, follow the evidence wherever it leads.",
   "image": "/images/stories/science-stories.webp",
@@ -40,7 +40,7 @@
     {
       "question": "What landmark achievement was accomplished by Max Planck in 1900 CE?",
       "options": [
-        "Discovery of Energy Quanta ($E = h\\nu$) and Planck's Constant ($h = 6.626 \\times 10^{-34}\\text{ J s}$)",
+        "Discovery of Energy Quanta (E = hnu) and Planck's Constant (h = 6.626 × 10⁻³⁴ J s)",
         "A routine calculation with no practical impact",
         "An unverified hypothesis later disproven",
         "A purely speculative philosophical discourse"
@@ -61,20 +61,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "term": "Quantum Physics",
-      "definition": "The rigorous discipline and methodologies associated with Discovery of Energy Quanta ($E = h\\nu$) and Planck's Constant ($h = 6.626 \\times 10^{-34}\\text{ J s}$)."
+      "word": "indivisible",
+      "meaning": "unable to be divided, cut, separated, or broken into smaller parts"
     },
     {
-      "term": "Hypothesis Testing",
-      "definition": "A methodical procedure to determine if empirical evidence supports or refutes a proposed scientific explanation."
+      "word": "observation",
+      "meaning": "the action or process of closely monitoring something to gain information"
     },
     {
-      "term": "Empirical Verification",
-      "definition": "Confirmation of a theory through direct observation, repeatable experiment, and quantitative measurement."
-    },
-    {
-      "term": "Paradigm Shift",
-      "definition": "A fundamental change in the basic concepts and experimental practices of a scientific discipline."
+      "word": "hypothesis",
+      "meaning": "a proposed explanation made on the basis of limited evidence"
     }
   ],
   "discussion_questions": [

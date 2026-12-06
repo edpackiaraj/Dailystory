@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "A fearless discharged soldier wearing heavy boots of buffalo leather wandered through a dark forest when he met a stranger whose horse had broken its leg. The two men took shelter...",
+  "summary": "A fearless discharged soldier wearing heavy boots of buffalo leather wandered through a dark forest when he met a stranger whose horse had broken its leg.",
   "keywords": [
     "grimm fairy tales",
     "the boots of buffalo leather",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "extraordinary",
+      "meaning": "a key descriptive term expressing extraordinary in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "notorious",
+      "meaning": "a key descriptive term expressing notorious in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "companion",
+      "meaning": "a person or animal with whom one spends a lot of time or travels"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What challenge did the hero face in \"The Boots of Buffalo Leather\", and what quality helped them endure?",
+  "activity": "Design a book cover for \"The Boots of Buffalo Leather\" showing its most magical or courageous moment.",
   "mood": [
     "calm",
     "curious",

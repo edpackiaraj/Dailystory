@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "A queen gave birth to a prince endowed with the wondrous gift of wishing: whatever he wished for in his pure heart would instantly come to pass. But the treacherous royal huntsman...",
+  "summary": "A queen gave birth to a prince endowed with the wondrous gift of wishing: whatever he wished for in his pure heart would instantly come to pass.",
   "keywords": [
     "grimm fairy tales",
     "the pink flower variant",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "companion",
+      "meaning": "a person or animal with whom one spends a lot of time or travels"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "treachery",
+      "meaning": "betrayal of trust, deceptive disloyalty, or treason"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "innocent",
+      "meaning": "not guilty of a crime or offense"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What challenge did the hero face in \"The Pink Flower variant\", and what quality helped them endure?",
+  "activity": "Design a book cover for \"The Pink Flower variant\" showing its most magical or courageous moment.",
   "mood": [
     "calm",
     "curious",

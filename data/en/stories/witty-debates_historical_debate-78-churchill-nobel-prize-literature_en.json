@@ -21,7 +21,7 @@
     "dialogues",
     "wisdom"
   ],
-  "full_text": "In October 1953, the Swedish Academy made a historic announcement: Prime Minister Sir Winston Churchill was awarded the **Nobel Prize in Literature** for his mastery of historical description and brilliant oratory defending human values.\n\nChurchill was mildly disappointed; he had harbored hopes of receiving the Nobel Peace Prize for his wartime leadership.\n\nAt a press conference in London, a journalist inquired:\n\"Sir Winston, you led armies and directed military operations across continents. Are you not amused that they have honored you as a literary writer rather than a peacemaker?\"\n\nChurchill grinned, puffed on his cigar, and replied:\n\"My friend, it is a great honor. And I have no doubt whatsoever that history will judge my actions kindly.\nDo you know why?\n**Because I intend to write the history myself!**\nWhen a man authors the history books, why on earth would he depict himself unfavorably?\"\n\nHis self-aware vanity and literary confidence underscored his unique status as both a maker and recorder of world history.",
+  "full_text": "In October 1953, the Swedish Academy made a historic announcement: Prime Minister Sir Winston Churchill was awarded the Nobel Prize in Literature for his mastery of historical description and brilliant oratory defending human values.\n\nChurchill was mildly disappointed; he had harbored hopes of receiving the Nobel Peace Prize for his wartime leadership.\n\nAt a press conference in London, a journalist inquired:\n\"Sir Winston, you led armies and directed military operations across continents. Are you not amused that they have honored you as a literary writer rather than a peacemaker?\"\n\nChurchill grinned, puffed on his cigar, and replied:\n\"My friend, it is a great honor. And I have no doubt whatsoever that history will judge my actions kindly.\nDo you know why?\nBecause I intend to write the history myself!\nWhen a man authors the history books, why on earth would he depict himself unfavorably?\"\n\nHis self-aware vanity and literary confidence underscored his unique status as both a maker and recorder of world history.",
   "moral": "History is not merely what happens, but how the story is preserved and interpreted by courageous voices.",
   "witty_quote": "History will be kind to me, for I intend to write it myself!",
   "image": "/images/stories/witty-debates.webp",
@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "brilliant",
+      "meaning": "a key descriptive term expressing brilliant in the narrative"
+    },
+    {
+      "word": "minister",
+      "meaning": "a key descriptive term expressing minister in the narrative"
+    },
+    {
+      "word": "military",
+      "meaning": "a key descriptive term expressing military in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",
@@ -81,6 +94,6 @@
   "source_author": "Winston Churchill",
   "source_year": "1953",
   "source_context": "In 1953, the Swedish Academy awarded the Nobel Prize in Literature to Winston Churchill for his six-volume history of World War II.",
-  "content": "In October 1953, the Swedish Academy made a historic announcement: Prime Minister Sir Winston Churchill was awarded the **Nobel Prize in Literature** for his mastery of historical description and brilliant oratory defending human values.\n\nChurchill was mildly disappointed; he had harbored hopes of receiving the Nobel Peace Prize for his wartime leadership.\n\nAt a press conference in London, a journalist inquired:\n\"Sir Winston, you led armies and directed military operations across continents. Are you not amused that they have honored you as a literary writer rather than a peacemaker?\"\n\nChurchill grinned, puffed on his cigar, and replied:\n\"My friend, it is a great honor. And I have no doubt whatsoever that history will judge my actions kindly.\nDo you know why?\n**Because I intend to write the history myself!**\nWhen a man authors the history books, why on earth would he depict himself unfavorably?\"\n\nHis self-aware vanity and literary confidence underscored his unique status as both a maker and recorder of world history.",
+  "content": "In October 1953, the Swedish Academy made a historic announcement: Prime Minister Sir Winston Churchill was awarded the Nobel Prize in Literature for his mastery of historical description and brilliant oratory defending human values.\n\nChurchill was mildly disappointed; he had harbored hopes of receiving the Nobel Peace Prize for his wartime leadership.\n\nAt a press conference in London, a journalist inquired:\n\"Sir Winston, you led armies and directed military operations across continents. Are you not amused that they have honored you as a literary writer rather than a peacemaker?\"\n\nChurchill grinned, puffed on his cigar, and replied:\n\"My friend, it is a great honor. And I have no doubt whatsoever that history will judge my actions kindly.\nDo you know why?\nBecause I intend to write the history myself!\nWhen a man authors the history books, why on earth would he depict himself unfavorably?\"\n\nHis self-aware vanity and literary confidence underscored his unique status as both a maker and recorder of world history.",
   "moral_reflection": "History is not merely what happens, but how the story is preserved and interpreted by courageous voices."
 }

@@ -7,7 +7,7 @@
   "collection": "Mulla Nasruddin",
   "culture_region": "Middle East & Central Asia",
   "age_group": "Below 13",
-  "summary": "One chilly winter afternoon in the bustling marketplace of Aksehir, a poor, shivering traveler walked past the steaming kitchen of a wealthy restaurant. The tavern master was boili...",
+  "summary": "One chilly winter afternoon in the bustling marketplace of Aksehir, a poor, shivering traveler walked past the steaming kitchen of a wealthy restaurant.",
   "keywords": [
     "mulla nasruddin",
     "the smell of soup and the sound of money",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "marketplace",
+      "meaning": "a key descriptive term expressing marketplace in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "bewildered",
+      "meaning": "perplexed and confused; unable to understand clearly"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "proclaimed",
+      "meaning": "announced officially or publicly"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why does laughter in stories like \"The Smell of Soup and the Sound of Money\" often help us remember a truth better than a serious lecture?",
+  "activity": "Draw a cartoon of Nasruddin’s funniest moment in \"The Smell of Soup and the Sound of Money\" with a speech bubble.",
   "mood": [
     "calm",
     "curious",

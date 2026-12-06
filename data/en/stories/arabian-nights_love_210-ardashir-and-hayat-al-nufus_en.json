@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "Prince Ardashir, son of King Bilqis of Shiraz, was a youth of peerless beauty, martial skill, and poetic learning. Hearing of Princess Hayat al-Nufus, daughter of the King of th...",
+  "summary": "Prince Ardashir, son of King Bilqis of Shiraz, was a youth of peerless beauty, martial skill, and poetic learning.",
   "keywords": [
     "arabian nights",
     "ardashir and hayat al-nufus",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "philosophical",
+      "meaning": "a key descriptive term expressing philosophical in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "magnificent",
+      "meaning": "an essential word used in the narrative of this fable"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "merchant",
+      "meaning": "a person involved in wholesale trade, commerce, and goods exchange"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"Ardashir and Hayat al-Nufus\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"Ardashir and Hayat al-Nufus\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

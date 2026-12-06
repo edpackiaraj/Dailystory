@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "Masrur, the chief palace attendant of Caliph Harun al-Rashid, was often charged with finding novel amusements when the Caliph suffered from insomnia and melancholy. One evening,...",
+  "summary": "Masrur, the chief palace attendant of Caliph Harun al-Rashid, was often charged with finding novel amusements when the Caliph suffered from insomnia and melancholy.",
   "keywords": [
     "arabian nights",
     "masrur the eunuch and ibn al-karibi",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "whispered",
+      "meaning": "spoke very softly using one’s breath rather than throat"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "commander",
+      "meaning": "a person in authority, especially over a body of troops"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "courtiers",
+      "meaning": "officials and noble companions attending a royal court"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"Masrur the Attendant and Ibn al-Karibi\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"Masrur the Attendant and Ibn al-Karibi\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

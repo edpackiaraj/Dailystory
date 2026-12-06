@@ -28,7 +28,7 @@
   "witty_quote": "The Sengol is not an emblem of autocratic might; it is a constant reminder that the ruler is bound by Dharma.",
   "image": "/images/stories/witty-debates.webp",
   "image_alt": "Rajaji and the Sengol transfer of power in 1947",
-  "word_count": 260,
+  "word_count": 222,
   "reading_time": "4 min",
   "listen_time": 4,
   "audio_url": null,
@@ -65,6 +65,10 @@
     {
       "word": "Dharma",
       "meaning": "Moral order, duty, and ethical conduct"
+    },
+    {
+      "word": "independence",
+      "meaning": "the fact or state of being free from outside control"
     }
   ],
   "discussion_questions": [

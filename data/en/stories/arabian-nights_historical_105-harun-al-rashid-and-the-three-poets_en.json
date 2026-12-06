@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "One evening, the Caliph Harun al-Rashid sat in his imperial salon in Baghdad, surrounded by his vizier Ja'afar, his courtiers, and three famous poets: Abu Nowas, Abu al-Atahiyah...",
+  "summary": "One evening, the Caliph Harun al-Rashid sat in his imperial salon in Baghdad, surrounded by his vizier Ja'afar, his courtiers, and three famous poets: Abu Nowas, Abu al-Atahiyah, and Al-Raqqashi.",
   "keywords": [
     "arabian nights",
     "harun al-rashid and the three poets",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "courtiers",
+      "meaning": "officials and noble companions attending a royal court"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "imperial",
+      "meaning": "a key descriptive term expressing imperial in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "fragrant",
+      "meaning": "having a pleasant, sweet, or agreeable smell"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"Harun al-Rashid and the Three Poets\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"Harun al-Rashid and the Three Poets\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In a fertile valley between the two great rivers lived a wealthy merchant endowed with a secret gift: he understood the speech of all beasts, birds, and creeping things. Yet thi...",
+  "summary": "In a fertile valley between the two great rivers lived a wealthy merchant endowed with a secret gift: he understood the speech of all beasts, birds, and creeping things.",
   "keywords": [
     "arabian nights",
     "tale of the bull and the ass",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "courtyard",
+      "meaning": "a key descriptive term expressing courtyard in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "scorching",
+      "meaning": "a key descriptive term expressing scorching in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "trembling",
+      "meaning": "shaking involuntarily, typically as a result of anxiety or cold"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What surprised you most about the characters' choices in \"Tale of the Bull and the Ass\"?",
+  "activity": "Tell \"Tale of the Bull and the Ass\" aloud at bedtime in your own words, adding expressive voices for each character.",
   "mood": [
     "calm",
     "curious",

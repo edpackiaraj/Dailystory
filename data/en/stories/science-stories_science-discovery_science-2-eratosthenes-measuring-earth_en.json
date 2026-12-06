@@ -27,7 +27,7 @@
   "moral": "Great discoveries do not always require complex machinery; curiosity, careful reasoning, and humble tools can measure the world.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Eratosthenes measuring the sun angle with a gnomon stick in Alexandria.",
-  "word_count": 620,
+  "word_count": 556,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -112,7 +112,11 @@
   ],
   "reflection_prompt": "Notice how Eratosthenes turned a simple traveler's note into a world-changing discovery.",
   "activity": "Place a ruler vertically in your backyard or school playground at 12:00 PM and 3:00 PM. Trace and measure the length of its shadow.",
-  "mood": "inspiring",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How an ancient librarian measured the entire Earth using a single stick and a well.",
   "series_id": "science-pioneers",
   "part_number": 2,

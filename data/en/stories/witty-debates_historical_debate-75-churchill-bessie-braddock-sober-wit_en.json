@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "parliament",
+      "meaning": "the highest legislature, consisting of elected or appointed representatives"
+    },
+    {
+      "word": "following",
+      "meaning": "a key descriptive term expressing following in the narrative"
+    },
+    {
+      "word": "exhausted",
+      "meaning": "drained of all physical strength or energy; completely tired"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

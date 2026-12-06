@@ -26,7 +26,7 @@
   "moral": "பொதுமக்களின் அமைதியான தனிப்பட்ட பழக்கவழக்கங்களில் தேவையற்ற கட்டுப்பாடுகளை விதிப்பது அரச அதிகாரத்தை வீணடித்து அதிருப்தியையே உருவாக்கும்.",
   "image": "/images/stories/tenali-rama.webp",
   "image_alt": "Tenali Raman Tale 100 illustration from the Tenali Rama collection.",
-  "word_count": 391,
+  "word_count": 298,
   "reading_time": "3 min",
   "listen_time": "4 min",
   "audio_url": null,
@@ -83,24 +83,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "ஹுக்கா",
-      "meaning": "நீரின் வழியே புகையை வடிகட்டி உறிஞ்சும் பழங்காலப் புகைக் குழாய்",
-      "gloss": "hookah / water pipe"
-    },
-    {
       "word": "நந்தவனத்தில்",
-      "meaning": "மலர்கள் பூத்துக் குலுங்கும் அரண்மனைப் பூந்தோட்டத்தில்",
-      "gloss": "in the garden"
+      "meaning": "மலர்கள் பூத்துக் குலுங்கும் அரண்மனைப் பூந்தோட்டத்தில்"
     },
     {
       "word": "நகராட்சிப்",
-      "meaning": "நகர நிர்வாகம் சார்ந்த பொதுவான",
-      "gloss": "municipal"
+      "meaning": "நகர நிர்வாகம் சார்ந்த பொதுவான"
     },
     {
       "word": "நல்லொழுக்கத்தைக்",
-      "meaning": "உயர்ந்த நற்பண்புகளையும் ஒழுக்க நெறிகளையும்",
-      "gloss": "virtue / good conduct"
+      "meaning": "உயர்ந்த நற்பண்புகளையும் ஒழுக்க நெறிகளையும்"
     }
   ],
   "discussion_questions": [

@@ -56,7 +56,20 @@
     "மனிதநேயம்"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "அடைக்கலம்",
+      "meaning": "பாதுகாப்புப் புகலிடம்"
+    },
+    {
+      "word": "சுதந்திரத்தை",
+      "meaning": "சுயமரியாதையோடு வாழும் விடுதலையை"
+    },
+    {
+      "word": "ஆணி",
+      "meaning": "உயர்தரமான அல்லது குறைபாடற்ற தூய"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "சிந்தனை வினா",

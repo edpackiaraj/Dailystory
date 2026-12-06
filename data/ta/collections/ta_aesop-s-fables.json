@@ -27,7 +27,7 @@
     "moral": "நீதி: தங்களால் அடைய முடியாத ஒன்றை இழிவாகப் பேசுவது பலவீனமானவர்களின் அறியாமை குணமாகும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Grapes illustration from the Aesop's Fables collection.",
-    "word_count": 156,
+    "word_count": 92,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -79,20 +79,16 @@
     "reading_level": "Intermediate",
     "vocabulary": [
       {
-        "word": "பந்தல்",
-        "meaning": "கொடிகள் படர்வதற்காக மரக்கட்டைகள் அல்லது கம்புகளால் உயரமாக அமைக்கப்பட்ட சட்டகம்"
-      },
-      {
         "word": "இயலாமை",
         "meaning": "ஒரு செயலைச் செய்து முடிக்க தன்னிடம் ஆற்றல் அல்லது திறன் இல்லாமை"
       },
       {
-        "word": "எம்புதல்",
-        "meaning": "உயரமான இடத்தை அடைவதற்காகக் கால்களை உந்தி மேலே தாவுதல்"
+        "word": "கொடிய",
+        "meaning": "கொடூரமான அல்லது கடுமையான"
       },
       {
-        "word": "கூசுதல்",
-        "meaning": "புளிப்பு போன்ற சுவையால் பற்களில் உண்டாகும் ஒருவகை மெல்லிய கூச்ச உணர்வு"
+        "word": "காலத்தில்",
+        "meaning": "காலத்தில் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
       }
     ],
     "discussion_questions": [
@@ -158,7 +154,7 @@
     "moral": "நீதி: தொடர்ச்சியான கடின உழைப்பும் விடாமுயற்சியும் எப்பேர்ப்பட்ட திறமையையும் வெல்லும்; கர்வம் வீழ்ச்சியைத் தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Tortoise and the Hare illustration from the Aesop's Fables collection.",
-    "word_count": 168,
+    "word_count": 126,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -216,20 +212,16 @@
     "reading_level": "Intermediate",
     "vocabulary": [
       {
-        "word": "அடர்ந்த",
-        "meaning": "அடர்ந்த என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
-      },
-      {
-        "word": "அயர்ந்து",
-        "meaning": "எச்சரிக்கை உணர்வின்றி மிகவும் ஆழ்ந்து தூங்குதல்"
-      },
-      {
         "word": "காட்டில்",
         "meaning": "காட்டில் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
       },
       {
-        "word": "ஏளனமாகச்",
-        "meaning": "மற்றவர்களின் குறையைச் சுட்டிக்காட்டி பரிகாசம் அல்லது கேலி செய்தல்"
+        "word": "தற்பெருமை",
+        "meaning": "தன்னைப் பற்றித் தானே பெருமையாகப் பேசும் இறுமாப்பு"
+      },
+      {
+        "word": "சவாலை",
+        "meaning": "திறமையை வெளிப்படுத்துவதற்காக விடுக்கப்படும் கடினமான போட்டியை"
       }
     ],
     "discussion_questions": [
@@ -295,7 +287,7 @@
     "moral": "நீதி: எதிர்காலத்தைப் பற்றிச் சிந்தித்து உழைத்துச் சேமிப்பவரே துன்பமின்றி வாழ முடியும்; சோம்பேறித்தனம் அழிவைத் தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Ant and the Grasshopper illustration from the Aesop's Fables collection.",
-    "word_count": 162,
+    "word_count": 114,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -353,20 +345,16 @@
     "reading_level": "Intermediate",
     "vocabulary": [
       {
-        "word": "இளவேனிற்",
-        "meaning": "பனி குறைந்து வெயில் தொடங்கும் வசந்த காலம்"
-      },
-      {
         "word": "சேமித்து",
         "meaning": "எதிர்காலத் தேவைக்காகப் பொருட்களை முன்னரே சேர்த்துப் பாதுகாக்கும் பழக்கம்"
       },
       {
-        "word": "அலட்சியப்படுத்திப்",
-        "meaning": "முக்கியமான அறிவுரையை அல்லது கடமையை மதிக்காமல் விடுதல்"
+        "word": "தானிய",
+        "meaning": "உணவு தானியங்களை மொத்தமாக வாங்கி விற்கும் வியாபாரம் சார்ந்த"
       },
       {
-        "word": "நடுநடுங்கி",
-        "meaning": "தாங்க முடியாத குளிராலோ அல்லது அச்சத்தாலோ உடல் நடுங்குதல்"
+        "word": "சுமை",
+        "meaning": "தலையிலும் தோளிலும் தூக்கிச் சுமக்கப்படும் காய்கறி மூட்டைகளின் பாரம்"
       }
     ],
     "discussion_questions": [
@@ -432,7 +420,7 @@
     "moral": "நீதி: உருவத்தில் சிறியவர்களையும் எளியவர்களையும் குறைவாக எடைபோடக் கூடாது; உண்மையான கருணைக்கு எப்போதும் நல்ல பலன் உண்டு.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Lion and the Mouse illustration from the Aesop's Fables collection.",
-    "word_count": 172,
+    "word_count": 120,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -494,16 +482,12 @@
         "meaning": "காடு அதிரும்படி சிங்கம் எழுப்பும் கம்பீரமான பயங்கர ஒலி"
       },
       {
-        "word": "கருணை",
-        "meaning": "துன்பப்படுபவர் மீது இரக்கம் காட்டித் தயவு செய்தல்"
+        "word": "அயர்ந்து",
+        "meaning": "ஆழ்ந்த சோர்வுடன் தூங்கி"
       },
       {
-        "word": "துண்டித்தது",
-        "meaning": "கூர்மையான பற்களாலோ ஆயுதத்தாலோ வெட்டித் துண்டாக்குதல்"
-      },
-      {
-        "word": "நன்றியுணர்வைக்",
-        "meaning": "பிறர் செய்த உதவியை என்றும் நினைவில் வைத்துத் திருப்பிச் செய்யும் நற்பண்பு"
+        "word": "வலை",
+        "meaning": "மீன்களைப் பிடிப்பதற்காகக் கடலில் வீசப்படும் கயிறு வலை"
       }
     ],
     "discussion_questions": [
@@ -569,7 +553,7 @@
     "moral": "நீதி: அடிக்கடி பொய் பேசுபவன் உண்மையைச் சொன்னாலும் இந்த உலகம் அவனை ஒருபோதும் நம்பாது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Boy Who Cried Wolf illustration from the Aesop's Fables collection.",
-    "word_count": 158,
+    "word_count": 114,
     "reading_time": "3 min",
     "listen_time": "4 min",
     "audio_url": null,
@@ -627,20 +611,16 @@
     "reading_level": "Advanced",
     "vocabulary": [
       {
-        "word": "குறும்பு",
-        "meaning": "விளைவுகளை யோசிக்காமல் விளையாட்டாகச் செய்யும் தவறான செயல்"
+        "word": "நாள்",
+        "meaning": "நாள் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
       },
       {
-        "word": "கூக்குரலிட்டான்",
-        "meaning": "உயிருக்கு அச்சமுற்று அல்லது அவசர ஆபத்தில் உரக்கக் கத்தும் அழுகை ஒலி"
+        "word": "வேல",
+        "meaning": "கூரிய முட்கள் நிறைந்த காட்டு வேல மரம் (Acacia / babul tree)"
       },
       {
-        "word": "அலட்சியமாக",
-        "meaning": "மற்றவரின் வார்த்தைகளை நம்பாமல் புறக்கணிக்கும் மனநிலை"
-      },
-      {
-        "word": "அறியாமை",
-        "meaning": "நன்மை தீமைகளை உணராமல் தவறான செயலில் ஈடுபடும் மூடத்தனம்"
+        "word": "மலையடிவாரத்தில்",
+        "meaning": "மலையடிவாரத்தில் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
       }
     ],
     "discussion_questions": [
@@ -706,7 +686,7 @@
     "moral": "சிக்கல்களுக்குக் கூரிய அறிவும் தளராத முயற்சியுமே தீர்வு தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Crow and the Pitcher illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 87,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -764,20 +744,16 @@
     "reading_level": "Intermediate",
     "vocabulary": [
       {
-        "word": "கூஜா",
-        "meaning": "நீர் ஊற்றி வைப்பதற்குப் பயன்படும் குறுகிய கழுத்துடைய மண்பாண்டம்"
-      },
-      {
         "word": "கூழாங்கல்",
         "meaning": "ஆற்று நீரால் உருண்டையாகவும் வழுவழுப்பாகவும் தேய்க்கப்பட்ட சிறு கல்"
       },
       {
-        "word": "மனம் தளராமல்",
-        "meaning": "தடைகளைக் கண்டு சோர்வடையாமல் உறுதியோடு இருத்தல்"
+        "word": "கொல்லைப்புறத்தில்",
+        "meaning": "வீட்டின் பின்புறத்தில் அமைந்துள்ள தோட்டம் அல்லது திறந்தவெளி"
       },
       {
-        "word": "கொளுத்தும்",
-        "meaning": "கொளுத்தும் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
+        "word": "மண்பாண்ட",
+        "meaning": "மண்ணால் செய்யப்பட்ட எளிதில் உடையக்கூடிய"
       }
     ],
     "discussion_questions": [
@@ -843,7 +819,7 @@
     "moral": "நீதி: வீண் புகழ்ச்சி பேசும் முகஸ்துதிக்காரர்களை ஒருபோதும் நம்பக் கூடாது; அவர்களின் நோக்கம் எப்போதும் சுயநலமே.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Crow illustration from the Aesop's Fables collection.",
-    "word_count": 342,
+    "word_count": 101,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -901,20 +877,16 @@
     "reading_level": "Intermediate",
     "vocabulary": [
       {
-        "word": "அப்பத்துண்டைக்",
-        "meaning": "சுவையான ரொட்டி அல்லது அப்பத்தின் துண்டை (A piece of bread / cake)"
-      },
-      {
-        "word": "கபடமான",
-        "meaning": "உள்ளொன்று வைத்துப் புறமொன்று காட்டும் வஞ்சகமான (Deceitful / crafty)"
-      },
-      {
-        "word": "மமதையில்",
-        "meaning": "அளவுக்கு மிஞ்சிய தற்பெருமை மற்றும் கர்வத்தில் (In arrogant conceit)"
-      },
-      {
         "word": "புகழ்ச்சியைக்",
         "meaning": "முகஸ்துதி வார்த்தைகளை (Flattery)"
+      },
+      {
+        "word": "சுயநினைவை",
+        "meaning": "சுய உணர்வையும் தெளிவான புத்தியையும்"
+      },
+      {
+        "word": "போலி",
+        "meaning": "உண்மையற்ற வெற்று முகஸ்துதியும் ஏமாற்றுத் தனமும் கொண்ட"
       }
     ],
     "discussion_questions": [
@@ -983,7 +955,7 @@
     "moral": "நீதி: அளவுக்கு மிஞ்சிய பேராசை பெரு நஷ்டத்தைத் தரும்; இருப்பதை வைத்து மனநிறைவு கொள்ளாதவன் அனைத்தையும் இழப்பான்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Goose That Laid the Golden Eggs illustration from the Aesop's Fables collection.",
-    "word_count": 158,
+    "word_count": 167,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -1120,7 +1092,7 @@
     "moral": "நீதி: மூர்க்கமான வன்முறையாலும் மிரட்டலாலும் சாதிக்க முடியாததை, கனிவான பண்பும் மென்மையான அணுகுமுறையும் எளிதில் சாதிக்கும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Wind and the Sun illustration from the Aesop's Fables collection.",
-    "word_count": 160,
+    "word_count": 113,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -1186,12 +1158,8 @@
         "meaning": "சாலையில் தன் சொந்த ஊரை நோக்கி நடந்து செல்லும் பயணி"
       },
       {
-        "word": "கதகதப்பு",
-        "meaning": "குளிரைப் போக்கும் இதமான மிதமான வெப்ப உணர்வு"
-      },
-      {
-        "word": "மண்டலத்தில்",
-        "meaning": "மண்டலத்தில் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
+        "word": "கம்பளி",
+        "meaning": "ஆட்டின் ரோமத்தால் உருவாக்கப்படும் அடர்ந்த உரோமம்"
       }
     ],
     "discussion_questions": [
@@ -1257,7 +1225,7 @@
     "moral": "நீதி: பிறரை ஏமாற்றப் போடும் போலி வேஷம், இறுதியில் வேஷம் போட்டவருக்கே வினையாக மாறும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Wolf in Sheep's Clothing illustration from the Aesop's Fables collection.",
-    "word_count": 312,
+    "word_count": 144,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -1397,7 +1365,7 @@
     "moral": "நீதி: கையில் இருக்கும் நல்லதை மதிக்காமல், பேராசையால் பிறர் பொருளுக்கு ஆசைப்படுபவன் தன்னிடம் இருப்பதையும் இழப்பான்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Dog and the Bone illustration from the Aesop's Fables collection.",
-    "word_count": 230,
+    "word_count": 135,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -1537,7 +1505,7 @@
     "moral": "நீதி: ஆபத்தும் அச்சமும் நிறைந்த ஆடம்பர வாழ்க்கையை விட, நிம்மதியும் அமைதியும் தரும் எளிய வாழ்க்கையே மேலானது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Town Mouse and the Country Mouse illustration from the Aesop's Fables collection.",
-    "word_count": 324,
+    "word_count": 138,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -1677,7 +1645,7 @@
     "moral": "நீதி: தங்களுக்குக் கிடைத்த அமைதியான சுதந்திரத்தை உணராமல் அதிருப்தி அடைபவர்கள், தங்களுக்குத் தாமே கொடூரமான எஜமானர்களைத் தேடிக்கொள்வார்கள்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Frogs Who Desired a King illustration from the Aesop's Fables collection.",
-    "word_count": 292,
+    "word_count": 137,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -1817,7 +1785,7 @@
     "moral": "நீதி: நாம் பிறருக்கு என்ன செய்கிறோமோ, அதுவே நமக்கும் ஒரு நாள் இரட்டிப்பாகத் திரும்பி வரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Stork illustration from the Aesop's Fables collection.",
-    "word_count": 270,
+    "word_count": 145,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -1957,7 +1925,7 @@
     "moral": "நீதி: அநீதியும் கொடூரமும் கொண்ட வன்முறையாளனுக்கு அநியாயம் செய்ய எந்த நியாயமான காரணமும் தேவைப்படுவதில்லை.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Wolf and the Lamb illustration from the Aesop's Fables collection.",
-    "word_count": 261,
+    "word_count": 132,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -2097,7 +2065,7 @@
     "moral": "நீதி: பலவான்களோடு கூட்டு சேர்பவர்கள், இறுதியில் உழைப்பை இழந்து ஏமாற்றத்தையே அறுவடை செய்வார்கள்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Lion's Share illustration from the Aesop's Fables collection.",
-    "word_count": 268,
+    "word_count": 130,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -2237,7 +2205,7 @@
     "moral": "நீதி: ஒரு முறை பலன் தந்த தந்திரம் எல்லா சூழ்நிலைகளுக்கும் பொருந்தாது; குருட்டுத்தனமான தந்திரம் பேராபத்தில் முடியும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Ass and the Load of Salt illustration from the Aesop's Fables collection.",
-    "word_count": 274,
+    "word_count": 137,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -2377,7 +2345,7 @@
     "moral": "நீதி: பயன்படுத்தப்படாத செல்வம் வெறும் கல்லுக்குச் சமமானது; செல்வத்தின் உண்மையான மதிப்பு அதை நல்ல வழியில் பயன்படுத்துவதில்தான் உள்ளது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Miser illustration from the Aesop's Fables collection.",
-    "word_count": 319,
+    "word_count": 141,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -2517,7 +2485,7 @@
     "moral": "நீதி: பயனற்ற நூறு பொய்த் தந்திரங்களை விட, ஆபத்துக் காலத்தில் உயிரைக் காக்கும் ஒரு உறுதியான நற்குணமே சிறந்தது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Cat illustration from the Aesop's Fables collection.",
-    "word_count": 271,
+    "word_count": 152,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -2657,7 +2625,7 @@
     "moral": "நீதி: தங்கச் சங்கிலியால் கட்டப்பட்ட அடிமை வாழ்வை விட, பசியோடு இருந்தாலும் சுயமரியாதையுடன் வாழும் சுதந்திர வாழ்வே மேலானது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Dog and the Wolf illustration from the Aesop's Fables collection.",
-    "word_count": 357,
+    "word_count": 172,
     "reading_time": "3 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -2797,7 +2765,7 @@
     "moral": "நீதி: நமது சொந்த பலவீனங்களோ அல்லது நாம் உதிர்த்த வளங்களோ எதிரியின் கைகளில் போய்ச் சேரும்போது, அதுவே நமக்குத் தீராத பேரழிவை உண்டாக்கும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Eagle and the Arrow illustration from the Aesop's Fables collection.",
-    "word_count": 165,
+    "word_count": 141,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -2934,7 +2902,7 @@
     "moral": "நீதி: ஆடம்பர வேஷங்களால் மக்களைச் சிறிது காலம் ஏமாற்றலாம்; ஆனால் பேச்சும் செயலும் ஒருவனின் உண்மைத் தன்மையை அம்பலப்படுத்திவிடும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Donkey and the Lion's Skin illustration from the Aesop's Fables collection.",
-    "word_count": 258,
+    "word_count": 148,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -3074,7 +3042,7 @@
     "moral": "நீதி: கையில் இல்லாத எதிர்காலக் கற்பனைகளில் மிதக்கக் கூடாது; செயலில் இறங்காமல் கனவு மட்டும் காண்பது பெரும் நஷ்டத்தைத் தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Milkmaid and Her Pail illustration from the Aesop's Fables collection.",
-    "word_count": 282,
+    "word_count": 138,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -3214,7 +3182,7 @@
     "moral": "நீதி: கடினமான தருணங்களில் பணிவோடு வளைந்து கொடுப்பவரே தப்பிப் பிழைப்பார்கள்; கர்வம் கொண்ட முரட்டுத்தனம் அழிவையே தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Oak and the Reed illustration from the Aesop's Fables collection.",
-    "word_count": 299,
+    "word_count": 145,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -3354,7 +3322,7 @@
     "moral": "நீதி: உலகில் பிறருக்கு நாம் மிக முக்கியமானவர்கள் என்று வீண் அகந்தை கொள்ளக்கூடாது; நம் இருப்போ மறைவோ சிலருக்கு எவ்வித மாற்றத்தையும் தருவதில்லை.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Gnat and the Bull illustration from the Aesop's Fables collection.",
-    "word_count": 155,
+    "word_count": 149,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -3491,7 +3459,7 @@
     "moral": "நீதி: நமது நோக்கம் எவ்வளவு தீவிரமானதும் இன்றியமையாததுமாக இருக்கிறதோ, அவ்வளவு தீவிரமாக நமது உழைப்பும் ஆற்றலும் வெளிப்படும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Hare and the Hound illustration from the Aesop's Fables collection.",
-    "word_count": 158,
+    "word_count": 156,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -3628,7 +3596,7 @@
     "moral": "நீதி: வெறும் வெளிப்புறப் பகட்டும் வெற்றுப் புகழ்ச்சியும் அடிப்படைத் தேவையை ஈடுசெய்யாது; செயலில் உண்மையான நேர்மை வேண்டும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Horse and the Groom illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 139,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -3765,7 +3733,7 @@
     "moral": "நீதி: கொடியவர்களுக்கும் சுயநலக்காரர்களுக்கும் நாம் உதவி செய்தால், அவர்களிடமிருந்து நன்றியையோ நன்மையையோ எதிர்பார்ப்பது பெரும் அறியாமை.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Wolf and the Crane illustration from the Aesop's Fables collection.",
-    "word_count": 164,
+    "word_count": 178,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -3902,7 +3870,7 @@
     "moral": "நீதி: காலத்திற்கும் சூழ்நிலைக்கும் ஏற்ப நெகிழ்வுத்தன்மையோடு அறிவைப் பயன்படுத்துபவன் பேராபத்திலிருந்தும் தப்பித்து வாழ்வான்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Bat and the Weasels illustration from the Aesop's Fables collection.",
-    "word_count": 165,
+    "word_count": 138,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4039,7 +4007,7 @@
     "moral": "நீதி: ஏற்கனவே திருப்தியடைந்த பழைய குறைபாடுகளை அகற்றுவது சில சமயம் பேராசை கொண்ட புதிய பேராபத்துகளுக்கு வழிவகுத்துவிடும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Hedgehog illustration from the Aesop's Fables collection.",
-    "word_count": 160,
+    "word_count": 140,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4176,7 +4144,7 @@
     "moral": "நீதி: எதிரியின் திடீர் உபசரிப்பிலும் தேவையற்ற புகழ்ச்சியிலும் மறைந்திருக்கும் சூழ்ச்சியை விவேகமுள்ளவர்கள் முன்கூட்டியே உணர்ந்து தப்பிப்பர்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Lion and the Bull illustration from the Aesop's Fables collection.",
-    "word_count": 156,
+    "word_count": 161,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4313,7 +4281,7 @@
     "moral": "நீதி: நமது இயற்கையான எல்லையை உணராமல், வீண் தற்பெருமையால் பிறரைப் போலப் பெரிதாக முயல்பவன் இறுதியில் தன் அழிவைத் தானே தேடிக்கொள்வான்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Frogs and the Ox illustration from the Aesop's Fables collection.",
-    "word_count": 158,
+    "word_count": 181,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4450,7 +4418,7 @@
     "moral": "நீதி: ஒரு சமூகத்திலோ குடும்பத்திலோ ஒவ்வொருவருக்கும் ஒரு தனித்துவமான கடமை உண்டு; ஒற்றுமையையும் பரஸ்பர ஒத்துழைப்பையும் கைவிட்டால் அனைவருமே அழிந்து போவர்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Belly and the Members illustration from the Aesop's Fables collection.",
-    "word_count": 165,
+    "word_count": 160,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4587,7 +4555,7 @@
     "moral": "நீதி: உடன் வாழும் எளியவர்களுக்கு ஆபத்தில் உதவ மறுப்பவர்கள், இறுதியில் அவர்களின் முழுத் துன்பத்தையும் தாங்களே சுமக்க நேரிடும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Horse and the Ass illustration from the Aesop's Fables collection.",
-    "word_count": 156,
+    "word_count": 173,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -4724,7 +4692,7 @@
     "moral": "நீதி: அழியக்கூடிய வெளிப்புற உடல் அழகை விட, வாழ்க்கைப் புயல்களை வெல்லும் அகத்தின் கூரிய அறிவாற்றலே உண்மையான மேன்மை.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Leopard illustration from the Aesop's Fables collection.",
-    "word_count": 158,
+    "word_count": 139,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4861,7 +4829,7 @@
     "moral": "நீதி: கண்மூடித்தனமான அவசரமும், எதையும் தீர விசாரிக்காமல் ஆசைப்படுவதும் விபரீதமான பேரழிவையே உண்டாக்கும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Thirsty Pigeon illustration from the Aesop's Fables collection.",
-    "word_count": 156,
+    "word_count": 143,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -4998,7 +4966,7 @@
     "moral": "நீதி: ஒருமுறை எதிரியின் நயவஞ்சகக் குணத்தை அனுபவித்த விவேகிகள், அவன் எத்தகைய புதிய வேடம் பூண்டு வந்தாலும் மீண்டும் ஒருபோதும் ஏமாற மாட்டார்கள்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Cat and the Mice illustration from the Aesop's Fables collection.",
-    "word_count": 160,
+    "word_count": 158,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -5135,7 +5103,7 @@
     "moral": "நீதி: கூடி வாழ்ந்தால் கோடி நன்மை; ஒற்றுமையே நமது மகா வலிமை, பிளவுபட்டால் எளிதில் அழிய நேரிடும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Father and His Sons (Bundle of Sticks) illustration from the Aesop's Fables collection.",
-    "word_count": 168,
+    "word_count": 212,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -5272,7 +5240,7 @@
     "moral": "நீதி: கொடிய எதிரிகள் காட்டும் அக்கறையான அறிவுரைகளும் கவர்ச்சியான வாய்ப்புகளும் அவர்களின் சொந்த சுயநலத்திற்கே அன்றி நமது நன்மைக்காக அல்ல.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Wolf and the Goat illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 155,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -5409,7 +5377,7 @@
     "moral": "நீதி: இளமையும் வலிமையும் நிலையற்றவை; ஆற்றல் இருக்கும் போது தலைக்கனம் கொள்ளாமல் அடக்கத்தோடு வாழ்வதே விவேகம்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Charger and the Miller illustration from the Aesop's Fables collection.",
-    "word_count": 158,
+    "word_count": 164,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -5546,7 +5514,7 @@
     "moral": "நீதி: வெறும் வெளிப்புற கவர்ச்சியோ கோமாளித்தனமோ ஒருவரைத் தலைவனாக்கி விடாது; விவேகமும் தொலைநோக்குப் பார்வையும் இல்லாத தலைவன் ஒட்டுமொத்த சமூகத்திற்கே பேரழிவைத் தருவான்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Monkey illustration from the Aesop's Fables collection.",
-    "word_count": 165,
+    "word_count": 182,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -5683,7 +5651,7 @@
     "moral": "நீதி: கண்கூடாகத் தெரியும் வெளிப்படையான உண்மைகளையும் தவறுகளையும் எந்தவித பொய்களாலும் மூடி மறைக்க முடியாது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Goat and the Goatherd illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 161,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -5820,7 +5788,7 @@
     "moral": "நீதி: மேலோட்டமாகப் பேசுவதும் உபதேசம் செய்வதும் மிக எளிது; ஆனால் ஆபத்து நிறைந்த அந்தத் திட்டத்தைச் செயலில் முடிப்பதே உண்மையான சவால்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Mice and the Cat illustration from the Aesop's Fables collection.",
-    "word_count": 162,
+    "word_count": 194,
     "reading_time": "2 min",
     "listen_time": "3 min",
     "audio_url": null,
@@ -5957,7 +5925,7 @@
     "moral": "நீதி: தனக்குப் பயன்படாத ஒரு பொருளை, மற்றவர்களுக்குப் பயன்படும் போது தடுத்து நிறுத்தும் சுயநலவாதி உலகத்தாரால் தூற்றப்படுவான்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Dog in the Manger illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 144,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6094,7 +6062,7 @@
     "moral": "நீதி: உள்ளத்தில் அச்சமும் கோழைத்தனமும் இருக்கும் வரை, வெளிப்புற உடல் வலிமையோ அல்லது ஆயுதங்களோ எந்தப் பயனையும் தராது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fawn and His Mother illustration from the Aesop's Fables collection.",
-    "word_count": 156,
+    "word_count": 134,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6231,7 +6199,7 @@
     "moral": "நீதி: உயிருள்ள மனிதர்களைத் துன்புறுத்திவிட்டு, அவர்கள் இறந்த பின் போலி இரக்கம் காட்டுவது அப்பட்டமான போலி நயவஞ்சகம்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Bear and the Fox illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 117,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6368,7 +6336,7 @@
     "moral": "போலியான ஆடைகளாலும் பகட்டுகளாலும் பிறரைச் சிறிது காலம் ஏமாற்றலாம்; ஆனால் வாயைத் திறந்து பேசும் போது மனிதனின் உண்மைத் தகுதி வெளிப்பட்டுவிடும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Ass in the Lion's Skin illustration from the Aesop's Fables collection.",
-    "word_count": 194,
+    "word_count": 143,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6506,7 +6474,7 @@
     "moral": "துன்பப்படும் தோழனின் சுமையைப் பகிர்ந்து கொள்ள மறுத்தால், இறுதியில் அவனது ஒட்டுமொத்தப் பாரமும் நமது தோள்களின் மீதே சுமத்தப்படும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Horse and the Donkey illustration from the Aesop's Fables collection.",
-    "word_count": 191,
+    "word_count": 158,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6644,7 +6612,7 @@
     "moral": "நீதி: நாம் எதைப் பெருமையாக எண்ணி மதிக்கிறோமோ அதுவே சில சமயம் நமக்கு ஆபத்தாக முடியும்; நாம் அற்பமென இகழும் எளிய விஷயங்களே நம் உயிரைக் காக்கும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Stag at the Pool illustration from the Aesop's Fables collection.",
-    "word_count": 160,
+    "word_count": 178,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6781,7 +6749,7 @@
     "moral": "நீதி: பழக்கமும் அனுபவமும் எத்தகைய பயங்கரமான அச்சத்தையும் போக்கி மனிதனுக்குத் தெளிவையும் துணிவையும் தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Lion illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 131,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -6918,7 +6886,7 @@
     "moral": "உயர் பதவிகளும் அதிகாரப் பகட்டுகளும் நிரந்தரமானவை அல்ல; அமைதியான எளிய வாழ்வே பாதுகாப்பானது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Ass and the Charger illustration from the Aesop's Fables collection.",
-    "word_count": 186,
+    "word_count": 165,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -7056,7 +7024,7 @@
     "moral": "இயல்பிலேயே பிறரைக் குத்திக் காயப்படுத்தும் சுபாவம் கொண்டவர்களிடம் உதவி அல்லது அடைக்கலம் தேடுவது மேலும் துன்பத்திற்கே வழிவகுக்கும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Fox and the Bramble illustration from the Aesop's Fables collection.",
-    "word_count": 195,
+    "word_count": 152,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -7194,7 +7162,7 @@
     "moral": "நீதி: நமது எதிர்ப்பை விடப் பல மடங்கு வலிமையான அசைக்க முடியாத உண்மைகளோடு வீணாக மோதினால், நமக்குத்தான் தீராத அழிவு நேரிடும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Snake and the File illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 130,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -7331,7 +7299,7 @@
     "moral": "ஒரு நண்பனின் அன்பை அவனது இயல்புக்கு அப்பாற்பட்ட காரியங்களில் சோதிக்கக் கூடாது; அவரவர் இயற்கை எல்லைகளைப் புரிந்துகொள்வதே உண்மையான நட்பு.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Lion and the Dolphin illustration from the Aesop's Fables collection.",
-    "word_count": 165,
+    "word_count": 180,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -7469,7 +7437,7 @@
     "moral": "இரு தரப்பிலும் ஆழமான காயங்களும் வடுக்களும் நிலைத்திருக்கும் வரை, மேலோட்டமான போலி சமாதானங்களால் இதயங்களை ஒன்றிணைக்க முடியாது.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Man and the Serpent illustration from the Aesop's Fables collection.",
-    "word_count": 188,
+    "word_count": 169,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -7765,7 +7733,7 @@
     "moral": "நீதி: நம்மை விட மிக வலிமையானவர்களுடன் சமமற்ற நட்பு வைப்பது நமக்குத்தான் ஆபத்தை விளைவிக்கும்; எளியவர்கள் எளியவர்களோடு வாழ்வதே அமைதி.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Two Pots illustration from the Aesop's Fables collection.",
-    "word_count": 154,
+    "word_count": 137,
     "reading_time": "1 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -7902,7 +7870,7 @@
     "moral": "நீதி: குழந்தைகள் செய்யும் சிறு தவறுகளை ஆரம்பத்திலேயே கண்டித்துத் திருத்தாவிட்டால், அது அவர்களைப் பெரிய குற்றவாளிகளாக மாற்றித் தீராத அவமானத்தைத் தரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Thief and His Mother illustration from the Aesop's Fables collection.",
-    "word_count": 160,
+    "word_count": 164,
     "reading_time": "2 min",
     "listen_time": "2 min",
     "audio_url": null,
@@ -17072,7 +17040,8 @@
         ],
         "answer": "கனத்த விறகுச் சுமையையும் முதுமையின் வறுமையையும் தாங்க முடியாமல் தன் உயிரை முடித்துக் கொள்ள",
         "hint": "களைப்பும் ஆற்றாமையும் அவனுக்கு வாழ்வின் மீது சலிப்பை ஏற்படுத்தியது.",
-        "explanation": "கடும் வெயிலில் கனத்த விறகுச் சுமையைச் சுமக்க முடியாமல் தளர்ந்த முதியவன், ஆற்றாமையால் மரணத்தை அழைத்தான்."
+        "explanation": "கடும் வெயிலில் கனத்த விறகுச் சுமையைச் சுமக்க முடியாமல் தளர்ந்த முதியவன், ஆற்றாமையால் மரணத்தை அழைத்தான்.",
+        "answerIndex": 0
       },
       {
         "question": "மரண தேவன் நேரில் தோன்றியதும் முதியவன் என்ன செய்தான்?",
@@ -17084,7 +17053,8 @@
         ],
         "answer": "அச்சமடைந்து, விறகுக் கட்டைத் தன் முதுகில் தூக்கி வைக்க மட்டுமே அழைத்ததாகக் கூறினான்",
         "hint": "சாவின் நேர்முகத் தோற்றம் அவனது உயிர் மீதான ஆசையை மீண்டும் தூண்டியது.",
-        "explanation": "மரணத்தின் பயங்கரத்தைக் கண்டதும் அச்சமுற்ற முதியவன், விறகுச் சுமையைத் தூக்கி வைக்கவே அழைத்ததாகச் சாதுரியமாகப் பொய் சொன்னான்."
+        "explanation": "மரணத்தின் பயங்கரத்தைக் கண்டதும் அச்சமுற்ற முதியவன், விறகுச் சுமையைத் தூக்கி வைக்கவே அழைத்ததாகச் சாதுரியமாகப் பொய் சொன்னான்.",
+        "answerIndex": 0
       },
       {
         "question": "இக்கதை உணர்த்தும் முக்கியமான வாழ்வியல் நீதி யாது?",
@@ -17096,7 +17066,8 @@
         ],
         "answer": "எவ்வளவு துன்பங்கள் வந்தாலும் மரணம் நெருங்கும்போது மனிதன் வாழ்வின் மீதே அளவற்ற பற்று வைக்கிறான்",
         "hint": "மனிதனின் அடிப்படை உயிர் வேட்கையையும் அச்சத்தையும் கதை விவரிக்கிறது.",
-        "explanation": "சொற்களில் சாவை விரும்பினாலும், மரணம் கண்முன் தோன்றும்போது மானிடர் வாழ்வின் மீதே தீராத பற்று கொள்கின்றனர்."
+        "explanation": "சொற்களில் சாவை விரும்பினாலும், மரணம் கண்முன் தோன்றும்போது மானிடர் வாழ்வின் மீதே தீராத பற்று கொள்கின்றனர்.",
+        "answerIndex": 0
       }
     ],
     "author": "Aesop (~620–564 BCE / Trans. George Fyler Townsend)",
@@ -17230,7 +17201,8 @@
         ],
         "answer": "தான் கப்பல்களுக்கும் அரண்மனைத் தூண்களுக்கும் பயன்படுவதாகவும், முட்புதர் பயனற்ற எளிய தாவரம் என்றும் கூறி",
         "hint": "தேவதாரு தன் கம்பீரமான பயனையும் உயர்வையும் கூறிப் பெருமை பேசியது.",
-        "explanation": "தேவதாரு தான் மாளிகைகளுக்கும் கப்பல்களுக்கும் பயன்படும் உயர்மரம் என்றும், முட்புதர் தரையில் மிதிபடும் அற்பச் செடி என்றும் இறுமாப்புடன் பேசியது."
+        "explanation": "தேவதாரு தான் மாளிகைகளுக்கும் கப்பல்களுக்கும் பயன்படும் உயர்மரம் என்றும், முட்புதர் தரையில் மிதிபடும் அற்பச் செடி என்றும் இறுமாப்புடன் பேசியது.",
+        "answerIndex": 0
       },
       {
         "question": "மரவெட்டிகள் வந்தபோது என்ன நிகழ்ந்தது?",
@@ -17242,7 +17214,8 @@
         ],
         "answer": "தேவதாரு மரத்தைக் கோடரியால் வெட்டிச் சாய்த்தனர், ஆனால் முட்புதரைக் கண்டுகொள்ளாமல் விட்டுவிட்டனர்",
         "hint": "மரவெட்டிகள் கப்பல் செய்வதற்குப் பயன்படும் மரத்தைத் தேர்ந்தெடுத்தனர்.",
-        "explanation": "கப்பல் செய்வதற்குப் பருத்த மரம் தேவைப்பட்டதால் அவர்கள் தேவதாருவை வெட்டினர்; முட்புதர் எளிய செடியாக இருந்ததால் தப்பியது."
+        "explanation": "கப்பல் செய்வதற்குப் பருத்த மரம் தேவைப்பட்டதால் அவர்கள் தேவதாருவை வெட்டினர்; முட்புதர் எளிய செடியாக இருந்ததால் தப்பியது.",
+        "answerIndex": 0
       },
       {
         "question": "இக்கதையிலிருந்து நாம் கற்றுக்கொள்ளும் முதன்மையான நீதி என்ன?",
@@ -17254,7 +17227,8 @@
         ],
         "answer": "செருக்கும் தற்பெருமையும் வீழ்ச்சியைத் தரும்; எளிய அடக்கமான நிலை பாதுகாப்பைத் தரும்",
         "hint": "அடக்கத்தின் மேன்மையையும் அகந்தையின் ஆபத்தையும் நீதியாக உணர்க.",
-        "explanation": "புகழும் அதிகாரமும் கொண்டு பெருமை பேசுபவர்கள் ஆபத்துகளுக்கு ஆளாகின்றனர்; எளிமையாய் வாழ்பவர்கள் அழிவிலிருந்து தப்புகின்றனர்."
+        "explanation": "புகழும் அதிகாரமும் கொண்டு பெருமை பேசுபவர்கள் ஆபத்துகளுக்கு ஆளாகின்றனர்; எளிமையாய் வாழ்பவர்கள் அழிவிலிருந்து தப்புகின்றனர்.",
+        "answerIndex": 0
       }
     ],
     "author": "Aesop (~620–564 BCE / Trans. George Fyler Townsend)",
@@ -17388,7 +17362,8 @@
         ],
         "answer": "சுய உழைப்பில் ஈடுபடாமல் மற்ற விவசாயிகளின் தானியங்களைத் திருடிச் சேமித்து வாழ்ந்தான்",
         "hint": "பிறர் உழைப்பைச் சுரண்டுவதையே அவன் தொழிலாகக் கொண்டிருந்தான்.",
-        "explanation": "அவன் நிலத்தில் உழைக்காமல் மற்ற விவசாயிகள் பாடுபட்டுச் சேர்த்த தானியங்களைத் திருடுவதையே வாடிக்கையாகக் கொண்டிருந்தான்."
+        "explanation": "அவன் நிலத்தில் உழைக்காமல் மற்ற விவசாயிகள் பாடுபட்டுச் சேர்த்த தானியங்களைத் திருடுவதையே வாடிக்கையாகக் கொண்டிருந்தான்.",
+        "answerIndex": 0
       },
       {
         "question": "நீதி தேவதை அவனுக்கு என்ன தண்டனை அளித்தாள்?",
@@ -17400,7 +17375,8 @@
         ],
         "answer": "அவனது மனித உருவத்தைப் பறித்து அவனைச் சிறிய எறும்பாக மாற்றினாள்",
         "hint": "நிலத்தில் ஊர்ந்து செல்லும் சிறிய பூச்சியாக அவன் மாற்றப்பட்டான்.",
-        "explanation": "அவனது திருட்டுப் பேராசையை அடக்க நினைத்த தெய்வம் அவனை எறும்பாக உருமாற்றியது."
+        "explanation": "அவனது திருட்டுப் பேராசையை அடக்க நினைத்த தெய்வம் அவனை எறும்பாக உருமாற்றியது.",
+        "answerIndex": 0
       },
       {
         "question": "எறும்பாக மாறிய பிறகும் அவனிடம் மாறாத குணம் எது?",
@@ -17412,7 +17388,8 @@
         ],
         "answer": "தானியங்களை ஓய்வில்லாமல் தேடிச் சேகரிக்கும் விடாமுயற்சியும் வேட்கையும்",
         "hint": "சேகரிக்கும் பேராசை இயல்பு எறும்புப் பிறவியிலும் தொடர்ந்தது.",
-        "explanation": "உருவம் மாறினாலும் மற்றவர்களின் உணவைச் சேகரித்துக் குவிக்கும் அவனது பழைய இயல்பு மாறாமல் தொடர்ந்தது."
+        "explanation": "உருவம் மாறினாலும் மற்றவர்களின் உணவைச் சேகரித்துக் குவிக்கும் அவனது பழைய இயல்பு மாறாமல் தொடர்ந்தது.",
+        "answerIndex": 0
       }
     ],
     "author": "Aesop (~620–564 BCE / Trans. George Fyler Townsend)",
@@ -17546,7 +17523,8 @@
         ],
         "answer": "சிங்கம் ஒரே ஒரு குட்டியை மட்டுமே ஈன்றெடுப்பதாகக் கூறி",
         "hint": "குட்டிகளின் எண்ணிக்கையை ஒப்பிட்டு ஓநாய் பேசியது.",
-        "explanation": "தான் ஐந்து குட்டிகளைப் பெற்றெடுப்பதாகவும், சிங்கம் ஒரே ஒரு குட்டியை மட்டுமே ஈன்றெடுப்பதாகவும் ஓநாய் எள்ளி நகையாடியது."
+        "explanation": "தான் ஐந்து குட்டிகளைப் பெற்றெடுப்பதாகவும், சிங்கம் ஒரே ஒரு குட்டியை மட்டுமே ஈன்றெடுப்பதாகவும் ஓநாய் எள்ளி நகையாடியது.",
+        "answerIndex": 0
       },
       {
         "question": "ஓநாயின் ஏளனத்திற்குப் பெண் சிங்கம் என்ன பதில் கூறியது?",
@@ -17558,7 +17536,8 @@
         ],
         "answer": "நான் ஈன்றெடுப்பது ஒன்றுதான், ஆனால் அது காட்டின் அரசனான சிங்கமாகப் பிறக்கிறது என்றது",
         "hint": "எண்ணிக்கையை விடத் தரத்தின் மேன்மையைச் சிங்கம் சுட்டிக்காட்டியது.",
-        "explanation": "ஒன்றே பெற்றாலும் அது பிறக்கும்போதே சிங்கமாகப் பிறப்பதாகக் கூறித் தரத்தின் மேன்மையை உணர்த்தியது."
+        "explanation": "ஒன்றே பெற்றாலும் அது பிறக்கும்போதே சிங்கமாகப் பிறப்பதாகக் கூறித் தரத்தின் மேன்மையை உணர்த்தியது.",
+        "answerIndex": 0
       },
       {
         "question": "இக்கதையின் மையக் கருத்து என்ன?",
@@ -17570,7 +17549,8 @@
         ],
         "answer": "அற்பமான பலவற்றை விட மேன்மையான ஒன்றே எப்போதும் உயர்ந்தது (எண்ணிக்கையை விடத் தரமே சிறந்தது)",
         "hint": "தரம் (Quality) vs எண்ணிக்கை (Quantity) பற்றிய ஒப்பீடு.",
-        "explanation": "அளவிலும் எண்ணிக்கையிலும் பெரிதாக இருப்பதை விட, நற்குணத்திலும் உன்னதத்திலும் உயர்ந்திருப்பதே சிறந்தது."
+        "explanation": "அளவிலும் எண்ணிக்கையிலும் பெரிதாக இருப்பதை விட, நற்குணத்திலும் உன்னதத்திலும் உயர்ந்திருப்பதே சிறந்தது.",
+        "answerIndex": 0
       }
     ],
     "author": "Aesop (~620–564 BCE / Trans. George Fyler Townsend)",
@@ -17704,7 +17684,8 @@
         ],
         "answer": "பெரிய நெருப்புக்கோழியைக் கூடத் தன் நகங்களால் பற்றித் தூக்கிச் செல்லும் ஆற்றல் தனக்கு உண்டு என்று",
         "hint": "மிகப்பெரிய பறவையைத் தூக்கிச் செல்லும் ஆற்றல் இருப்பதாகப் பருந்து பொய் கூறியது.",
-        "explanation": "பருந்து தான் நெருப்புக்கோழியையே வேட்டையாடித் தூக்கும் பேராற்றல் கொண்டவன் என்று வீண் பெருமை பேசியது."
+        "explanation": "பருந்து தான் நெருப்புக்கோழியையே வேட்டையாடித் தூக்கும் பேராற்றல் கொண்டவன் என்று வீண் பெருமை பேசியது.",
+        "answerIndex": 0
       },
       {
         "question": "திருமணத்திற்குப் பிறகு பருந்து கழுகிற்கு என்ன வேட்டையாடிக் கொண்டு வந்தது?",
@@ -17716,7 +17697,8 @@
         ],
         "answer": "அழுகிப்போன ஒரு மிகச் சிறிய சுண்டெலியை",
         "hint": "பருந்தின் உண்மையான இயலாமை ஒரு சிறிய உயிரினத்தின் மூலம் வெளிப்பட்டது.",
-        "explanation": "நெருப்புக்கோழிக்குப் பதிலாக ஒரு சிறிய செத்த சுண்டெலியை மட்டுமே பருந்தால் கொண்டு வர முடிந்தது."
+        "explanation": "நெருப்புக்கோழிக்குப் பதிலாக ஒரு சிறிய செத்த சுண்டெலியை மட்டுமே பருந்தால் கொண்டு வர முடிந்தது.",
+        "answerIndex": 0
       },
       {
         "question": "இக்கதையிலிருந்து நாம் உணரும் முக்கியப் பாடம் என்ன?",
@@ -17728,7 +17710,8 @@
         ],
         "answer": "காரியம் சாதிப்பதற்காக வீண் பெருமை பேசிப் போலி வாக்குறுதி அளிப்பவர்களை எளிதில் நம்பி ஏமாறக் கூடாது",
         "hint": "சொற்களின் ஆடம்பரத்தை விடச் செயலின் உண்மையே முக்கியம்.",
-        "explanation": "காரியத்தை அடைவதற்காக மிகைப்படுத்திப் பேசுபவர்கள் பின்னர் தங்கள் தகுதியின்மையால் ஏமாற்றத்தையே தருவார்கள்."
+        "explanation": "காரியத்தை அடைவதற்காக மிகைப்படுத்திப் பேசுபவர்கள் பின்னர் தங்கள் தகுதியின்மையால் ஏமாற்றத்தையே தருவார்கள்.",
+        "answerIndex": 0
       }
     ],
     "author": "Aesop (~620–564 BCE / Trans. George Fyler Townsend)",
@@ -17862,7 +17845,8 @@
         ],
         "answer": "கிணற்று நீர் அமிர்தம் போலத் தித்திப்பதாகப் பொய் ஆசை காட்டி",
         "hint": "தாகத்திலிருந்த ஆட்டிற்குத் தண்ணீரின் சுவையை மிகைப்படுத்தி நரி ஆசை காட்டியது.",
-        "explanation": "கிணற்று நீர் அமிர்தம் போலச் சுவையாக இருப்பதாக நரி கூறிய வஞ்சகப் பொய்யை நம்பி ஆடு உள்ளே குதித்தது."
+        "explanation": "கிணற்று நீர் அமிர்தம் போலச் சுவையாக இருப்பதாக நரி கூறிய வஞ்சகப் பொய்யை நம்பி ஆடு உள்ளே குதித்தது.",
+        "answerIndex": 0
       },
       {
         "question": "நரி கிணற்றிலிருந்து தப்பிப்பதற்கு ஆட்டை எவ்வாறு பயன்படுத்திக் கொண்டது?",
@@ -17874,7 +17858,8 @@
         ],
         "answer": "ஆட்டின் முதுகிலும் கொம்புகளிலும் மிதித்து எகிறிக் கிணற்றுக்கு வெளியே குதித்தது",
         "hint": "ஆட்டின் உடலையும் கொம்புகளையும் ஏணியாக நரி பயன்படுத்தியது.",
-        "explanation": "நரி ஆட்டின் கொம்புகளில் கால் வைத்து ஏறித் தப்பித்து, ஆட்டைக் கிணற்றிலேயே கைவிட்டது."
+        "explanation": "நரி ஆட்டின் கொம்புகளில் கால் வைத்து ஏறித் தப்பித்து, ஆட்டைக் கிணற்றிலேயே கைவிட்டது.",
+        "answerIndex": 0
       },
       {
         "question": "இக்கதையிலிருந்து நாம் கற்றுக்கொள்ளும் தலைசிறந்த வாழ்வியல் நீதி யாது?",
@@ -17886,7 +17871,8 @@
         ],
         "answer": "எந்தவொரு செயலிலும் இறங்குவதற்கு முன், அதிலிருந்து மீளும் வழியைத் தீர யோசிக்க வேண்டும் (ஆழம் தெரியாமல் காலை விடாதே)",
         "hint": "செயலின் பின்விளைவுகளையும் வெளியேறும் வழியையும் யோசிப்பதே அறிவுடைமை.",
-        "explanation": "ஒரு காரியத்தைத் தொடங்குவதற்கு முன் அதிலிருந்து பத்திரமாக மீள்வது எப்படி என்று ஆராயாமல் அவசரப்பட்டால் பேராபத்து நேரிடும்."
+        "explanation": "ஒரு காரியத்தைத் தொடங்குவதற்கு முன் அதிலிருந்து பத்திரமாக மீள்வது எப்படி என்று ஆராயாமல் அவசரப்பட்டால் பேராபத்து நேரிடும்.",
+        "answerIndex": 0
       }
     ],
     "author": "Aesop (~620–564 BCE / Trans. George Fyler Townsend)",
@@ -22511,7 +22497,7 @@
     "moral": "எதிரி எவ்வளவு சிறியவனாக இருந்தாலும், அவன் பக்கம் நியாயம் இருக்கும்போது அவனைக் குறைத்து மதிப்பிடலாகாது; அநீதி இழைத்தவன் எங்கு ஒளிந்தாலும் பழிவாங்கல் தேடி வரும்.",
     "image": "/images/stories/aesop.webp",
     "image_alt": "The Eagle and the Beetle illustration from the Aesop's Fables collection.",
-    "word_count": 183,
+    "word_count": 185,
     "reading_time": "2 min",
     "listen_time": "1 min",
     "audio_url": null,

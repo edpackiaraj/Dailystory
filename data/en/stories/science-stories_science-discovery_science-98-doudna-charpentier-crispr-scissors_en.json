@@ -14,7 +14,7 @@
   "source_edition": "American Association for the Advancement of Science",
   "authenticity_note": "Based on Jennifer Doudna and Emmanuelle Charpentier's breakthrough 2012 paper repurposing bacterial CRISPR-Cas9 as a programmable genome-editing technology, winning the 2020 Nobel Prize in Chemistry.",
   "summary": "Investigating how humble bacteria defend themselves against attacking viruses, biochemists Jennifer Doudna and Emmanuelle Charpentier teamed up in 2011. They reprogrammed an ancient bacterial enzyme called Cas9 with a synthetic guide RNA, inventing precision molecular scissors that can edit the DNA of any living organism like correcting a typo in a word processor.",
-  "content": "For billions of years, an invisible war has raged across every puddle of water, drop of soil, and inside our own guts: the war between bacteria and the ravenous viruses that prey on them, known as bacteriophages.\n\nIn the late 2000s, microbiologists discovered something strange inside bacterial genomes: mysterious, repeating sequences dubbed **CRISPR** (Clustered Regularly Interspaced Short Palindromic Repeats). Tucked between the repeating palindromes were snippets of DNA stolen from past viral invaders! Bacteria were keeping a biological mugshot gallery of their enemies.\n\nIn March 2011, at a microbiology conference in San Juan, Puerto Rico, American biochemist Jennifer Doudna met French microbiologist Emmanuelle Charpentier. Over coffee and a stroll through the cobblestone streets of Old San Juan, they realized their complementary strengths: Charpentier had uncovered how a molecule called *tracrRNA* paired with CRISPR, while Doudna was a world expert on the structural biochemistry of RNA enzymes.\n\nThey decided to join forces across the Atlantic.\n\nIn their laboratories at UC Berkeley and Umeå University, they focused on an enzyme called **Cas9**—the executioner protein. Working through brilliant biochemical assays, their teams demonstrated that Cas9 acted like a molecular sentinel: armed with a matching RNA guide, it roamed the cell, locked onto invading viral DNA matching the guide, and cleanly sliced both strands in two like microscopic scissors!\n\nThen came the flash of pure genius: Doudna and Charpentier engineered a single synthetic **Guide RNA** that fused the two natural RNA components. By simply typing any custom genetic sequence into their guide RNA, they could command Cas9 to cut *any* gene, in *any* cell—from plants and animals to human beings—at a precise letter!\n\nPublished in *Science* in August 2012, this breakthrough transformed biology overnight. Scientists could now rewrite the code of life with the precision of a word processor, opening doors to curing sickle cell anemia, genetic blindness, and muscular dystrophy. In 2020, Doudna and Charpentier were awarded the Nobel Prize in Chemistry—the first all-female scientific duo to win the honor.",
+  "content": "For billions of years, an invisible war has raged across every puddle of water, drop of soil, and inside our own guts: the war between bacteria and the ravenous viruses that prey on them, known as bacteriophages.\n\nIn the late 2000s, microbiologists discovered something strange inside bacterial genomes: mysterious, repeating sequences dubbed CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats). Tucked between the repeating palindromes were snippets of DNA stolen from past viral invaders! Bacteria were keeping a biological mugshot gallery of their enemies.\n\nIn March 2011, at a microbiology conference in San Juan, Puerto Rico, American biochemist Jennifer Doudna met French microbiologist Emmanuelle Charpentier. Over coffee and a stroll through the cobblestone streets of Old San Juan, they realized their complementary strengths: Charpentier had uncovered how a molecule called tracrRNA paired with CRISPR, while Doudna was a world expert on the structural biochemistry of RNA enzymes.\n\nThey decided to join forces across the Atlantic.\n\nIn their laboratories at UC Berkeley and Umeå University, they focused on an enzyme called Cas9—the executioner protein. Working through brilliant biochemical assays, their teams demonstrated that Cas9 acted like a molecular sentinel: armed with a matching RNA guide, it roamed the cell, locked onto invading viral DNA matching the guide, and cleanly sliced both strands in two like microscopic scissors!\n\nThen came the flash of pure genius: Doudna and Charpentier engineered a single synthetic Guide RNA that fused the two natural RNA components. By simply typing any custom genetic sequence into their guide RNA, they could command Cas9 to cut any gene, in any cell—from plants and animals to human beings—at a precise letter!\n\nPublished in Science in August 2012, this breakthrough transformed biology overnight. Scientists could now rewrite the code of life with the precision of a word processor, opening doors to curing sickle cell anemia, genetic blindness, and muscular dystrophy. In 2020, Doudna and Charpentier were awarded the Nobel Prize in Chemistry—the first all-female scientific duo to win the honor.",
   "stem_vocabulary": [
     {
       "term": "CRISPR-Cas9",
@@ -64,13 +64,14 @@
         "An accidental myth",
         "A discarded rumor"
       ],
-      "answer": 0
+      "hint": "Re-read the key turning point of \"Doudna & Charpentier: The Molecular Scissors of CRISPR\" carefully.",
+      "answerIndex": 0
     }
   ],
   "moral_reflection": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
   "cultural_context": "World History of Science / Empirical Discovery, Computing & Genetics",
   "audio_url": "",
-  "full_text": "For billions of years, an invisible war has raged across every puddle of water, drop of soil, and inside our own guts: the war between bacteria and the ravenous viruses that prey on them, known as bacteriophages.\n\nIn the late 2000s, microbiologists discovered something strange inside bacterial genomes: mysterious, repeating sequences dubbed **CRISPR** (Clustered Regularly Interspaced Short Palindromic Repeats). Tucked between the repeating palindromes were snippets of DNA stolen from past viral invaders! Bacteria were keeping a biological mugshot gallery of their enemies.\n\nIn March 2011, at a microbiology conference in San Juan, Puerto Rico, American biochemist Jennifer Doudna met French microbiologist Emmanuelle Charpentier. Over coffee and a stroll through the cobblestone streets of Old San Juan, they realized their complementary strengths: Charpentier had uncovered how a molecule called *tracrRNA* paired with CRISPR, while Doudna was a world expert on the structural biochemistry of RNA enzymes.\n\nThey decided to join forces across the Atlantic.\n\nIn their laboratories at UC Berkeley and Umeå University, they focused on an enzyme called **Cas9**—the executioner protein. Working through brilliant biochemical assays, their teams demonstrated that Cas9 acted like a molecular sentinel: armed with a matching RNA guide, it roamed the cell, locked onto invading viral DNA matching the guide, and cleanly sliced both strands in two like microscopic scissors!\n\nThen came the flash of pure genius: Doudna and Charpentier engineered a single synthetic **Guide RNA** that fused the two natural RNA components. By simply typing any custom genetic sequence into their guide RNA, they could command Cas9 to cut *any* gene, in *any* cell—from plants and animals to human beings—at a precise letter!\n\nPublished in *Science* in August 2012, this breakthrough transformed biology overnight. Scientists could now rewrite the code of life with the precision of a word processor, opening doors to curing sickle cell anemia, genetic blindness, and muscular dystrophy. In 2020, Doudna and Charpentier were awarded the Nobel Prize in Chemistry—the first all-female scientific duo to win the honor.",
+  "full_text": "For billions of years, an invisible war has raged across every puddle of water, drop of soil, and inside our own guts: the war between bacteria and the ravenous viruses that prey on them, known as bacteriophages.\n\nIn the late 2000s, microbiologists discovered something strange inside bacterial genomes: mysterious, repeating sequences dubbed CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats). Tucked between the repeating palindromes were snippets of DNA stolen from past viral invaders! Bacteria were keeping a biological mugshot gallery of their enemies.\n\nIn March 2011, at a microbiology conference in San Juan, Puerto Rico, American biochemist Jennifer Doudna met French microbiologist Emmanuelle Charpentier. Over coffee and a stroll through the cobblestone streets of Old San Juan, they realized their complementary strengths: Charpentier had uncovered how a molecule called tracrRNA paired with CRISPR, while Doudna was a world expert on the structural biochemistry of RNA enzymes.\n\nThey decided to join forces across the Atlantic.\n\nIn their laboratories at UC Berkeley and Umeå University, they focused on an enzyme called Cas9—the executioner protein. Working through brilliant biochemical assays, their teams demonstrated that Cas9 acted like a molecular sentinel: armed with a matching RNA guide, it roamed the cell, locked onto invading viral DNA matching the guide, and cleanly sliced both strands in two like microscopic scissors!\n\nThen came the flash of pure genius: Doudna and Charpentier engineered a single synthetic Guide RNA that fused the two natural RNA components. By simply typing any custom genetic sequence into their guide RNA, they could command Cas9 to cut any gene, in any cell—from plants and animals to human beings—at a precise letter!\n\nPublished in Science in August 2012, this breakthrough transformed biology overnight. Scientists could now rewrite the code of life with the precision of a word processor, opening doors to curing sickle cell anemia, genetic blindness, and muscular dystrophy. In 2020, Doudna and Charpentier were awarded the Nobel Prize in Chemistry—the first all-female scientific duo to win the honor.",
   "moral": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
   "image": "/images/stories/science-stories.webp",
   "status": "published",
@@ -78,5 +79,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 327,
+  "listen_time": "2 min",
+  "reading_level": "Medium",
+  "teaser": "Investigating how humble bacteria defend themselves against attacking viruses, biochemists Jennifer Doudna and Emmanuelle Charpentier teamed up in 2011.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What key discovery or event happened in \"Doudna & Charpentier: The Molecular Scissors of CRISPR\"?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was the breakthrough in \"Doudna & Charpentier: The Molecular Scissors of CRISPR\" so difficult to achieve?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "How could you demonstrate or explain the idea in \"Doudna & Charpentier: The Molecular Scissors of CRISPR\" to a classmate?"
+    }
+  ],
+  "reflection_prompt": "What question or curiosity sparked the breakthrough in \"Doudna & Charpentier: The Molecular Scissors of CRISPR\"?",
+  "activity": "Explain the core scientific idea in \"Doudna & Charpentier: The Molecular Scissors of CRISPR\" to a friend or family member in 60 seconds using everyday objects.",
+  "vocabulary": [
+    {
+      "word": "brilliant",
+      "meaning": "a key descriptive term expressing brilliant in the narrative"
+    },
+    {
+      "word": "bacteria",
+      "meaning": "microscopic single-celled organisms that can be beneficial or cause disease"
+    },
+    {
+      "word": "molecule",
+      "meaning": "a group of atoms bonded together, representing the smallest fundamental unit of a chemical compound"
+    }
+  ],
+  "keywords": [
+    "brilliant",
+    "bacteria",
+    "molecule",
+    "doudna",
+    "charpentier",
+    "molecular"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

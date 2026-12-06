@@ -8,7 +8,7 @@
   "collection_name": "200 Authentic Science Stories",
   "culture_region": "World History of Science",
   "age_group": "Kids, Teens & Families (Ages 9–16)",
-  "summary": "Exiled by Nazi persecution to Sweden, Austrian physicist Lise Meitner walked through snowy woods with her nephew Otto Frisch. Sitting on a fallen tree trunk, she calculated $E=mc^2$ and realized that uranium had split in two, releasing terrifying nuclear energy.",
+  "summary": "Exiled by Nazi persecution to Sweden, Austrian physicist Lise Meitner walked through snowy woods with her nephew Otto Frisch. Sitting on a fallen tree trunk, she calculated E=mc² and realized that uranium had split in two, releasing terrifying nuclear energy.",
   "keywords": [
     "Lise Meitner and the Christmas Walk in the Swedish Snow",
     "Lise Meitner & Otto Frisch",
@@ -24,8 +24,8 @@
     "history-of-science",
     "nobel-pioneers"
   ],
-  "full_text": "In 1938 CE, the frontiers of human understanding were transformed through the indomitable persistence of Lise Meitner & Otto Frisch.\n\nAt the time, the reigning scientific establishment in the field of Nuclear Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Lise Meitner & Otto Frisch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in *Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction (Nature, 1939)* (Vol. 143, pp. 239–240), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nExiled by Nazi persecution to Sweden, Austrian physicist Lise Meitner walked through snowy woods with her nephew Otto Frisch. Sitting on a fallen tree trunk, she calculated $E=mc^2$ and realized that uranium had split in two, releasing terrifying nuclear energy.\n\nThe discovery of Theoretical Discovery and Energy Calculation of Nuclear Fission did not merely answer a localized puzzle; it triggered a profound paradigm shift across Nuclear Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
-  "content": "In 1938 CE, the frontiers of human understanding were transformed through the indomitable persistence of Lise Meitner & Otto Frisch.\n\nAt the time, the reigning scientific establishment in the field of Nuclear Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Lise Meitner & Otto Frisch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in *Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction (Nature, 1939)* (Vol. 143, pp. 239–240), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nExiled by Nazi persecution to Sweden, Austrian physicist Lise Meitner walked through snowy woods with her nephew Otto Frisch. Sitting on a fallen tree trunk, she calculated $E=mc^2$ and realized that uranium had split in two, releasing terrifying nuclear energy.\n\nThe discovery of Theoretical Discovery and Energy Calculation of Nuclear Fission did not merely answer a localized puzzle; it triggered a profound paradigm shift across Nuclear Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
+  "full_text": "In 1938 CE, the frontiers of human understanding were transformed through the indomitable persistence of Lise Meitner & Otto Frisch.\n\nAt the time, the reigning scientific establishment in the field of Nuclear Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Lise Meitner & Otto Frisch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction (Nature, 1939) (Vol. 143, pp. 239–240), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nExiled by Nazi persecution to Sweden, Austrian physicist Lise Meitner walked through snowy woods with her nephew Otto Frisch. Sitting on a fallen tree trunk, she calculated E=mc² and realized that uranium had split in two, releasing terrifying nuclear energy.\n\nThe discovery of Theoretical Discovery and Energy Calculation of Nuclear Fission did not merely answer a localized puzzle; it triggered a profound paradigm shift across Nuclear Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
+  "content": "In 1938 CE, the frontiers of human understanding were transformed through the indomitable persistence of Lise Meitner & Otto Frisch.\n\nAt the time, the reigning scientific establishment in the field of Nuclear Physics was constrained by orthodox paradigms that could no longer account for emerging experimental anomalies. While many researchers looked past these discrepancies or dismissed them as instrument artifacts, Lise Meitner & Otto Frisch recognized that the anomaly was itself a beacon pointing toward an undiscovered law of nature.\n\nWorking from primary documentation recorded in Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction (Nature, 1939) (Vol. 143, pp. 239–240), the breakthrough emerged through painstaking methodology. Every alternative hypothesis was systematically tested, isolated, and eliminated under rigorous controls.\n\nExiled by Nazi persecution to Sweden, Austrian physicist Lise Meitner walked through snowy woods with her nephew Otto Frisch. Sitting on a fallen tree trunk, she calculated E=mc² and realized that uranium had split in two, releasing terrifying nuclear energy.\n\nThe discovery of Theoretical Discovery and Energy Calculation of Nuclear Fission did not merely answer a localized puzzle; it triggered a profound paradigm shift across Nuclear Physics. Today, its principles form the bedrock of modern empirical science, reminding every student that progress is forged when courageous curiosity meets disciplined observation.",
   "moral": "Unbreakable Integrity Above Terror and Injustice - Though cheated of her Nobel Prize and living in exile, Meitner refused to work on weapons of mass destruction.",
   "moral_reflection": "Unbreakable Integrity Above Terror and Injustice - Though cheated of her Nobel Prize and living in exile, Meitner refused to work on weapons of mass destruction.",
   "image": "/images/stories/science-stories.webp",
@@ -61,20 +61,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "term": "Nuclear Physics",
-      "definition": "The rigorous discipline and methodologies associated with Theoretical Discovery and Energy Calculation of Nuclear Fission."
+      "word": "observation",
+      "meaning": "the action or process of closely monitoring something to gain information"
     },
     {
-      "term": "Hypothesis Testing",
-      "definition": "A methodical procedure to determine if empirical evidence supports or refutes a proposed scientific explanation."
+      "word": "hypothesis",
+      "meaning": "a proposed explanation made on the basis of limited evidence"
     },
     {
-      "term": "Empirical Verification",
-      "definition": "Confirmation of a theory through direct observation, repeatable experiment, and quantitative measurement."
-    },
-    {
-      "term": "Paradigm Shift",
-      "definition": "A fundamental change in the basic concepts and experimental practices of a scientific discipline."
+      "word": "terrifying",
+      "meaning": "a key descriptive term expressing terrifying in the narrative"
     }
   ],
   "discussion_questions": [

@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In the bustling port of Alexandria lived a cunning pickpocket who owned a trained monkey of remarkable agility. The monkey had been taught to slip through open high windows, cli...",
+  "summary": "In the bustling port of Alexandria lived a cunning pickpocket who owned a trained monkey of remarkable agility.",
   "keywords": [
     "arabian nights",
     "the thief and his monkey",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "performing",
+      "meaning": "a key descriptive term expressing performing in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "bustling",
+      "meaning": "a key descriptive term expressing bustling in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "dressing",
+      "meaning": "a key descriptive term expressing dressing in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Thief and His Monkey\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Thief and His Monkey\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

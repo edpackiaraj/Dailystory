@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In a crowded schoolroom in Cairo, twenty mischievous boys sat upon palm mats on a hot summer afternoon, weary of memorizing long lists of irregular verbs under the watchful eye ...",
+  "summary": "In a crowded schoolroom in Cairo, twenty mischievous boys sat upon palm mats on a hot summer afternoon, weary of memorizing long lists of irregular verbs under the watchful eye of their strict dominie.",
   "keywords": [
     "arabian nights",
     "the foolish dominie",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "afternoon",
+      "meaning": "a key descriptive term expressing afternoon in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "whispered",
+      "meaning": "spoke very softly using one’s breath rather than throat"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "strange",
+      "meaning": "a key descriptive term expressing strange in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Foolish Dominie\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Foolish Dominie\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

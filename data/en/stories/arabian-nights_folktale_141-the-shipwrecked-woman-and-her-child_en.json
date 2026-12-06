@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "A merchant ship sailing from Basra to the Spice Islands encountered a violent cyclone in the middle of the Indian Ocean. The roaring waves broke the rudder, snapped the mainmast...",
+  "summary": "A merchant ship sailing from Basra to the Spice Islands encountered a violent cyclone in the middle of the Indian Ocean.",
   "keywords": [
     "arabian nights",
     "the shipwrecked woman and her child",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "providence",
+      "meaning": "protective care and guidance provided by nature or destiny"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "scorching",
+      "meaning": "a key descriptive term expressing scorching in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "merchant",
+      "meaning": "a person involved in wholesale trade, commerce, and goods exchange"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Shipwrecked Mother and Her Child\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Shipwrecked Mother and Her Child\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

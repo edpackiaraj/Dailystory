@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In the ancient city of Baghdad, long before the Abbasid dynasty, reigned King Omar bin al-Nu'uman, a sovereign of mighty valor who held dominion over Syria, Iraq, and the Arabia...",
+  "summary": "In the ancient city of Baghdad, long before the Abbasid dynasty, reigned King Omar bin al-Nu'uman, a sovereign of mighty valor who held dominion over Syria, Iraq, and the Arabian peninsula.",
   "keywords": [
     "arabian nights",
     "tale of king omar bin al-nu'uman",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "sovereign",
+      "meaning": "a supreme ruler, king, or master possessing ultimate authority"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "mountains",
+      "meaning": "a key descriptive term expressing mountains in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "enchanted",
+      "meaning": "placed under a magic spell; filled with delight"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"Tale of King Omar bin al-Nu'uman\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"Tale of King Omar bin al-Nu'uman\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

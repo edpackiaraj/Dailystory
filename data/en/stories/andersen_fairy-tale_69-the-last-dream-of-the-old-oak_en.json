@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "For three hundred and sixty-five years, the great oak tree had stood upon the coastal cliff, sheltering generations of birds, sailors, and children. In its long life, each year fel...",
+  "summary": "For three hundred and sixty-five years, the great oak tree had stood upon the coastal cliff, sheltering generations of birds, sailors, and children.",
   "keywords": [
     "hans christian andersen",
     "the last dream of the old oak",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "majestic",
+      "meaning": "having or showing impressive beauty, dignity, or royal splendor"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "ancient",
+      "meaning": "an essential word used in the narrative of this fable"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "beneath",
+      "meaning": "a key descriptive term expressing beneath in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What deeper feeling or truth lies beneath the surface of \"The Last Dream of the Old Oak\"?",
+  "activity": "Write a short letter of encouragement to the main character in \"The Last Dream of the Old Oak\".",
   "mood": [
     "calm",
     "curious",

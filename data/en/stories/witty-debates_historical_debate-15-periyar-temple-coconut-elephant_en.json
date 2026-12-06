@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "experiment",
+      "meaning": "a scientific procedure undertaken to make a discovery or test a hypothesis"
+    },
+    {
+      "word": "following",
+      "meaning": "a key descriptive term expressing following in the narrative"
+    },
+    {
+      "word": "devotion",
+      "meaning": "deep love, loyalty, or dedication to a person or purpose"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

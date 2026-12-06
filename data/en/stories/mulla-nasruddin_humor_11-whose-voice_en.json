@@ -7,7 +7,7 @@
   "collection": "Mulla Nasruddin",
   "culture_region": "Middle East & Central Asia",
   "age_group": "Below 13",
-  "summary": "A neighbor who was notoriously careless with borrowed tools knocked on Nasruddin's door: \"Mulla, lend me your donkey for the afternoon; I must carry timber from the forest.\"...",
+  "summary": "A neighbor who was notoriously careless with borrowed tools knocked on Nasruddin's door: \"Mulla, lend me your donkey for the afternoon; I must carry timber from the forest.\"",
   "keywords": [
     "mulla nasruddin",
     "whose voice?",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "notoriously",
+      "meaning": "a key descriptive term expressing notoriously in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "neighboring",
+      "meaning": "a key descriptive term expressing neighboring in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "afternoon",
+      "meaning": "a key descriptive term expressing afternoon in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Behind the humor of \"Whose Voice?\", what everyday human habit is Mulla Nasruddin poking fun at?",
+  "activity": "Perform \"Whose Voice?\" as a short 1-minute comedy skit for your family and see if they can guess the punchline.",
   "mood": [
     "calm",
     "curious",

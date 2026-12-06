@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "An honest servant worked faithfully for three years for a skinflint master, who at the end of the term handed him a meager pittance of three copper farthings. The cheerful lad took...",
+  "summary": "An honest servant worked faithfully for three years for a skinflint master, who at the end of the term handed him a meager pittance of three copper farthings.",
   "keywords": [
     "grimm fairy tales",
     "the jew among thorns",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "gratitude",
+      "meaning": "the quality of being thankful and appreciative for kindness"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "dishonest",
+      "meaning": "a key descriptive term expressing dishonest in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "exhausted",
+      "meaning": "drained of all physical strength or energy; completely tired"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "If you could step into the world of \"The Jew Among Thorns\", what advice would you give the main character?",
+  "activity": "Map out the beginning, middle, and resolution of \"The Jew Among Thorns\" in three quick sketches.",
   "mood": [
     "calm",
     "curious",

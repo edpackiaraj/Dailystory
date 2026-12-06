@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "In a narrow street in Copenhagen lived an old bachelor clerk named Anton. He wore a faded woolen nightcap and spent his quiet life selling pepper and nutmeg in a small shop. The ne...",
+  "summary": "In a narrow street in Copenhagen lived an old bachelor clerk named Anton. He wore a faded woolen nightcap and spent his quiet life selling pepper and nutmeg in a small shop.",
   "keywords": [
     "hans christian andersen",
     "the old bachelor's nightcap",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "portrait",
+      "meaning": "a key descriptive term expressing portrait in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "beneath",
+      "meaning": "a key descriptive term expressing beneath in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "foreign",
+      "meaning": "a key descriptive term expressing foreign in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "How did the characters in \"The Old Bachelor's Nightcap\" judge by appearances—and what did they learn?",
+  "activity": "Create a watercolor or pencil sketch capturing the mood and setting of \"The Old Bachelor's Nightcap\".",
   "mood": [
     "calm",
     "curious",

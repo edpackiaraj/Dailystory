@@ -26,7 +26,7 @@
   "moral": "நீதி: தங்களால் அடைய முடியாத ஒன்றை இழிவாகப் பேசுவது பலவீனமானவர்களின் அறியாமை குணமாகும்.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Fox and the Grapes illustration from the Aesop's Fables collection.",
-  "word_count": 156,
+  "word_count": 92,
   "reading_time": "2 min",
   "listen_time": "3 min",
   "audio_url": null,
@@ -78,20 +78,16 @@
   "reading_level": "Intermediate",
   "vocabulary": [
     {
-      "word": "பந்தல்",
-      "meaning": "கொடிகள் படர்வதற்காக மரக்கட்டைகள் அல்லது கம்புகளால் உயரமாக அமைக்கப்பட்ட சட்டகம்"
-    },
-    {
       "word": "இயலாமை",
       "meaning": "ஒரு செயலைச் செய்து முடிக்க தன்னிடம் ஆற்றல் அல்லது திறன் இல்லாமை"
     },
     {
-      "word": "எம்புதல்",
-      "meaning": "உயரமான இடத்தை அடைவதற்காகக் கால்களை உந்தி மேலே தாவுதல்"
+      "word": "கொடிய",
+      "meaning": "கொடூரமான அல்லது கடுமையான"
     },
     {
-      "word": "கூசுதல்",
-      "meaning": "புளிப்பு போன்ற சுவையால் பற்களில் உண்டாகும் ஒருவகை மெல்லிய கூச்ச உணர்வு"
+      "word": "காலத்தில்",
+      "meaning": "காலத்தில் என்பதன் தூய இலக்கியத் தமிழ்ப் பொருள்"
     }
   ],
   "discussion_questions": [

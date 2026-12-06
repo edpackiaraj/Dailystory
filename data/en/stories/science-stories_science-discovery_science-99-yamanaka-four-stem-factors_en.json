@@ -14,7 +14,7 @@
   "source_edition": "Elsevier / Cell Press",
   "authenticity_note": "Based on Shinya Yamanaka and Kazutoshi Takahashi's monumental 2006 discovery of iPSCs (Induced Pluripotent Stem Cells) using the four transcription factors (Oct3/4, Sox2, Klf4, c-Myc), winning the 2012 Nobel Prize in Physiology or Medicine.",
   "summary": "For over a century, biology believed cellular development was a strict one-way street: once an embryonic stem cell matured into a specialized skin cell, it could never go back. In 2006, Japanese orthopedic surgeon-turned-scientist Shinya Yamanaka shocked the world by introducing just four transcription factors into adult skin cells, rewinding their developmental clock back into pluripotent stem cells.",
-  "content": "In 1987, young Japanese orthopedic surgeon Shinya Yamanaka entered the operating room with high hopes. But he quickly discovered he lacked the lightning hand speed required for surgery—earning the mocking nickname 'Jamanaka' (a pun on the Japanese word *jama*, meaning 'obstacle' or 'nuisance').\n\nHumbled but undeterred, Yamanaka realized his true calling lay not in performing operations, but in uncovering the root biological causes of incurable diseases through laboratory science.\n\nAt the time, the frontier of medicine was embryonic stem cells. These miraculous cells, found only in early embryos, possessed *pluripotency*—the magical ability to turn into any of the body's 200 specialized cell types, from beating heart muscle to thinking brain neurons. However, harvesting them required destroying human embryos, sparking fierce ethical dilemmas and legal bans worldwide.\n\nBiologists believed that cellular differentiation was a steep, irreversible mountain: once a cell tumbled down from the embryonic summit to become a specialized skin cell, its fate was sealed forever. Time could not flow backward.\n\nYamanaka dared to ask: *Can we climb back up the mountain? Can an ordinary adult cell be reset?*\n\nWorking at Kyoto University with his brilliant student Kazutoshi Takahashi, Yamanaka combed through thousands of genes active in embryonic cells. They narrowed the list down to 24 candidate transcription factors.\n\nThen Takahashi tried a bold experiment: instead of testing genes one by one, he introduced all 24 factors simultaneously into adult mouse skin fibroblasts. Astonishingly, the skin cells lost their shape, grew colonies, and reverted into pluripotent stem cells!\n\nThrough painstaking elimination, Yamanaka narrowed the 24 factors down to just **four magic switches**: **Oct3/4, Sox2, Klf4, and c-Myc** (now celebrated as the **Yamanaka Factors**).\n\nIn August 2006, Yamanaka announced the creation of **iPSCs** (Induced Pluripotent Stem Cells). By inserting just four proteins, adult skin cells had their developmental clocks rewound to zero!\n\nYamanaka had dissolved the ethical crisis of embryo destruction and opened the floodgates to regenerative medicine—growing patient-specific heart tissue, replacement retinas to restore vision, and neuron models for Parkinson's disease. In 2012, just six years after his discovery, Yamanaka was awarded the Nobel Prize in Physiology or Medicine.",
+  "content": "In 1987, young Japanese orthopedic surgeon Shinya Yamanaka entered the operating room with high hopes. But he quickly discovered he lacked the lightning hand speed required for surgery—earning the mocking nickname 'Jamanaka' (a pun on the Japanese word jama, meaning 'obstacle' or 'nuisance').\n\nHumbled but undeterred, Yamanaka realized his true calling lay not in performing operations, but in uncovering the root biological causes of incurable diseases through laboratory science.\n\nAt the time, the frontier of medicine was embryonic stem cells. These miraculous cells, found only in early embryos, possessed pluripotency—the magical ability to turn into any of the body's 200 specialized cell types, from beating heart muscle to thinking brain neurons. However, harvesting them required destroying human embryos, sparking fierce ethical dilemmas and legal bans worldwide.\n\nBiologists believed that cellular differentiation was a steep, irreversible mountain: once a cell tumbled down from the embryonic summit to become a specialized skin cell, its fate was sealed forever. Time could not flow backward.\n\nYamanaka dared to ask: Can we climb back up the mountain? Can an ordinary adult cell be reset?\n\nWorking at Kyoto University with his brilliant student Kazutoshi Takahashi, Yamanaka combed through thousands of genes active in embryonic cells. They narrowed the list down to 24 candidate transcription factors.\n\nThen Takahashi tried a bold experiment: instead of testing genes one by one, he introduced all 24 factors simultaneously into adult mouse skin fibroblasts. Astonishingly, the skin cells lost their shape, grew colonies, and reverted into pluripotent stem cells!\n\nThrough painstaking elimination, Yamanaka narrowed the 24 factors down to just four magic switches: Oct3/4, Sox2, Klf4, and c-Myc (now celebrated as the Yamanaka Factors).\n\nIn August 2006, Yamanaka announced the creation of iPSCs (Induced Pluripotent Stem Cells). By inserting just four proteins, adult skin cells had their developmental clocks rewound to zero!\n\nYamanaka had dissolved the ethical crisis of embryo destruction and opened the floodgates to regenerative medicine—growing patient-specific heart tissue, replacement retinas to restore vision, and neuron models for Parkinson's disease. In 2012, just six years after his discovery, Yamanaka was awarded the Nobel Prize in Physiology or Medicine.",
   "stem_vocabulary": [
     {
       "term": "Induced Pluripotent Stem Cells (iPSCs)",
@@ -64,13 +64,14 @@
         "An accidental myth",
         "A discarded rumor"
       ],
-      "answer": 0
+      "hint": "Re-read the key turning point of \"Shinya Yamanaka: The Four Magic Factors Turning Back Cellular Time\" carefully.",
+      "answerIndex": 0
     }
   ],
   "moral_reflection": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
   "cultural_context": "World History of Science / Empirical Discovery, Computing & Genetics",
   "audio_url": "",
-  "full_text": "In 1987, young Japanese orthopedic surgeon Shinya Yamanaka entered the operating room with high hopes. But he quickly discovered he lacked the lightning hand speed required for surgery—earning the mocking nickname 'Jamanaka' (a pun on the Japanese word *jama*, meaning 'obstacle' or 'nuisance').\n\nHumbled but undeterred, Yamanaka realized his true calling lay not in performing operations, but in uncovering the root biological causes of incurable diseases through laboratory science.\n\nAt the time, the frontier of medicine was embryonic stem cells. These miraculous cells, found only in early embryos, possessed *pluripotency*—the magical ability to turn into any of the body's 200 specialized cell types, from beating heart muscle to thinking brain neurons. However, harvesting them required destroying human embryos, sparking fierce ethical dilemmas and legal bans worldwide.\n\nBiologists believed that cellular differentiation was a steep, irreversible mountain: once a cell tumbled down from the embryonic summit to become a specialized skin cell, its fate was sealed forever. Time could not flow backward.\n\nYamanaka dared to ask: *Can we climb back up the mountain? Can an ordinary adult cell be reset?*\n\nWorking at Kyoto University with his brilliant student Kazutoshi Takahashi, Yamanaka combed through thousands of genes active in embryonic cells. They narrowed the list down to 24 candidate transcription factors.\n\nThen Takahashi tried a bold experiment: instead of testing genes one by one, he introduced all 24 factors simultaneously into adult mouse skin fibroblasts. Astonishingly, the skin cells lost their shape, grew colonies, and reverted into pluripotent stem cells!\n\nThrough painstaking elimination, Yamanaka narrowed the 24 factors down to just **four magic switches**: **Oct3/4, Sox2, Klf4, and c-Myc** (now celebrated as the **Yamanaka Factors**).\n\nIn August 2006, Yamanaka announced the creation of **iPSCs** (Induced Pluripotent Stem Cells). By inserting just four proteins, adult skin cells had their developmental clocks rewound to zero!\n\nYamanaka had dissolved the ethical crisis of embryo destruction and opened the floodgates to regenerative medicine—growing patient-specific heart tissue, replacement retinas to restore vision, and neuron models for Parkinson's disease. In 2012, just six years after his discovery, Yamanaka was awarded the Nobel Prize in Physiology or Medicine.",
+  "full_text": "In 1987, young Japanese orthopedic surgeon Shinya Yamanaka entered the operating room with high hopes. But he quickly discovered he lacked the lightning hand speed required for surgery—earning the mocking nickname 'Jamanaka' (a pun on the Japanese word jama, meaning 'obstacle' or 'nuisance').\n\nHumbled but undeterred, Yamanaka realized his true calling lay not in performing operations, but in uncovering the root biological causes of incurable diseases through laboratory science.\n\nAt the time, the frontier of medicine was embryonic stem cells. These miraculous cells, found only in early embryos, possessed pluripotency—the magical ability to turn into any of the body's 200 specialized cell types, from beating heart muscle to thinking brain neurons. However, harvesting them required destroying human embryos, sparking fierce ethical dilemmas and legal bans worldwide.\n\nBiologists believed that cellular differentiation was a steep, irreversible mountain: once a cell tumbled down from the embryonic summit to become a specialized skin cell, its fate was sealed forever. Time could not flow backward.\n\nYamanaka dared to ask: Can we climb back up the mountain? Can an ordinary adult cell be reset?\n\nWorking at Kyoto University with his brilliant student Kazutoshi Takahashi, Yamanaka combed through thousands of genes active in embryonic cells. They narrowed the list down to 24 candidate transcription factors.\n\nThen Takahashi tried a bold experiment: instead of testing genes one by one, he introduced all 24 factors simultaneously into adult mouse skin fibroblasts. Astonishingly, the skin cells lost their shape, grew colonies, and reverted into pluripotent stem cells!\n\nThrough painstaking elimination, Yamanaka narrowed the 24 factors down to just four magic switches: Oct3/4, Sox2, Klf4, and c-Myc (now celebrated as the Yamanaka Factors).\n\nIn August 2006, Yamanaka announced the creation of iPSCs (Induced Pluripotent Stem Cells). By inserting just four proteins, adult skin cells had their developmental clocks rewound to zero!\n\nYamanaka had dissolved the ethical crisis of embryo destruction and opened the floodgates to regenerative medicine—growing patient-specific heart tissue, replacement retinas to restore vision, and neuron models for Parkinson's disease. In 2012, just six years after his discovery, Yamanaka was awarded the Nobel Prize in Physiology or Medicine.",
   "moral": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
   "image": "/images/stories/science-stories.webp",
   "status": "published",
@@ -78,5 +79,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 349,
+  "listen_time": "2 min",
+  "reading_level": "Medium",
+  "teaser": "For over a century, biology believed cellular development was a strict one-way street: once an embryonic stem cell matured into a specialized skin cell, it could never go back.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What key discovery or event happened in \"Shinya Yamanaka: The Four Magic Factors Turning Back Cellular Time\"?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was the breakthrough in \"Shinya Yamanaka: The Four Magic Factors Turning Back Cellular Time\" so difficult to achieve?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "How could you demonstrate or explain the idea in \"Shinya Yamanaka: The Four Magic Factors Turning Back Cellular Time\" to a classmate?"
+    }
+  ],
+  "reflection_prompt": "What obstacle or skepticism did the scientist in \"Shinya Yamanaka: The Four Magic Factors Turning Back Cellular Time\" have to overcome, and how can that inspire your own learning?",
+  "activity": "Draw a simple labeled diagram showing how the discovery or experiment in \"Shinya Yamanaka: The Four Magic Factors Turning Back Cellular Time\" works.",
+  "vocabulary": [
+    {
+      "word": "Pluripotency",
+      "meaning": "The ability of a stem cell to develop into virtually any type of cell or tissue in the body."
+    },
+    {
+      "word": "Transcription Factors",
+      "meaning": "Proteins that control the rate of transcription of genetic information from DNA to messenger RNA."
+    },
+    {
+      "word": "performing",
+      "meaning": "a key descriptive term expressing performing in the narrative"
+    }
+  ],
+  "keywords": [
+    "pluripotency",
+    "transcription factors",
+    "performing",
+    "shinya",
+    "yamanaka",
+    "four"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

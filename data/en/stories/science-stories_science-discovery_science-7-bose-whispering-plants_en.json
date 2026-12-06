@@ -29,7 +29,7 @@
   "moral": "Nature speaks a subtle, universal language; true science listens with both intellect and empathy to understand all living beings.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Jagadish Chandra Bose demonstrating plant responses with his crescograph at the Royal Society.",
-  "word_count": 660,
+  "word_count": 534,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -87,10 +87,6 @@
       "meaning": "an instrument invented by J.C. Bose to measure and magnify plant growth"
     },
     {
-      "word": "physiology",
-      "meaning": "the branch of biology dealing with the normal functions of living organisms and their parts"
-    },
-    {
       "word": "infinitesimal",
       "meaning": "extremely small, minute, or immeasurably tiny"
     },
@@ -115,7 +111,11 @@
   ],
   "reflection_prompt": "Next time you look at a tree or garden flower, remember that it breathes, feels, and responds to its surroundings.",
   "activity": "Observe a Mimosa pudica (Touch-Me-Not) plant. Gently touch a leaf tip and time how many seconds it takes to close and reopen.",
-  "mood": "wonder",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How an Indian polymath proved that trees and plants have living pulses and feel their environment.",
   "series_id": "science-pioneers",
   "part_number": 7,

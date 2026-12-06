@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In ancient times reigned a mighty monarch who possessed an army of a hundred thousand armored horsemen, treasuries filled with rubies, and palaces of polished jasper. One mornin...",
+  "summary": "In ancient times reigned a mighty monarch who possessed an army of a hundred thousand armored horsemen, treasuries filled with rubies, and palaces of polished jasper.",
   "keywords": [
     "arabian nights",
     "the angel of death with the proud king and the devout man",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "terrifying",
+      "meaning": "a key descriptive term expressing terrifying in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "whispered",
+      "meaning": "spoke very softly using one’s breath rather than throat"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "travelers",
+      "meaning": "a key descriptive term expressing travelers in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Proud King and the Devout Man\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Proud King and the Devout Man\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

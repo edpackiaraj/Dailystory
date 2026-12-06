@@ -7,7 +7,7 @@
   "collection": "Panchatantra",
   "culture_region": "India",
   "age_group": "Below 13",
-  "summary": "A mangy, cowardly jackal named Chandarava roamed the outskirts of a flourishing town in search of garbage to fill his hollow belly. Wandering into the streets after midnight, he...",
+  "summary": "A mangy, cowardly jackal named Chandarava roamed the outskirts of a flourishing town in search of garbage to fill his hollow belly.",
   "keywords": [
     "panchatantra",
     "the blue jackal",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "extraordinary",
+      "meaning": "a key descriptive term expressing extraordinary in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "astonishment",
+      "meaning": "great surprise or amazement"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "outskirts",
+      "meaning": "a key descriptive term expressing outskirts in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"The Blue Jackal\", what mistake could have been avoided with better foresight?",
+  "activity": "Share \"The Blue Jackal\" with a younger sibling or friend and ask them what they would do in that situation.",
   "mood": [
     "calm",
     "curious",

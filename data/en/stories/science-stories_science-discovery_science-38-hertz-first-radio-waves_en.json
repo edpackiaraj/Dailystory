@@ -51,9 +51,9 @@
         "Observing a chemical change in a photographic plate",
         "Using a digital multimeter"
       ],
-      "correct_index": 1,
       "explanation": "Hertz used a simple copper wire ring with a tiny adjustable gap; invisible waves induced a current that jumped as a tiny visible spark.",
-      "hint": "He sat in a dark room watching for a faint flash between two brass knobs."
+      "hint": "He sat in a dark room watching for a faint flash between two brass knobs.",
+      "answerIndex": 1
     },
     {
       "question": "What did Heinrich Hertz famously say when asked about the practical use of his discovery?",
@@ -63,9 +63,9 @@
         "It will make me the wealthiest professor in Germany",
         "It should be classified as a military weapon"
       ],
-      "correct_index": 1,
       "explanation": "Hertz pursued pure scientific curiosity to test theoretical truth, believing his waves had no commercial utility.",
-      "hint": "He saw it strictly as an experimental confirmation of Maxwell's equations."
+      "hint": "He saw it strictly as an experimental confirmation of Maxwell's equations.",
+      "answerIndex": 1
     },
     {
       "question": "What fundamental scientific unit is named in Heinrich Hertz's honor?",
@@ -75,9 +75,9 @@
         "Unit of frequency (Hertz)",
         "Unit of electric potential (Volt)"
       ],
-      "correct_index": 2,
       "explanation": "The Hertz (Hz), defined as one cycle per second, commemorates Heinrich Hertz's discovery of oscillating electromagnetic waves.",
-      "hint": "It measures how many times a wave vibrates or cycles every second."
+      "hint": "It measures how many times a wave vibrates or cycles every second.",
+      "answerIndex": 2
     }
   ],
   "moral_reflection": {
@@ -95,5 +95,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 580,
+  "listen_time": "4 min",
+  "reading_level": "Intermediate",
+  "teaser": "In a darkened lecture hall in Karlsruhe, German physicist Heinrich Hertz produced a crackling electric spark on one table and caught a tiny, invisible ripple of electromagnetic energy on a wire loop across the room—proving Maxwell's theory and unlocking wireless radio communication.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What physical evidence convinced Hertz that electromagnetic waves were crossing the empty lecture hall?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why did Hertz construct an asphalt prism and a zinc mirror to test his newly discovered radio waves?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "Think about modern Wi-Fi and Bluetooth. How do your smartphone and wireless headphones act as modern equivalents of Hertz's spark transmitter and resonant wire loop?"
+    }
+  ],
+  "reflection_prompt": "What obstacle or skepticism did the scientist in \"Heinrich Hertz and the Invisible Sparks Across Space\" have to overcome, and how can that inspire your own learning?",
+  "activity": "Draw a simple labeled diagram showing how the discovery or experiment in \"Heinrich Hertz and the Invisible Sparks Across Space\" works.",
+  "vocabulary": [
+    {
+      "word": "Radio Waves",
+      "meaning": "The longest-wavelength electromagnetic waves in the spectrum, capable of transmitting information wirelessly across vast distances."
+    },
+    {
+      "word": "Hertz (Hz)",
+      "meaning": "The SI unit of frequency, equal to one cycle or oscillation per second."
+    },
+    {
+      "word": "wavelength",
+      "meaning": "the distance between successive crests of a wave, determining its color in visible light"
+    }
+  ],
+  "keywords": [
+    "radio waves",
+    "hertz (hz)",
+    "wavelength",
+    "heinrich",
+    "hertz",
+    "invisible"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

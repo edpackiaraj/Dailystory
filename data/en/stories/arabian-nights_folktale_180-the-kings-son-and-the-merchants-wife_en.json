@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "A young prince, riding through the bustling market of Cairo, was struck by the exceptional dignity and beauty of a noble lady who sat in the shop of an honest spice merchant. In...",
+  "summary": "A young prince, riding through the bustling market of Cairo, was struck by the exceptional dignity and beauty of a noble lady who sat in the shop of an honest spice merchant.",
   "keywords": [
     "arabian nights",
     "the king's son and the merchant's wife",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "arrogance",
+      "meaning": "an insulting display of superiority or overbearing pride"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "bustling",
+      "meaning": "a key descriptive term expressing bustling in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "merchant",
+      "meaning": "a person involved in wholesale trade, commerce, and goods exchange"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The King's Son and the Wise Merchant\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The King's Son and the Wise Merchant\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

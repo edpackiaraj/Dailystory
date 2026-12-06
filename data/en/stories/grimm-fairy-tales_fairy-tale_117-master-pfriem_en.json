@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "Master Pfriem was a cobbler so exceedingly irritable and fault-finding that nothing on earth could ever please him. If a shoe had five stitches, he complained it lacked six; if the...",
+  "summary": "Master Pfriem was a cobbler so exceedingly irritable and fault-finding that nothing on earth could ever please him.",
   "keywords": [
     "grimm fairy tales",
     "master pfriem",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "irritable",
+      "meaning": "a key descriptive term expressing irritable in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "gratitude",
+      "meaning": "the quality of being thankful and appreciative for kindness"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "carrying",
+      "meaning": "a key descriptive term expressing carrying in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "How do kindness and courage work together in \"Master Pfriem\"?",
+  "activity": "Write a short diary entry from the hero’s perspective right after \"Master Pfriem\" ends.",
   "mood": [
     "calm",
     "curious",

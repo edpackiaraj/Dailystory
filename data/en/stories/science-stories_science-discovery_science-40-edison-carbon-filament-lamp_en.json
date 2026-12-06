@@ -51,9 +51,9 @@
         "6 months",
         "3 days exactly"
       ],
-      "correct_index": 1,
       "explanation": "The historic bulb burned steadily for 40 hours and 20 minutes before the filament finally broke.",
-      "hint": "It burned through the night, the next day, and into the following night."
+      "hint": "It burned through the night, the next day, and into the following night.",
+      "answerIndex": 1
     },
     {
       "question": "Why did filaments burn into black smoke when tested in ordinary open air?",
@@ -63,9 +63,9 @@
         "The electric current was too weak",
         "The wires melted from moisture"
       ],
-      "correct_index": 1,
       "explanation": "At high temperatures, carbon and metals react rapidly with atmospheric oxygen (combustion); removing oxygen in a vacuum prevents this.",
-      "hint": "Fire requires fuel, heat, and a specific atmospheric gas to burn."
+      "hint": "Fire requires fuel, heat, and a specific atmospheric gas to burn.",
+      "answerIndex": 1
     },
     {
       "question": "What natural plant material from Japan did Edison later adopt to make filaments lasting over 1,200 hours?",
@@ -75,9 +75,9 @@
         "Rice straw",
         "Teak wood shavings"
       ],
-      "correct_index": 1,
       "explanation": "Edison sent scouts across the globe and found that Japanese bamboo fiber made exceptionally durable carbon filaments.",
-      "hint": "It is a fast-growing, hollow wooden grass common in East Asia."
+      "hint": "It is a fast-growing, hollow wooden grass common in East Asia.",
+      "answerIndex": 1
     }
   ],
   "moral_reflection": {
@@ -95,5 +95,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 599,
+  "listen_time": "4 min",
+  "reading_level": "Intermediate",
+  "teaser": "After testing thousands of exotic metals that melted or oxidized into smoke, Thomas Edison and his team baked a simple piece of ordinary sewing cotton thread into fragile carbon, sealing it inside a glass vacuum bulb that glowed steadily for forty hours.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What everyday household item did Edison and Batchelor carbonize for their historic 40-hour lamp trial?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was pulling a high vacuum inside the glass bulb essential for the carbon filament to survive without burning up?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "Modern homes use LED bulbs that consume 90% less energy than Edison's incandescent bulbs. Why are LED bulbs so much more energy-efficient than incandescent filaments?"
+    }
+  ],
+  "reflection_prompt": "What question or curiosity sparked the breakthrough in \"Thomas Edison and the Glow of the Carbon Thread\"?",
+  "activity": "Explain the core scientific idea in \"Thomas Edison and the Glow of the Carbon Thread\" to a friend or family member in 60 seconds using everyday objects.",
+  "vocabulary": [
+    {
+      "word": "Incandescence",
+      "meaning": "The emission of visible light from a hot body as a result of its high temperature."
+    },
+    {
+      "word": "Vacuum",
+      "meaning": "A space entirely devoid of matter, or an enclosed region from which air has been removed."
+    },
+    {
+      "word": "Filament",
+      "meaning": "A thin thread or wire with high melting point and resistance that emits light when heated by an electric current."
+    }
+  ],
+  "keywords": [
+    "incandescence",
+    "vacuum",
+    "filament",
+    "thomas",
+    "edison",
+    "glow"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

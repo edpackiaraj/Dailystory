@@ -78,7 +78,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "democracy",
+      "meaning": "a system of government by the whole population, typically through elected representatives"
+    },
+    {
+      "word": "sovereign",
+      "meaning": "a supreme ruler, king, or master possessing ultimate authority"
+    },
+    {
+      "word": "citizens",
+      "meaning": "a key descriptive term expressing citizens in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

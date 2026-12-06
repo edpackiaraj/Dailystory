@@ -14,7 +14,7 @@
   "source_edition": "Philadelphia, PA (Distributed June 30, 1945)",
   "authenticity_note": "Directly derived from John von Neumann's legendary 1945 101-page typewritten draft defining the stored-program computer architecture (CPU, ALU, control unit, memory, and I/O).",
   "summary": "In 1945, witnessing rooms filled with tangles of patch cables required to rewire early calculators like ENIAC, mathematical prodigy John von Neumann introduced the 'stored-program' concept: storing data and software program instructions together in the exact same electronic memory, creating the architecture of every modern computer.",
-  "content": "In the early 1940s, the world's first giant electronic computer, the ENIAC (Electronic Numerical Integrator and Computer), was built at the University of Pennsylvania. Weighing 30 tons, using 18,000 vacuum tubes, and filling a room the size of a gymnasium, ENIAC was blindingly fast at calculation.\n\nHowever, ENIAC suffered from a fatal weakness: it was fundamentally inflexible. To change the calculation from artillery trajectory tables to weather modeling, a team of women operators had to spend days crawling behind metal racks, unplugging hundreds of heavy black patch cables and flipping thousands of switches! Programming was physical wiring.\n\nIn 1944, world-renowned Hungarian-American mathematician John von Neumann visited the lab. Possessing an intellect so lightning-fast that colleagues joked he was an alien studying humanity, von Neumann immediately saw the fundamental flaw.\n\nWhy treat the computer's instructions as physical plugboard wiring while the numbers being calculated were stored electronically?\n\nVon Neumann sat down on a train journey and drafted a 101-page manuscript entitled *First Draft of a Report on the EDVAC*, distributed on June 30, 1945.\n\nHe proposed a radical architecture:\n1. **Central Arithmetic Unit (ALU)**: to crunch math.\n2. **Central Control Unit**: to direct traffic and interpret operations.\n3. **Memory**: a shared space to store *both* numbers and the coded instructions that process them!\n4. **Input and Output**: to communicate with the world.\n\nBy storing the *program itself* as binary numbers directly inside high-speed memory alongside the data, a computer could modify its own instructions, switch from playing chess to calculating orbits in a microsecond, and run complex conditional logic ('if this, then that').\n\nKnown forever as the **Von Neumann Architecture**, this foundational design is the blueprint that powers every smartphone, laptop, supercomputer, and microchip on Earth today.",
+  "content": "In the early 1940s, the world's first giant electronic computer, the ENIAC (Electronic Numerical Integrator and Computer), was built at the University of Pennsylvania. Weighing 30 tons, using 18,000 vacuum tubes, and filling a room the size of a gymnasium, ENIAC was blindingly fast at calculation.\n\nHowever, ENIAC suffered from a fatal weakness: it was fundamentally inflexible. To change the calculation from artillery trajectory tables to weather modeling, a team of women operators had to spend days crawling behind metal racks, unplugging hundreds of heavy black patch cables and flipping thousands of switches! Programming was physical wiring.\n\nIn 1944, world-renowned Hungarian-American mathematician John von Neumann visited the lab. Possessing an intellect so lightning-fast that colleagues joked he was an alien studying humanity, von Neumann immediately saw the fundamental flaw.\n\nWhy treat the computer's instructions as physical plugboard wiring while the numbers being calculated were stored electronically?\n\nVon Neumann sat down on a train journey and drafted a 101-page manuscript entitled First Draft of a Report on the EDVAC, distributed on June 30, 1945.\n\nHe proposed a radical architecture:\n1. Central Arithmetic Unit (ALU): to crunch math.\n2. Central Control Unit: to direct traffic and interpret operations.\n3. Memory: a shared space to store both numbers and the coded instructions that process them!\n4. Input and Output: to communicate with the world.\n\nBy storing the program itself as binary numbers directly inside high-speed memory alongside the data, a computer could modify its own instructions, switch from playing chess to calculating orbits in a microsecond, and run complex conditional logic ('if this, then that').\n\nKnown forever as the Von Neumann Architecture, this foundational design is the blueprint that powers every smartphone, laptop, supercomputer, and microchip on Earth today.",
   "stem_vocabulary": [
     {
       "term": "Von Neumann Architecture",
@@ -64,13 +64,14 @@
         "An accidental myth",
         "A discarded rumor"
       ],
-      "answer": 0
+      "hint": "Re-read the key turning point of \"John von Neumann: Memory and Logic Inside One Mind\" carefully.",
+      "answerIndex": 0
     }
   ],
   "moral_reflection": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
   "cultural_context": "World History of Science / Empirical Discovery, Computing & Genetics",
   "audio_url": "",
-  "full_text": "In the early 1940s, the world's first giant electronic computer, the ENIAC (Electronic Numerical Integrator and Computer), was built at the University of Pennsylvania. Weighing 30 tons, using 18,000 vacuum tubes, and filling a room the size of a gymnasium, ENIAC was blindingly fast at calculation.\n\nHowever, ENIAC suffered from a fatal weakness: it was fundamentally inflexible. To change the calculation from artillery trajectory tables to weather modeling, a team of women operators had to spend days crawling behind metal racks, unplugging hundreds of heavy black patch cables and flipping thousands of switches! Programming was physical wiring.\n\nIn 1944, world-renowned Hungarian-American mathematician John von Neumann visited the lab. Possessing an intellect so lightning-fast that colleagues joked he was an alien studying humanity, von Neumann immediately saw the fundamental flaw.\n\nWhy treat the computer's instructions as physical plugboard wiring while the numbers being calculated were stored electronically?\n\nVon Neumann sat down on a train journey and drafted a 101-page manuscript entitled *First Draft of a Report on the EDVAC*, distributed on June 30, 1945.\n\nHe proposed a radical architecture:\n1. **Central Arithmetic Unit (ALU)**: to crunch math.\n2. **Central Control Unit**: to direct traffic and interpret operations.\n3. **Memory**: a shared space to store *both* numbers and the coded instructions that process them!\n4. **Input and Output**: to communicate with the world.\n\nBy storing the *program itself* as binary numbers directly inside high-speed memory alongside the data, a computer could modify its own instructions, switch from playing chess to calculating orbits in a microsecond, and run complex conditional logic ('if this, then that').\n\nKnown forever as the **Von Neumann Architecture**, this foundational design is the blueprint that powers every smartphone, laptop, supercomputer, and microchip on Earth today.",
+  "full_text": "In the early 1940s, the world's first giant electronic computer, the ENIAC (Electronic Numerical Integrator and Computer), was built at the University of Pennsylvania. Weighing 30 tons, using 18,000 vacuum tubes, and filling a room the size of a gymnasium, ENIAC was blindingly fast at calculation.\n\nHowever, ENIAC suffered from a fatal weakness: it was fundamentally inflexible. To change the calculation from artillery trajectory tables to weather modeling, a team of women operators had to spend days crawling behind metal racks, unplugging hundreds of heavy black patch cables and flipping thousands of switches! Programming was physical wiring.\n\nIn 1944, world-renowned Hungarian-American mathematician John von Neumann visited the lab. Possessing an intellect so lightning-fast that colleagues joked he was an alien studying humanity, von Neumann immediately saw the fundamental flaw.\n\nWhy treat the computer's instructions as physical plugboard wiring while the numbers being calculated were stored electronically?\n\nVon Neumann sat down on a train journey and drafted a 101-page manuscript entitled First Draft of a Report on the EDVAC, distributed on June 30, 1945.\n\nHe proposed a radical architecture:\n1. Central Arithmetic Unit (ALU): to crunch math.\n2. Central Control Unit: to direct traffic and interpret operations.\n3. Memory: a shared space to store both numbers and the coded instructions that process them!\n4. Input and Output: to communicate with the world.\n\nBy storing the program itself as binary numbers directly inside high-speed memory alongside the data, a computer could modify its own instructions, switch from playing chess to calculating orbits in a microsecond, and run complex conditional logic ('if this, then that').\n\nKnown forever as the Von Neumann Architecture, this foundational design is the blueprint that powers every smartphone, laptop, supercomputer, and microchip on Earth today.",
   "moral": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
   "image": "/images/stories/science-stories.webp",
   "status": "published",
@@ -78,5 +79,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 286,
+  "listen_time": "2 min",
+  "reading_level": "Medium",
+  "teaser": "In 1945, witnessing rooms filled with tangles of patch cables required to rewire early calculators like ENIAC, mathematical prodigy John von Neumann introduced the 'stored-program' concept: storing data and software program instructions together in the exact same electronic memory, creating the architecture of every modern computer.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What key discovery or event happened in \"John von Neumann: Memory and Logic Inside One Mind\"?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was the breakthrough in \"John von Neumann: Memory and Logic Inside One Mind\" so difficult to achieve?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "How could you demonstrate or explain the idea in \"John von Neumann: Memory and Logic Inside One Mind\" to a classmate?"
+    }
+  ],
+  "reflection_prompt": "What obstacle or skepticism did the scientist in \"John von Neumann: Memory and Logic Inside One Mind\" have to overcome, and how can that inspire your own learning?",
+  "activity": "Draw a simple labeled diagram showing how the discovery or experiment in \"John von Neumann: Memory and Logic Inside One Mind\" works.",
+  "vocabulary": [
+    {
+      "word": "Von Neumann Architecture",
+      "meaning": "A theoretical computer design architecture consisting of a processing unit, a control unit, memory storing data and instructions, and input/output mechanisms."
+    },
+    {
+      "word": "renowned",
+      "meaning": "a key descriptive term expressing renowned in the narrative"
+    },
+    {
+      "word": "however",
+      "meaning": "a key descriptive term expressing however in the narrative"
+    }
+  ],
+  "keywords": [
+    "von neumann architecture",
+    "renowned",
+    "however",
+    "john",
+    "neumann",
+    "memory"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

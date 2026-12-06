@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "Yes, in a thousand years, they will come on wings of steam and air! The youthful inhabitants of America will fly across the great Atlantic Ocean to visit the ancient, venerable con...",
+  "summary": "Yes, in a thousand years, they will come on wings of steam and air! The youthful inhabitants of America will fly across the great Atlantic Ocean to visit the ancient, venerable continent of Europe!",
   "keywords": [
     "hans christian andersen",
     "in a thousand years",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "venerable",
+      "meaning": "accorded a great deal of respect, especially because of age or wisdom"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "traveler",
+      "meaning": "a key descriptive term expressing traveler in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "ancient",
+      "meaning": "an essential word used in the narrative of this fable"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Which moment in \"In a Thousand Years\" stayed with you the longest, and why?",
+  "activity": "Pick one sentence from \"In a Thousand Years\" that you found especially poetic and copy it into a notebook.",
   "mood": [
     "calm",
     "curious",

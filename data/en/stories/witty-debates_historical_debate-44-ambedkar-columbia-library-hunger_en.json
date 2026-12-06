@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "extraordinary",
+      "meaning": "a key descriptive term expressing extraordinary in the narrative"
+    },
+    {
+      "word": "servitude",
+      "meaning": "the condition of being an enslaved servant or captive subject"
+    },
+    {
+      "word": "democracy",
+      "meaning": "a system of government by the whole population, typically through elected representatives"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

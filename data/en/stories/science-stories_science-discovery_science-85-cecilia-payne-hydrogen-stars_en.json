@@ -64,7 +64,8 @@
         "An accidental myth",
         "A discarded rumor"
       ],
-      "answer": 0
+      "hint": "Re-read the key turning point of \"Cecilia Payne: Stars Are Made of Hydrogen\" carefully.",
+      "answerIndex": 0
     }
   ],
   "moral_reflection": "True scientific inquiry requires relentless curiosity, meticulous evidence gathering, and the intellectual bravery to follow data wherever it leads, regardless of dogma.",
@@ -78,5 +79,64 @@
   "genre": "Science & Discovery",
   "is_bedtime": false,
   "image_alt": "100 Authentic Science Stories",
-  "language": "en"
+  "language": "en",
+  "word_count": 268,
+  "listen_time": "2 min",
+  "reading_level": "Medium",
+  "teaser": "In 1925, young astronomer Cecilia Payne applied Saha's thermal ionization theory to stellar spectra, discovering that stars are made overwhelmingly of hydrogen and helium—a revelation so radical that senior professors initially forced her to recant before realizing she was completely right.",
+  "discussion_questions": [
+    {
+      "tier": "Literal",
+      "prompt": "What key discovery or event happened in \"Cecilia Payne: Stars Are Made of Hydrogen\"?"
+    },
+    {
+      "tier": "Inferential",
+      "prompt": "Why was the breakthrough in \"Cecilia Payne: Stars Are Made of Hydrogen\" so difficult to achieve?"
+    },
+    {
+      "tier": "Applied",
+      "prompt": "How could you demonstrate or explain the idea in \"Cecilia Payne: Stars Are Made of Hydrogen\" to a classmate?"
+    }
+  ],
+  "reflection_prompt": "How does the discovery in \"Cecilia Payne: Stars Are Made of Hydrogen\" affect the way we live or understand the universe today?",
+  "activity": "Look up one real-world technology today that depends on the breakthrough in \"Cecilia Payne: Stars Are Made of Hydrogen\".",
+  "vocabulary": [
+    {
+      "word": "Thermal Ionization",
+      "meaning": "The ionization of atoms resulting from thermal collisions at extremely high temperatures."
+    },
+    {
+      "word": "Spectral Lines",
+      "meaning": "Dark or bright lines in an otherwise continuous spectrum resulting from absorption or emission of light at specific wavelengths."
+    },
+    {
+      "word": "celebrated",
+      "meaning": "an essential word used in the narrative of this fable"
+    }
+  ],
+  "keywords": [
+    "thermal ionization",
+    "spectral lines",
+    "celebrated",
+    "cecilia",
+    "payne",
+    "stars"
+  ],
+  "tags": [
+    "science",
+    "discovery",
+    "biography",
+    "stem",
+    "curiosity"
+  ],
+  "values": [
+    "Curiosity",
+    "Perseverance",
+    "Scientific Inquiry"
+  ],
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ]
 }

@@ -67,7 +67,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "extraordinary",
+      "meaning": "a key descriptive term expressing extraordinary in the narrative"
+    },
+    {
+      "word": "rationalism",
+      "meaning": "the practice or principle of basing opinions and actions on reason and knowledge"
+    },
+    {
+      "word": "conscience",
+      "meaning": "an inner feeling or voice viewed as acting as a guide to the rightness or wrongness of one’s behavior"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

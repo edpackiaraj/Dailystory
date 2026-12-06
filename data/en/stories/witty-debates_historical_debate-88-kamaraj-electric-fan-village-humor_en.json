@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "electricity",
+      "meaning": "a form of energy resulting from the existence of charged particles"
+    },
+    {
+      "word": "inspection",
+      "meaning": "a key descriptive term expressing inspection in the narrative"
+    },
+    {
+      "word": "afternoon",
+      "meaning": "a key descriptive term expressing afternoon in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In a city of the Levant lived a virtuous and charitable young woman whose devotion to helping the poor was known to all. One bitter winter day, a shivering beggar knocked at her...",
+  "summary": "In a city of the Levant lived a virtuous and charitable young woman whose devotion to helping the poor was known to all.",
   "keywords": [
     "arabian nights",
     "the woman whose hands were cut off",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "neighboring",
+      "meaning": "a key descriptive term expressing neighboring in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "wilderness",
+      "meaning": "a key descriptive term expressing wilderness in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "providence",
+      "meaning": "protective care and guidance provided by nature or destiny"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What surprised you most about the characters' choices in \"The Woman whose Hands were Cut Off\"?",
+  "activity": "Tell \"The Woman whose Hands were Cut Off\" aloud at bedtime in your own words, adding expressive voices for each character.",
   "mood": [
     "calm",
     "curious",

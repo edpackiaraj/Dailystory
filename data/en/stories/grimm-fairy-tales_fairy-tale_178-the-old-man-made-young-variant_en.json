@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "A holy wanderer traveling the countryside visited a blacksmith's forge. Seeing the smith's aged father trembling with palsy, bent double with years, the wanderer took pity on the o...",
+  "summary": "A holy wanderer traveling the countryside visited a blacksmith's forge. Seeing the smith's aged father trembling with palsy, bent double with years, the wanderer took pity on the old man.",
   "keywords": [
     "grimm fairy tales",
     "the old man made young variant",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "astonishment",
+      "meaning": "great surprise or amazement"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "countryside",
+      "meaning": "a key descriptive term expressing countryside in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "blacksmith",
+      "meaning": "a smith who heats and hammers iron to make horseshoes and tools"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "If you could step into the world of \"The Old Man Made Young variant\", what advice would you give the main character?",
+  "activity": "Map out the beginning, middle, and resolution of \"The Old Man Made Young variant\" in three quick sketches.",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Panchatantra",
   "culture_region": "India",
   "age_group": "Below 13",
-  "summary": "In a prosperous city lived two companions named Dharmabuddhi, or Right-Mind, and Dushtabuddhi, or Wrong-Mind. Right-Mind was honest, virtuous, and hardworking, while Wrong-Mind ...",
+  "summary": "In a prosperous city lived two companions named Dharmabuddhi, or Right-Mind, and Dushtabuddhi, or Wrong-Mind. Right-Mind was honest, virtuous, and hardworking, while Wrong-Mind was lazy, envious, and perpetually scheming to live upon the toil of others.",
   "keywords": [
     "panchatantra",
     "right-mind and wrong-mind",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "hardworking",
+      "meaning": "a key descriptive term expressing hardworking in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "commercial",
+      "meaning": "a key descriptive term expressing commercial in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "diligence",
+      "meaning": "careful and persistent work or effort"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"Right-Mind and Wrong-Mind\", what mistake could have been avoided with better foresight?",
+  "activity": "Share \"Right-Mind and Wrong-Mind\" with a younger sibling or friend and ask them what they would do in that situation.",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "A boastful miller told the king: \"I have a daughter who can spin straw into pure gold!\"...",
+  "summary": "A boastful miller told the king: \"I have a daughter who can spin straw into pure gold!\" The greedy king commanded the maiden to court, locked her in a chamber filled with straw, and ordered: \"Spin this straw into gold before dawn, or you shall die!\"",
   "keywords": [
     "grimm fairy tales",
     "rumpelstiltskin (rumpelstilzchen)",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "bedchamber",
+      "meaning": "a key descriptive term expressing bedchamber in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "messenger",
+      "meaning": "a person who carries a message or is employed to carry messages"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "boastful",
+      "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "If you could step into the world of \"Rumpelstiltskin (Rumpelstilzchen)\", what advice would you give the main character?",
+  "activity": "Map out the beginning, middle, and resolution of \"Rumpelstiltskin (Rumpelstilzchen)\" in three quick sketches.",
   "mood": [
     "calm",
     "curious",

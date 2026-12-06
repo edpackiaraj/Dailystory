@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In a bustling town of Persia lived two brothers: Kasim, who married a wealthy heiress and operated a grand shop, and Ali Baba, a humble woodcutter who earned a frugal livelihood...",
+  "summary": "In a bustling town of Persia lived two brothers: Kasim, who married a wealthy heiress and operated a grand shop, and Ali Baba, a humble woodcutter who earned a frugal livelihood gathering fuel in the forest with three donkeys.",
   "keywords": [
     "arabian nights",
     "ali baba and the forty thieves",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "extraordinary",
+      "meaning": "a key descriptive term expressing extraordinary in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "neighboring",
+      "meaning": "a key descriptive term expressing neighboring in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "woodcutter",
+      "meaning": "a key descriptive term expressing woodcutter in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "In \"Ali Baba and the Forty Thieves\", how did resourcefulness or patience change the outcome? Have you ever solved a tricky problem by staying calm?",
+  "activity": "Create a story map of \"Ali Baba and the Forty Thieves\" showing the setting, the main challenge, and how clever thinking resolved it.",
   "mood": [
     "calm",
     "curious",

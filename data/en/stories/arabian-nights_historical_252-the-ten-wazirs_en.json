@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "In the ancient kingdom of Sistan reigned King Azadbakht, a monarch of great renown who was blessed with ten ministers of state, each presiding over a department of government. W...",
+  "summary": "In the ancient kingdom of Sistan reigned King Azadbakht, a monarch of great renown who was blessed with ten ministers of state, each presiding over a department of government.",
   "keywords": [
     "arabian nights",
     "the ten wazirs",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "philosophical",
+      "meaning": "a key descriptive term expressing philosophical in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "punishment",
+      "meaning": "the infliction of a penalty as retribution for an offense"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "providence",
+      "meaning": "protective care and guidance provided by nature or destiny"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The History of the Ten Wazirs\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The History of the Ten Wazirs\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

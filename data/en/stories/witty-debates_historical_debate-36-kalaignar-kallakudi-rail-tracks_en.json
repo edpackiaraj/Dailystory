@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "legendary",
+      "meaning": "a key descriptive term expressing legendary in the narrative"
+    },
+    {
+      "word": "district",
+      "meaning": "a key descriptive term expressing district in the narrative"
+    },
+    {
+      "word": "minister",
+      "meaning": "a key descriptive term expressing minister in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

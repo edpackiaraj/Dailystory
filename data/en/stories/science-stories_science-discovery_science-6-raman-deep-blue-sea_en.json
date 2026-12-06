@@ -29,7 +29,7 @@
   "moral": "Never accept conventional assumptions without inquiry; the simplest curiosity about everyday wonders can uncover universal truths.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Sir C. V. Raman observing light scattering through a prism aboard a ship on the Mediterranean Sea.",
-  "word_count": 670,
+  "word_count": 585,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -87,10 +87,6 @@
       "meaning": "the deflection of light rays in multiple directions by small particles or molecules"
     },
     {
-      "word": "polarization",
-      "meaning": "the restriction of light wave vibrations to a single geometric plane"
-    },
-    {
       "word": "wavelength",
       "meaning": "the distance between successive crests of a wave, determining its color in visible light"
     },
@@ -115,7 +111,11 @@
   ],
   "reflection_prompt": "Think of an everyday sight—like the color of the sky or sunset—and wonder about the physical cause behind it.",
   "activity": "Fill a clear glass with water, add a few drops of milk, and shine a flashlight beam through it in a dim room to observe light scattering.",
-  "mood": "wonder",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How a curious look at the Mediterranean Sea led an Indian physicist to a historic Nobel Prize.",
   "series_id": "science-pioneers",
   "part_number": 6,

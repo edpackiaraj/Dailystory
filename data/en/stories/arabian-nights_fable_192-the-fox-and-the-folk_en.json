@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "A cunning old fox lived in a rocky den overlooking a prosperous agricultural village. For years, the fox raided the village hen-roosts by night, snatching fat pullets and ducks,...",
+  "summary": "A cunning old fox lived in a rocky den overlooking a prosperous agricultural village.",
   "keywords": [
     "arabian nights",
     "the fox and the folk",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "overlooking",
+      "meaning": "a key descriptive term expressing overlooking in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "desperate",
+      "meaning": "feeling a hopeless sense that a situation is so bad as to be impossible to deal with"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "gratitude",
+      "meaning": "the quality of being thankful and appreciative for kindness"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Fox and the Village\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Fox and the Village\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

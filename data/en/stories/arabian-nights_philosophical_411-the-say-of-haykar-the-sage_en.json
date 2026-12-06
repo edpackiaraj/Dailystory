@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "Haykar was the venerable Grand Vizier to King Sennacherib of Assyria, renowned across the ancient world for his peerless wisdom and righteousness. Having no son of his own, Hayk...",
+  "summary": "Haykar was the venerable Grand Vizier to King Sennacherib of Assyria, renowned across the ancient world for his peerless wisdom and righteousness.",
   "keywords": [
     "arabian nights",
     "the say of haykar the sage",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "venerable",
+      "meaning": "accorded a great deal of respect, especially because of age or wisdom"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "whispered",
+      "meaning": "spoke very softly using one’s breath rather than throat"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "renowned",
+      "meaning": "a key descriptive term expressing renowned in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Wisdom of Haykar the Sage\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Wisdom of Haykar the Sage\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "In the hot southern lands, a learned scholar sat upon his balcony on a warm evening. Opposite his lodging stood a mysterious house where radiant flowers bloomed and enchanting musi...",
+  "summary": "In the hot southern lands, a learned scholar sat upon his balcony on a warm evening. Opposite his lodging stood a mysterious house where radiant flowers bloomed and enchanting music echoed through the night.",
   "keywords": [
     "hans christian andersen",
     "the shadow",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "philosophy",
+      "meaning": "Search for fundamental truth"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "companion",
+      "meaning": "a person or animal with whom one spends a lot of time or travels"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "northern",
+      "meaning": "a key descriptive term expressing northern in the narrative"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "How did the characters in \"The Shadow\" judge by appearances—and what did they learn?",
+  "activity": "Create a watercolor or pencil sketch capturing the mood and setting of \"The Shadow\".",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "Three notorious tricksters met outside the city gates of Damascus: Haydar the Pickpocket, Mansur the Counterfeiter, and Qasim the Conjuror. 'Brothers,' boasted Haydar, 'let each...",
+  "summary": "Three notorious tricksters met outside the city gates of Damascus: Haydar the Pickpocket, Mansur the Counterfeiter, and Qasim the Conjuror.",
   "keywords": [
     "arabian nights",
     "story of the three sharpers",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "superstitious",
+      "meaning": "a key descriptive term expressing superstitious in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "notorious",
+      "meaning": "a key descriptive term expressing notorious in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "following",
+      "meaning": "a key descriptive term expressing following in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"Story of the Three Sharpers\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"Story of the Three Sharpers\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

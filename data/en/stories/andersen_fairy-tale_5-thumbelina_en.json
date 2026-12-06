@@ -7,7 +7,7 @@
   "collection": "Hans Christian Andersen",
   "culture_region": "Denmark",
   "age_group": "Below 13",
-  "summary": "Once upon a time, a lonely woman who longed for a little child sought counsel from a wise old woman. The old woman gave her a magic barleycorn, saying: \"Plant this in a flowerpot,...",
+  "summary": "Once upon a time, a lonely woman who longed for a little child sought counsel from a wise old woman. The old woman gave her a magic barleycorn, saying: \"Plant this in a flowerpot, and watch what blossoms.\"",
   "keywords": [
     "hans christian andersen",
     "thumbelina",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "astonishment",
+      "meaning": "great surprise or amazement"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "translucent",
+      "meaning": "allowing light to pass through, but not showing detailed shapes clearly"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "splendid",
+      "meaning": "magnificent; very impressive"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Which moment in \"Thumbelina\" stayed with you the longest, and why?",
+  "activity": "Pick one sentence from \"Thumbelina\" that you found especially poetic and copy it into a notebook.",
   "mood": [
     "calm",
     "curious",

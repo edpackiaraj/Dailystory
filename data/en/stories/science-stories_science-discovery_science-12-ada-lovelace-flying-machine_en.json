@@ -29,7 +29,7 @@
   "moral": "True innovation happens when logic and imagination unite; dreaming boldly can unlock tools that transform the future.",
   "image": "/images/stories/science-stories.webp",
   "image_alt": "Ada Lovelace drafting the world's first computer program for Babbage's Analytical Engine.",
-  "word_count": 670,
+  "word_count": 496,
   "reading_time": "4 min",
   "listen_time": "4 min",
   "audio_url": "",
@@ -115,7 +115,11 @@
   ],
   "reflection_prompt": "Next time you tap a smartphone app or play a digital song, remember Ada Lovelace dreaming of this world over 180 years ago.",
   "activity": "Write out a pseudo-code recipe with 'IF... THEN... ELSE' steps for how you decide whether to take an umbrella outside.",
-  "mood": "wonder",
+  "mood": [
+    "Inspiring",
+    "Curious",
+    "Thought-Provoking"
+  ],
   "teaser": "How a Victorian countess combined poetry with mathematics to invent the very first computer program.",
   "series_id": "science-pioneers",
   "part_number": 12,

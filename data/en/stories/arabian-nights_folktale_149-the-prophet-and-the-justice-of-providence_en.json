@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "A wise traveler was resting beneath the shade of an ancient oak tree beside a bubbling mountain spring. As he watched, a wealthy horseman arrived, dismounted to drink, and rode ...",
+  "summary": "A wise traveler was resting beneath the shade of an ancient oak tree beside a bubbling mountain spring.",
   "keywords": [
     "arabian nights",
     "the prophet and the justice of providence",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "accidentally",
+      "meaning": "a key descriptive term expressing accidentally in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "woodcutter",
+      "meaning": "a key descriptive term expressing woodcutter in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "messenger",
+      "meaning": "a person who carries a message or is employed to carry messages"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What surprised you most about the characters' choices in \"The Traveler and the Mystery of Providence\"?",
+  "activity": "Tell \"The Traveler and the Mystery of Providence\" aloud at bedtime in your own words, adding expressive voices for each character.",
   "mood": [
     "calm",
     "curious",

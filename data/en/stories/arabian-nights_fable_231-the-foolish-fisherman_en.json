@@ -7,7 +7,7 @@
   "collection": "Arabian Nights",
   "culture_region": "Middle East",
   "age_group": "Below 13",
-  "summary": "An impoverished fisherman on the Syrian coast cast his net into the sea and drew up five plump, silver sea-bream, each large enough to feed his family for supper. As he went to ...",
+  "summary": "An impoverished fisherman on the Syrian coast cast his net into the sea and drew up five plump, silver sea-bream, each large enough to feed his family for supper.",
   "keywords": [
     "arabian nights",
     "the foolish fisherman",
@@ -79,16 +79,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "impoverished",
+      "meaning": "a key descriptive term expressing impoverished in the narrative"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "fisherman",
+      "meaning": "a key descriptive term expressing fisherman in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "legendary",
+      "meaning": "a key descriptive term expressing legendary in the narrative"
     }
   ],
   "discussion_questions": [
@@ -113,8 +113,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "Why do you think stories like \"The Foolish Fisherman\" have been told for centuries across different lands?",
+  "activity": "Draw a lantern-lit scene from \"The Foolish Fisherman\" and write its moral as a caption underneath.",
   "mood": [
     "calm",
     "curious",

@@ -7,7 +7,7 @@
   "collection": "Grimm Fairy Tales",
   "culture_region": "German Folklore / European",
   "age_group": "Below 13",
-  "summary": "A country peasant had a son no bigger than a thumb, who refused to grow regardless of how much bread he ate. One day, a colossal giant passed through the field, scooped up the tiny...",
+  "summary": "A country peasant had a son no bigger than a thumb, who refused to grow regardless of how much bread he ate.",
   "keywords": [
     "grimm fairy tales",
     "the young giant",
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "counsel",
-      "meaning": "wise advice given to guide decisions"
+      "word": "blacksmith",
+      "meaning": "a smith who heats and hammers iron to make horseshoes and tools"
     },
     {
-      "word": "discernment",
-      "meaning": "the ability to judge well and understand the truth"
+      "word": "mountains",
+      "meaning": "a key descriptive term expressing mountains in the narrative"
     },
     {
-      "word": "presence of mind",
-      "meaning": "the ability to remain calm and think clearly during sudden events"
+      "word": "terrified",
+      "meaning": "caused to feel extreme fear"
     }
   ],
   "discussion_questions": [
@@ -112,8 +112,8 @@
       "prompt": "Imagine an alternate peaceful ending or a new creative adventure for these characters."
     }
   ],
-  "reflection_prompt": "Have you ever had to choose between acting quickly in anger or waiting patiently to understand the truth?",
-  "activity": "Draw a colorful picture of your favorite moment in this story or share the moral with your family.",
+  "reflection_prompt": "What challenge did the hero face in \"The Young Giant\", and what quality helped them endure?",
+  "activity": "Design a book cover for \"The Young Giant\" showing its most magical or courageous moment.",
   "mood": [
     "calm",
     "curious",

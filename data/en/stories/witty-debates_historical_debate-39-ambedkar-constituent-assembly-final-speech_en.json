@@ -56,7 +56,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "constitution",
+      "meaning": "a body of fundamental principles according to which a state is governed"
+    },
+    {
+      "word": "magnificent",
+      "meaning": "an essential word used in the narrative of this fable"
+    },
+    {
+      "word": "integrity",
+      "meaning": "the quality of being honest and having strong moral principles"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",

@@ -78,7 +78,20 @@
     "Humanity"
   ],
   "reading_level": "Intermediate",
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "word": "regarding",
+      "meaning": "a key descriptive term expressing regarding in the narrative"
+    },
+    {
+      "word": "carrying",
+      "meaning": "a key descriptive term expressing carrying in the narrative"
+    },
+    {
+      "word": "midnight",
+      "meaning": "a key descriptive term expressing midnight in the narrative"
+    }
+  ],
   "discussion_questions": [
     {
       "tier": "Reflect",
