@@ -66,19 +66,31 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   }
 
   if (!dataRes.ok) {
-    return env.ASSETS.fetch(request);
+    const notFoundRes = await env.ASSETS.fetch(new URL('/404/', request.url));
+    return new Response(notFoundRes.body, {
+      status: 404,
+      headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }
+    });
   }
 
   let stories: any[] = [];
   try {
     stories = await dataRes.json();
   } catch (e) {
-    return env.ASSETS.fetch(request);
+    const notFoundRes = await env.ASSETS.fetch(new URL('/404/', request.url));
+    return new Response(notFoundRes.body, {
+      status: 404,
+      headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }
+    });
   }
 
   const storyIdx = stories.findIndex((s: any) => s.slug === slug || s.slug === rawSlug);
   if (storyIdx === -1) {
-    return env.ASSETS.fetch(request);
+    const notFoundRes = await env.ASSETS.fetch(new URL('/404/', request.url));
+    return new Response(notFoundRes.body, {
+      status: 404,
+      headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }
+    });
   }
   const story = stories[storyIdx];
 
@@ -147,11 +159,12 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const isMoralCollection = colNorm.includes('aesop') || colNorm.includes('panchatantra') || colNorm.includes('jataka') || colNorm.includes('paramartha');
   const storySuffix = isMoralCollection ? 'Story with Moral' : 'Story';
   const taSuffix = isMoralCollection ? 'நீதிக்கதை' : 'கதை';
-  const seoTitle = lang === 'ta'
+  const fullSeoTitle = lang === 'ta'
     ? `${cleanTitle}: ${heroBadgeText} ${taSuffix} | Daily Tale`
-    : (lang === 'hi'
-        ? `${cleanTitle}: ${heroBadgeText} | Daily Tale`
-        : `${cleanTitle}: ${heroBadgeText} ${storySuffix} | Daily Tale`);
+    : `${cleanTitle}: ${heroBadgeText} ${storySuffix} | Daily Tale`;
+  const seoTitle = fullSeoTitle.length <= 62
+    ? fullSeoTitle
+    : `${cleanTitle} | Daily Tale`;
 
   const ogImage = story.image || defaultHeroImg;
   const fullOgImage = ogImage.startsWith('http') ? ogImage : `https://dailystory.pages.dev${ogImage}`;
@@ -419,7 +432,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": `https://dailystory.pages.dev/${lang}/`
+          "item": lang === 'en' ? "https://dailystory.pages.dev/" : `https://dailystory.pages.dev/${lang}/`
         },
         {
           "@type": "ListItem",
@@ -446,7 +459,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
       "articleSection": heroBadgeText,
       "wordCount": story.word_count || 450,
       "datePublished": story.publish_date || "2026-03-25T00:00:00Z",
-      "dateModified": new Date().toISOString().split('T')[0] + "T00:00:00Z",
+      "dateModified": story.publish_date ? `${story.publish_date}T00:00:00Z` : "2026-11-15T00:00:00Z",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": canonicalUrl
@@ -476,6 +489,17 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     .on('title', {
       element(el) {
         el.setInnerContent(seoTitle);
+      }
+    })
+    .on('meta[name="robots"]', {
+      element(el) {
+        const isTranslated = lang === 'en' || lang === 'ta';
+        el.setAttribute(
+          'content',
+          isTranslated
+            ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+            : 'noindex, follow'
+        );
       }
     })
     .on('meta[name="description"]', {

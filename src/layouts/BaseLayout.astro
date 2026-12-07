@@ -64,16 +64,34 @@ const currentLangObj = getLanguageMeta(lang);
 const cleanSubPath = normalizedPath.replace(/^\/[a-z]{2}(\/|$)/, '/');
 const isSubHome = cleanSubPath === '/' || cleanSubPath === '';
 
-const hreflangLinks = supportedLanguages.map(l => {
-  if (l.code === 'en' && isSubHome) {
-    return { code: l.code, href: `${siteUrl}/` };
-  }
-  return {
-    code: l.code,
-    href: `${siteUrl}/${l.code}${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`
-  };
-});
+const isTranslatedLang = lang === 'en' || lang === 'ta';
+const effectiveNoindex = noindex || !isTranslatedLang;
+
+const hreflangLinks = supportedLanguages
+  .filter(l => l.code === 'en' || l.code === 'ta')
+  .map(l => {
+    if (l.code === 'en' && isSubHome) {
+      return { code: l.code, href: `${siteUrl}/` };
+    }
+    return {
+      code: l.code,
+      href: `${siteUrl}/${l.code}${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`
+    };
+  });
 const xDefaultHref = isSubHome ? `${siteUrl}/` : `${siteUrl}/en${cleanSubPath.startsWith('/') ? cleanSubPath : '/' + cleanSubPath}`;
+
+const fontFamilyByLang: Record<string, string> = {
+  en: 'family=Baloo+2:wght@600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Noto+Sans:ital,wght@0,400..700;1,400..700',
+  ta: 'family=Baloo+2:wght@600;700;800&family=Noto+Sans+Tamil:wght@400;600;700',
+  hi: 'family=Noto+Sans+Devanagari:wght@400;600;700',
+  mr: 'family=Noto+Sans+Devanagari:wght@400;600;700',
+  kn: 'family=Noto+Sans+Kannada:wght@400;600;700',
+  ml: 'family=Noto+Sans+Malayalam:wght@400;600;700',
+  te: 'family=Noto+Sans+Telugu:wght@400;600;700',
+  zh: 'family=Noto+Sans+SC:wght@400;600;700',
+  ur: 'family=Noto+Sans:wght@400;600;700',
+};
+const activeFontQuery = fontFamilyByLang[lang] || fontFamilyByLang.en;
 
 // Locales mapping for Open Graph
 const ogLocaleMap: Record<string, string> = {
@@ -131,7 +149,7 @@ const defaultJsonLd = [
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="68c0735e3fcc5331" />
 
-    {noindex ? (
+    {effectiveNoindex ? (
       <meta name="robots" content="noindex, follow" />
     ) : (
       <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -162,8 +180,8 @@ const defaultJsonLd = [
     {ogType === 'article' && articleMeta?.publishDate && (
       <meta property="article:published_time" content={articleMeta.publishDate} />
     )}
-    {ogType === 'article' && (
-      <meta property="article:modified_time" content={new Date().toISOString().split('T')[0]} />
+    {ogType === 'article' && articleMeta?.publishDate && (
+      <meta property="article:modified_time" content={articleMeta.publishDate} />
     )}
 
     <!-- Twitter Card -->
@@ -181,7 +199,7 @@ const defaultJsonLd = [
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+      href={`https://fonts.googleapis.com/css2?${activeFontQuery}&display=swap`}
       rel="stylesheet"
     />
 
