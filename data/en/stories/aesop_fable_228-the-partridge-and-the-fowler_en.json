@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Through unexpected trial and turning point, each character learns that a traitor who offers to betray his companions receives no mercy.",
+  "summary": "Among the olive groves of ancient Greece, a fowler scattered golden grain on the ground and hid a fine net beneath the leaves.. Facing a decisive turning point, the characters discover that a traitor who offers to betray his companions receives no mercy.",
   "keywords": [
     "aesop's fables",
     "the partridge and the fowler",
@@ -22,13 +22,13 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A partridge caught in a net offered to call other wild partridges into the snare if the fowler spared her life..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that a traitor who offers to betray his companions receives no mercy.",
+  "full_text": "Among the olive groves of ancient Greece, a fowler scattered golden grain on the ground and hid a fine net beneath the leaves.\n\nSoon a wild partridge wandered over to peck at the seeds and found its legs tangled tight in the cords. When the fowler hurried up to drop the bird into his basket, the frightened partridge begged for mercy.\n\n\"Kind hunter, spare my life,\" it pleaded, \"and I will reward you richly. I will call out to all the other partridges in the woods and lure them straight into your net.\" The fowler frowned in disgust at such treachery. \"Wretched bird,\" he replied, \"if you had simply asked for pity, I might have felt sorry for you and set you free. Instead, you offer to betray your own companions just to save yourself.\" Refusing to let a traitor live, the fowler ended the partridge's life at once.",
   "moral": "A traitor who offers to betray his companions receives no mercy.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Partridge and the Fowler illustration from the Aesop's Fables collection.",
-  "word_count": 167,
-  "reading_time": "1 min",
-  "listen_time": "1 min",
+  "word_count": 149,
+  "reading_time": "2 min",
+  "listen_time": "2 min",
   "audio_url": null,
   "publish_date": "2026-03-25",
   "is_bedtime": true,
@@ -82,12 +82,12 @@
       "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
     },
     {
-      "word": "fowler",
-      "meaning": "a hunter or trapper who catches wild birds using nets or snares"
+      "word": "treachery",
+      "meaning": "betrayal of trust, deceptive disloyalty, or treason"
     },
     {
-      "word": "snare",
-      "meaning": "a trap for catching birds or small mammals, typically using a noose"
+      "word": "fowler",
+      "meaning": "a hunter or trapper who catches wild birds using nets or snares"
     }
   ],
   "discussion_questions": [
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A partridge caught in a net offered to call other wild partridges into the snare if the fowler spared her life..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that a traitor who offers to betray his companions receives no mercy.",
+  "content": "Among the olive groves of ancient Greece, a fowler scattered golden grain on the ground and hid a fine net beneath the leaves.\n\nSoon a wild partridge wandered over to peck at the seeds and found its legs tangled tight in the cords. When the fowler hurried up to drop the bird into his basket, the frightened partridge begged for mercy.\n\n\"Kind hunter, spare my life,\" it pleaded, \"and I will reward you richly. I will call out to all the other partridges in the woods and lure them straight into your net.\" The fowler frowned in disgust at such treachery. \"Wretched bird,\" he replied, \"if you had simply asked for pity, I might have felt sorry for you and set you free. Instead, you offer to betray your own companions just to save yourself.\" Refusing to let a traitor live, the fowler ended the partridge's life at once.",
   "moral_reflection": "A traitor who offers to betray his companions receives no mercy."
 }

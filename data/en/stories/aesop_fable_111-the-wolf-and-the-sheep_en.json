@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Through unexpected trial and turning point, each character learns that never minister to the requests of a predator whose recovery means your slaughter.",
+  "summary": "After a fierce fight with the shepherds' guard dogs, a battered wolf lay bleeding and helpless inside his dark cave. Through unexpected trial and turning point, each character learns that never minister to the requests of a predator whose recovery means your slaughter.",
   "keywords": [
     "aesop's fables",
     "the wolf and the sheep",
@@ -22,11 +22,11 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A wolf, injured by hunting hounds, lay bleeding and helpless in his lair. The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Seeing a sheep passing outside, he groaned: \"Bring me a drink from the cool spring, neighbor, and I will f.... Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that never minister to the requests of a predator whose recovery means your slaughter.",
+  "full_text": "After a fierce fight with the shepherds' guard dogs, a battered wolf lay bleeding and helpless inside his dark cave. Too weak to stand or hunt, he suffered terribly from hunger and a burning thirst that parched his throat. Peering through the cave entrance, the wolf spotted a gentle sheep walking calmly along the nearby trail. Hiding his sharp teeth, he put on his weakest, most pitiful voice and whimpered for help. \"Kind neighbor!\" groaned the wolf. \"Look at my painful wounds. I cannot even walk to the brook, and I am dying of thirst. Please bring me just one small cup of cool water from the stream! Once I drink, I will find my own food later.\" The wise sheep stopped safely outside the cave and looked straight into the wolf's sly eyes. \"I see your trick clearly, wolf,\" she answered with a calm smile. \"If I bring you water and restore your strength, your very next meal will be me!\" Knowing better than to help a predator recover, the sheep trotted safely away.",
   "moral": "Never minister to the requests of a predator whose recovery means your slaughter.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Wolf and the Sheep illustration from the Aesop's Fables collection.",
-  "word_count": 168,
+  "word_count": 175,
   "reading_time": "1 min",
   "listen_time": "1 min",
   "audio_url": null,
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "boastful",
-      "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
+      "word": "parched",
+      "meaning": "extremely dry or thirsty from heat and sun"
+    },
+    {
+      "word": "brook",
+      "meaning": "a small, gentle natural stream of fresh water"
     },
     {
       "word": "predator",
       "meaning": "an animal that naturally preys upon and hunts other creatures"
-    },
-    {
-      "word": "across",
-      "meaning": "an essential word used in the narrative of this fable"
     }
   ],
   "discussion_questions": [
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A wolf, injured by hunting hounds, lay bleeding and helpless in his lair. The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Seeing a sheep passing outside, he groaned: \"Bring me a drink from the cool spring, neighbor, and I will f.... Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that never minister to the requests of a predator whose recovery means your slaughter.",
+  "content": "After a fierce fight with the shepherds' guard dogs, a battered wolf lay bleeding and helpless inside his dark cave. Too weak to stand or hunt, he suffered terribly from hunger and a burning thirst that parched his throat. Peering through the cave entrance, the wolf spotted a gentle sheep walking calmly along the nearby trail. Hiding his sharp teeth, he put on his weakest, most pitiful voice and whimpered for help. \"Kind neighbor!\" groaned the wolf. \"Look at my painful wounds. I cannot even walk to the brook, and I am dying of thirst. Please bring me just one small cup of cool water from the stream! Once I drink, I will find my own food later.\" The wise sheep stopped safely outside the cave and looked straight into the wolf's sly eyes. \"I see your trick clearly, wolf,\" she answered with a calm smile. \"If I bring you water and restore your strength, your very next meal will be me!\" Knowing better than to help a predator recover, the sheep trotted safely away.",
   "moral_reflection": "Never minister to the requests of a predator whose recovery means your slaughter."
 }

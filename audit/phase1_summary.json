@@ -1,0 +1,273 @@
+{
+  "generated_at": "2026-12-07T17:10:06.555Z",
+  "site_url": "https://dailystory.pages.dev",
+  "languages": {
+    "en": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 0,
+      "flagged_stories": 245,
+      "clean_stories_auto": 2628,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 21,
+        "TRUNCATED_ELLIPSIS": 80,
+        "DUPLICATE_TEXT_PREFIX": 144,
+        "TOO_SHORT": 8
+      }
+    },
+    "ta": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 333,
+      "flagged_stories": 529,
+      "clean_stories_auto": 2344,
+      "flag_breakdown": {
+        "TRANSLATION_LENGTH_ANOMALY": 225,
+        "DUPLICATE_TITLE": 429,
+        "DUPLICATE_TEXT_PREFIX": 438,
+        "BOILERPLATE_FILLER": 423,
+        "HIGH_ENGLISH_RATIO": 1,
+        "TRUNCATED_ELLIPSIS": 2
+      }
+    },
+    "hi": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 63,
+      "flagged_stories": 1367,
+      "clean_stories_auto": 1506,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 27,
+        "TRUNCATED_ELLIPSIS": 604,
+        "BOILERPLATE_FILLER": 1172,
+        "DUPLICATE_TEXT_PREFIX": 551,
+        "TRANSLATION_LENGTH_ANOMALY": 203,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12,
+        "TOO_SHORT": 78
+      }
+    },
+    "zh": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 63,
+      "flagged_stories": 1348,
+      "clean_stories_auto": 1525,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 27,
+        "TRUNCATED_ELLIPSIS": 604,
+        "BOILERPLATE_FILLER": 1172,
+        "TRANSLATION_LENGTH_ANOMALY": 1035,
+        "DUPLICATE_TEXT_PREFIX": 551,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12
+      }
+    },
+    "ml": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 63,
+      "flagged_stories": 1365,
+      "clean_stories_auto": 1508,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 27,
+        "TRUNCATED_ELLIPSIS": 604,
+        "BOILERPLATE_FILLER": 1172,
+        "DUPLICATE_TEXT_PREFIX": 551,
+        "TRANSLATION_LENGTH_ANOMALY": 201,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12,
+        "TOO_SHORT": 78
+      }
+    },
+    "te": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 63,
+      "flagged_stories": 1365,
+      "clean_stories_auto": 1508,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 27,
+        "TRUNCATED_ELLIPSIS": 604,
+        "BOILERPLATE_FILLER": 1172,
+        "DUPLICATE_TEXT_PREFIX": 551,
+        "TRANSLATION_LENGTH_ANOMALY": 201,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12,
+        "TOO_SHORT": 78
+      }
+    },
+    "kn": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 63,
+      "flagged_stories": 1365,
+      "clean_stories_auto": 1508,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 27,
+        "TRUNCATED_ELLIPSIS": 604,
+        "BOILERPLATE_FILLER": 1172,
+        "DUPLICATE_TEXT_PREFIX": 551,
+        "TRANSLATION_LENGTH_ANOMALY": 201,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12,
+        "TOO_SHORT": 78
+      }
+    },
+    "mr": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 63,
+      "flagged_stories": 1365,
+      "clean_stories_auto": 1508,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 27,
+        "TRUNCATED_ELLIPSIS": 604,
+        "BOILERPLATE_FILLER": 1172,
+        "DUPLICATE_TEXT_PREFIX": 551,
+        "TRANSLATION_LENGTH_ANOMALY": 201,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12,
+        "TOO_SHORT": 78
+      }
+    },
+    "ur": {
+      "collection_files": 15,
+      "story_files": 2873,
+      "collection_stories_count": 2873,
+      "boilerplate_sentences_detected": 65,
+      "flagged_stories": 1356,
+      "clean_stories_auto": 1517,
+      "flag_breakdown": {
+        "DUPLICATE_TITLE": 21,
+        "BOILERPLATE_FILLER": 1168,
+        "TRUNCATED_ELLIPSIS": 598,
+        "DUPLICATE_TEXT_PREFIX": 589,
+        "TRANSLATION_LENGTH_ANOMALY": 202,
+        "NO_TERMINAL_PUNCTUATION": 68,
+        "MISSING_MORAL": 12,
+        "TOO_SHORT": 78
+      }
+    }
+  },
+  "collections": {
+    "Aesop's Fables": {
+      "total_per_lang": 245,
+      "en_flagged": 4,
+      "ta_flagged": 4,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Akbar–Birbal": {
+      "total_per_lang": 200,
+      "en_flagged": 16,
+      "ta_flagged": 0,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Arabian Nights": {
+      "total_per_lang": 419,
+      "en_flagged": 5,
+      "ta_flagged": 3,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Charles Perrault": {
+      "total_per_lang": 11,
+      "en_flagged": 2,
+      "ta_flagged": 6,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Cinderella Stories": {
+      "total_per_lang": 21,
+      "en_flagged": 1,
+      "ta_flagged": 2,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Grimm Fairy Tales": {
+      "total_per_lang": 211,
+      "en_flagged": 5,
+      "ta_flagged": 5,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Hans Christian Andersen": {
+      "total_per_lang": 156,
+      "en_flagged": 1,
+      "ta_flagged": 0,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Jataka Tales": {
+      "total_per_lang": 547,
+      "en_flagged": 144,
+      "ta_flagged": 453,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 423
+    },
+    "Mulla Nasruddin": {
+      "total_per_lang": 200,
+      "en_flagged": 4,
+      "ta_flagged": 22,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Panchatantra": {
+      "total_per_lang": 87,
+      "en_flagged": 1,
+      "ta_flagged": 18,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Paramartha Guru": {
+      "total_per_lang": 100,
+      "en_flagged": 11,
+      "ta_flagged": 9,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "science-stories": {
+      "total_per_lang": 200,
+      "en_flagged": 15,
+      "ta_flagged": 0,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Tenali Rama": {
+      "total_per_lang": 151,
+      "en_flagged": 7,
+      "ta_flagged": 4,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "Vikram–Vetal": {
+      "total_per_lang": 100,
+      "en_flagged": 0,
+      "ta_flagged": 0,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    },
+    "witty-debates": {
+      "total_per_lang": 225,
+      "en_flagged": 29,
+      "ta_flagged": 3,
+      "en_boilerplate": 0,
+      "ta_boilerplate": 0
+    }
+  },
+  "totals": {
+    "languages": 9,
+    "total_story_instances": 25857,
+    "total_flagged_instances": 10305
+  }
+}

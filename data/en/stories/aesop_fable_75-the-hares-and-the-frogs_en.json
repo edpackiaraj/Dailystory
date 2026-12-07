@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Through unexpected trial and turning point, each character learns that however heavy your afflictions seem, there are always others who endure greater trials.",
+  "summary": "The timid hares of the forest lived in constant dread. Through unexpected trial and turning point, each character learns that however heavy your afflictions seem, there are always others who endure greater trials.",
   "keywords": [
     "aesop's fables",
     "the hares and the frogs",
@@ -22,13 +22,13 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. The hares were living in constant terror of hunters, dogs, eagles, and wild beasts. The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Grieving over their perpetual anxiety and trembling lives, they held a solemn assembly and resol.... Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that however heavy your afflictions seem, there are always others who endure greater trials.",
+  "full_text": "The timid hares of the forest lived in constant dread. The sound of a hunter's footsteps, the bark of a hound, or even the rustle of dry leaves in the breeze sent them trembling into their burrows. One day, the hares gathered beneath a great tree to weep over their miserable lives. \"Humans, dogs, eagles, and wolves all hunt us!\" they cried. \"Why live only to shiver in fear? It is better to leap into the deep lake and end our sorrows at once!\" Agreeing together, the whole troop of hares raced toward the nearby lake. As they neared the reedy shore, hundreds of frogs sunbathing on the bank felt the thud of their little feet. Terrified that giant monsters were coming to crush them, the frogs squeaked in panic and splashed headfirst into the muddy depths. Seeing this, an old, wise hare halted his companions. \"Wait, brothers! Look at those poor frogs, fleeing in terror from our tiny footsteps! No matter how heavy our troubles seem, others endure even greater fears. Let us take heart and live with courage!\"",
   "moral": "However heavy your afflictions seem, there are always others who endure greater trials.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Hares and the Frogs illustration from the Aesop's Fables collection.",
-  "word_count": 164,
+  "word_count": 180,
   "reading_time": "1 min",
-  "listen_time": "1 min",
+  "listen_time": "2 min",
   "audio_url": null,
   "publish_date": "2026-03-25",
   "is_bedtime": true,
@@ -78,15 +78,15 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "boastful",
-      "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
-    },
-    {
       "word": "trembling",
       "meaning": "shaking involuntarily, typically as a result of anxiety or cold"
     },
     {
-      "word": "across",
+      "word": "timid",
+      "meaning": "an essential word used in the narrative of this fable"
+    },
+    {
+      "word": "hares",
       "meaning": "an essential word used in the narrative of this fable"
     }
   ],
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. The hares were living in constant terror of hunters, dogs, eagles, and wild beasts. The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Grieving over their perpetual anxiety and trembling lives, they held a solemn assembly and resol.... Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that however heavy your afflictions seem, there are always others who endure greater trials.",
+  "content": "The timid hares of the forest lived in constant dread. The sound of a hunter's footsteps, the bark of a hound, or even the rustle of dry leaves in the breeze sent them trembling into their burrows. One day, the hares gathered beneath a great tree to weep over their miserable lives. \"Humans, dogs, eagles, and wolves all hunt us!\" they cried. \"Why live only to shiver in fear? It is better to leap into the deep lake and end our sorrows at once!\" Agreeing together, the whole troop of hares raced toward the nearby lake. As they neared the reedy shore, hundreds of frogs sunbathing on the bank felt the thud of their little feet. Terrified that giant monsters were coming to crush them, the frogs squeaked in panic and splashed headfirst into the muddy depths. Seeing this, an old, wise hare halted his companions. \"Wait, brothers! Look at those poor frogs, fleeing in terror from our tiny footsteps! No matter how heavy our troubles seem, others endure even greater fears. Let us take heart and live with courage!\"",
   "moral_reflection": "However heavy your afflictions seem, there are always others who endure greater trials."
 }

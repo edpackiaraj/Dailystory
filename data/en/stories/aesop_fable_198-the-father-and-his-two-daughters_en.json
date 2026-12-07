@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Through unexpected trial and turning point, each character learns that you cannot satisfy conflicting desires; nature serves all seasons.",
+  "summary": "An elderly father in a quiet Greek town had two beloved daughters. Through unexpected trial and turning point, each character learns that you cannot satisfy conflicting desires; nature serves all seasons.",
   "keywords": [
     "aesop's fables",
     "the father and his two daughters",
@@ -22,13 +22,13 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A father visited one daughter married to a gardener, who prayed for rain, and another married to a potter, who prayed for sunshine..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that you cannot satisfy conflicting desires; nature serves all seasons.",
+  "full_text": "An elderly father in a quiet Greek town had two beloved daughters. He had married the elder to a hardworking gardener and the younger to a skilled potter. After some time, he set out to visit both homes and see how they were faring. First, he called on his elder daughter at the garden cottage and asked if she lacked anything. \"Father, all is well,\" she said warmly, \"except for one wish. I pray the heavens will send steady, heavy rain so our thirsty vegetables and flowers may flourish and bring a rich harvest.\" Next, the father walked to his younger daughter's workshop and asked the same question. \"We need nothing, Father,\" she replied, \"save one blessing. My husband has molded hundreds of clay pots to dry in the yard. I pray for blazing, cloudless sunshine without a single drop of rain so they harden before market day.\" The father shook his head in gentle amusement. \"If I wish for rain to bless one child, I ruin the other's pots; if I wish for sun, I parch the garden. Nature cannot satisfy clashing desires at once, for every season serves its own turn.\"",
   "moral": "You cannot satisfy conflicting desires; nature serves all seasons.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Father and His Two Daughters illustration from the Aesop's Fables collection.",
-  "word_count": 167,
+  "word_count": 193,
   "reading_time": "1 min",
-  "listen_time": "1 min",
+  "listen_time": "2 min",
   "audio_url": null,
   "publish_date": "2026-03-25",
   "is_bedtime": true,
@@ -78,15 +78,15 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "boastful",
-      "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
+      "word": "elder",
+      "meaning": "a person of greater age who possesses wisdom and community respect"
     },
     {
-      "word": "across",
+      "word": "elderly",
       "meaning": "an essential word used in the narrative of this fable"
     },
     {
-      "word": "rocky",
+      "word": "father",
       "meaning": "an essential word used in the narrative of this fable"
     }
   ],
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A father visited one daughter married to a gardener, who prayed for rain, and another married to a potter, who prayed for sunshine..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that you cannot satisfy conflicting desires; nature serves all seasons.",
+  "content": "An elderly father in a quiet Greek town had two beloved daughters. He had married the elder to a hardworking gardener and the younger to a skilled potter. After some time, he set out to visit both homes and see how they were faring. First, he called on his elder daughter at the garden cottage and asked if she lacked anything. \"Father, all is well,\" she said warmly, \"except for one wish. I pray the heavens will send steady, heavy rain so our thirsty vegetables and flowers may flourish and bring a rich harvest.\" Next, the father walked to his younger daughter's workshop and asked the same question. \"We need nothing, Father,\" she replied, \"save one blessing. My husband has molded hundreds of clay pots to dry in the yard. I pray for blazing, cloudless sunshine without a single drop of rain so they harden before market day.\" The father shook his head in gentle amusement. \"If I wish for rain to bless one child, I ruin the other's pots; if I wish for sun, I parch the garden. Nature cannot satisfy clashing desires at once, for every season serves its own turn.\"",
   "moral_reflection": "You cannot satisfy conflicting desires; nature serves all seasons."
 }

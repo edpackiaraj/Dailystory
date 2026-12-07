@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Through unexpected trial and turning point, each character learns that he who offers to betray his brothers to save himself deserves no mercy.",
+  "summary": "Deep in the woods, a trapper scattered grain around a hidden snare and waited quietly behind a bush.. Facing a decisive turning point, the characters discover that he who offers to betray his brothers to save himself deserves no mercy.",
   "keywords": [
     "aesop's fables",
     "aesop fable 255",
@@ -22,13 +22,13 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A captured partridge offered to decoy other wild birds into the snare if the fowler spared her..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that he who offers to betray his brothers to save himself deserves no mercy.",
+  "full_text": "Deep in the woods, a trapper scattered grain around a hidden snare and waited quietly behind a bush.\n\nBefore long, a wild partridge wandered into the trap and fluttered helplessly as the cords tightened. When the trapper hurried over to seize his catch, the terrified bird tried to strike a sly bargain.\n\n\"Do not kill me!\" it pleaded. \"Keep me alive as your pet, and I will sing sweetly to lure hundreds of other partridges straight into your nets.\" The trapper's face darkened with anger at the offer. \"Wretched creature,\" he said sternly, \"if you had simply begged for mercy, I might have pitied you and let you fly away.\" \"But you are willing to betray your own brothers just to save your skin,\" the trapper declared, ending the traitor's life on the spot.",
   "moral": "He who offers to betray his brothers to save himself deserves no mercy.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "Aesop Fable 255 illustration from the Aesop's Fables collection.",
-  "word_count": 165,
-  "reading_time": "1 min",
-  "listen_time": "1 min",
+  "word_count": 134,
+  "reading_time": "2 min",
+  "listen_time": "2 min",
   "audio_url": null,
   "publish_date": "2026-03-25",
   "is_bedtime": true,
@@ -82,12 +82,12 @@
       "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
     },
     {
-      "word": "fowler",
-      "meaning": "a hunter or trapper who catches wild birds using nets or snares"
-    },
-    {
       "word": "snare",
       "meaning": "a trap for catching birds or small mammals, typically using a noose"
+    },
+    {
+      "word": "trapper",
+      "meaning": "a hunter who catches wild animals primarily using traps and snares"
     }
   ],
   "discussion_questions": [
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. A captured partridge offered to decoy other wild birds into the snare if the fowler spared her..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that he who offers to betray his brothers to save himself deserves no mercy.",
+  "content": "Deep in the woods, a trapper scattered grain around a hidden snare and waited quietly behind a bush.\n\nBefore long, a wild partridge wandered into the trap and fluttered helplessly as the cords tightened. When the trapper hurried over to seize his catch, the terrified bird tried to strike a sly bargain.\n\n\"Do not kill me!\" it pleaded. \"Keep me alive as your pet, and I will sing sweetly to lure hundreds of other partridges straight into your nets.\" The trapper's face darkened with anger at the offer. \"Wretched creature,\" he said sternly, \"if you had simply begged for mercy, I might have pitied you and let you fly away.\" \"But you are willing to betray your own brothers just to save your skin,\" the trapper declared, ending the traitor's life on the spot.",
   "moral_reflection": "He who offers to betray his brothers to save himself deserves no mercy."
 }

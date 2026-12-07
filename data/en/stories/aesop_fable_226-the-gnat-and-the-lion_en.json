@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded.. Facing a decisive turning point, the characters discover that the conqueror of the lion is often brought down by a tiny spider’s web.",
+  "summary": "Deep in a Greek forest, a tiny gnat buzzed boldly before a mighty lion.. Facing a decisive turning point, the characters discover that the conqueror of the lion is often brought down by a tiny spider’s web.",
   "keywords": [
     "aesop's fables",
     "the gnat and the lion",
@@ -22,11 +22,11 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work.\n\nBefore long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. \".... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Each party sought to press their advantage, weighing spoken words against unspoken motives.\n\nWhen the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that the conqueror of the lion is often brought down by a tiny spider’s web. The experience left behind a timeless truth for all who heard the tale, demonstrating that the conqueror of the lion is often brought down by a tiny spider’s web.",
+  "full_text": "Deep in a Greek forest, a tiny gnat buzzed boldly before a mighty lion.\n\n\"Everyone trembles at your roar,\" the gnat jeered, \"but I do not fear your sharp claws or teeth. Come and fight me if you dare!\" Furious, the lion swiped his heavy paw, yet the nimble gnat darted aside and stung the lion's bare nose and tender ears again and again.\n\nBlind with pain, the lion clawed his own face raw trying to swat his tiny foe until he collapsed in defeat. Wild with triumph, the gnat hummed a loud victory song and zoomed upward into the air. He was so proud of conquering the lion that he never looked where he was flying. Moments later, he flew straight into a spider's sticky web stretched between two branches. As the tiny spider crept out to claim its prize, the trapped gnat learned how swiftly pride leads to ruin.",
   "moral": "The conqueror of the lion is often brought down by a tiny spider’s web.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Gnat and the Lion illustration from the Aesop's Fables collection.",
-  "word_count": 263,
+  "word_count": 151,
   "reading_time": "2 min",
   "listen_time": "2 min",
   "audio_url": null,
@@ -78,16 +78,16 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
+      "word": "nimble",
+      "meaning": "quick and light in movement or action; agile"
+    },
+    {
       "word": "boastful",
       "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
     },
     {
-      "word": "across",
-      "meaning": "an essential word used in the narrative of this fable"
-    },
-    {
-      "word": "rocky",
-      "meaning": "an essential word used in the narrative of this fable"
+      "word": "foe",
+      "meaning": "an enemy or opponent in combat or struggle"
     }
   ],
   "discussion_questions": [
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work.\n\nBefore long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. \".... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Each party sought to press their advantage, weighing spoken words against unspoken motives.\n\nWhen the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that the conqueror of the lion is often brought down by a tiny spider’s web. The experience left behind a timeless truth for all who heard the tale, demonstrating that the conqueror of the lion is often brought down by a tiny spider’s web.",
+  "content": "Deep in a Greek forest, a tiny gnat buzzed boldly before a mighty lion.\n\n\"Everyone trembles at your roar,\" the gnat jeered, \"but I do not fear your sharp claws or teeth. Come and fight me if you dare!\" Furious, the lion swiped his heavy paw, yet the nimble gnat darted aside and stung the lion's bare nose and tender ears again and again.\n\nBlind with pain, the lion clawed his own face raw trying to swat his tiny foe until he collapsed in defeat. Wild with triumph, the gnat hummed a loud victory song and zoomed upward into the air. He was so proud of conquering the lion that he never looked where he was flying. Moments later, he flew straight into a spider's sticky web stretched between two branches. As the tiny spider crept out to claim its prize, the trapped gnat learned how swiftly pride leads to ruin.",
   "moral_reflection": "The conqueror of the lion is often brought down by a tiny spider’s web."
 }

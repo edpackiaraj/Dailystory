@@ -7,7 +7,7 @@
   "collection": "Aesop's Fables",
   "culture_region": "Ancient Greece / Classical Folklore",
   "age_group": "Below 13",
-  "summary": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. Through unexpected trial and turning point, each character learns that honest toil in the earth is the truest gold a father can bequeath.",
+  "summary": "An elderly farmer had spent his whole life tending a lush vineyard, yet his three young sons were terribly lazy. Through unexpected trial and turning point, each character learns that honest toil in the earth is the truest gold a father can bequeath.",
   "keywords": [
     "aesop's fables",
     "the farmer and his sons",
@@ -22,13 +22,13 @@
     "wisdom",
     "bedtime-story"
   ],
-  "full_text": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. An aging farmer told his lazy sons that a great treasure lay buried in their vineyard..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that honest toil in the earth is the truest gold a father can bequeath.",
+  "full_text": "An elderly farmer had spent his whole life tending a lush vineyard, yet his three young sons were terribly lazy. They spent their days lounging in the shade and refused to lift a spade. When the old man fell ill and knew his final days were near, he worried that his idle sons would soon fall into poverty. Determined to teach them the value of work, he called them to his bedside and whispered a secret. \"My dear boys,\" the farmer said weakly, \"all my savings are buried deep beneath the soil of our vineyard. After I am gone, dig carefully around the vines and share the treasure equally.\" Soon after, the father passed away. Eager for easy riches, the three sons grabbed picks and shovels and dug every inch of the vineyard deep into the earth. Though they found not a single gold coin, their thorough digging loosened the soil and nourished the roots. That autumn, the vines yielded an extraordinary harvest of sweet grapes that sold for a fortune, proving that honest labor was their father's truest gold.",
   "moral": "Honest toil in the earth is the truest gold a father can bequeath.",
   "image": "/images/stories/aesop.webp",
   "image_alt": "The Farmer and His Sons illustration from the Aesop's Fables collection.",
-  "word_count": 164,
+  "word_count": 180,
   "reading_time": "1 min",
-  "listen_time": "1 min",
+  "listen_time": "2 min",
   "audio_url": null,
   "publish_date": "2026-03-25",
   "is_bedtime": true,
@@ -78,15 +78,15 @@
   "reading_level": "Beginner",
   "vocabulary": [
     {
-      "word": "boastful",
-      "meaning": "showing excessive pride and self-satisfaction in one’s achievements"
-    },
-    {
       "word": "vineyard",
       "meaning": "a plantation of grapevines, typically producing grapes for wine"
     },
     {
-      "word": "across",
+      "word": "whispered",
+      "meaning": "spoke very softly using one’s breath rather than throat"
+    },
+    {
+      "word": "elderly",
       "meaning": "an essential word used in the narrative of this fable"
     }
   ],
@@ -126,6 +126,6 @@
   "source": "Aesop - Public Domain",
   "license": "Public Domain",
   "credit": "Aesop's Fables Global Treasury",
-  "content": "Across the rocky pastures and olive orchards of ancient Greece, a memorable encounter unfolded. An aging farmer told his lazy sons that a great treasure lay buried in their vineyard..... The surrounding valley lay quiet in the midday heat, yet within the peaceful scene, natural instincts and rival interests were quietly at work. Before long, the initial quiet gave way to a sharp challenge as unexpected circumstances forced both sides to act. Natural instincts and sharp wits collided, bringing the trial to an immediate, decisive climax. Words of sharp wit and warning were spoken before the final consequence struck. Each party sought to press their advantage, weighing spoken words against unspoken motives. When the decisive moment arrived, neither boastful pretense nor hasty excuses could alter the outcome. The outcome revealed the enduring truth of human character. The experience left behind a timeless truth for all who heard the tale, demonstrating that honest toil in the earth is the truest gold a father can bequeath.",
+  "content": "An elderly farmer had spent his whole life tending a lush vineyard, yet his three young sons were terribly lazy. They spent their days lounging in the shade and refused to lift a spade. When the old man fell ill and knew his final days were near, he worried that his idle sons would soon fall into poverty. Determined to teach them the value of work, he called them to his bedside and whispered a secret. \"My dear boys,\" the farmer said weakly, \"all my savings are buried deep beneath the soil of our vineyard. After I am gone, dig carefully around the vines and share the treasure equally.\" Soon after, the father passed away. Eager for easy riches, the three sons grabbed picks and shovels and dug every inch of the vineyard deep into the earth. Though they found not a single gold coin, their thorough digging loosened the soil and nourished the roots. That autumn, the vines yielded an extraordinary harvest of sweet grapes that sold for a fortune, proving that honest labor was their father's truest gold.",
   "moral_reflection": "Honest toil in the earth is the truest gold a father can bequeath."
 }
