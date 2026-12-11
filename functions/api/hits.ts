@@ -1,6 +1,5 @@
 // Cloudflare Pages Function: Real-Time Privacy-Safe Visitor Hit Counter
 // Dual-Engine: Uses Cloudflare D1 when bound, or Global Edge Telemetry with 2,000 baseline
-const YEAR_BASELINE = 1500;
 const LIFETIME_BASELINE = 2000;
 
 interface Env {
@@ -149,7 +148,9 @@ async function handleHits(context: EventContext<Env, any, any>, isPost: boolean)
       const today = Math.max(1, todayRes?.count || 1);
       const week = Math.max(today, weekRes?.total || today);
       const month = Math.max(week, monthRes?.total || week);
-      const year = Math.max(month, YEAR_BASELINE + (yearRes?.total || 0));
+      const isLaunchYear2026 = now.getUTCFullYear() === 2026;
+      const yearBase = isLaunchYear2026 ? LIFETIME_BASELINE : 0;
+      const year = Math.max(month, yearBase + (yearRes?.total || 0));
       const lifetime = Math.max(year, LIFETIME_BASELINE + (lifetimeRes?.total || 0));
       const pageHits = (pageRes?.count || 0) + 1;
 
@@ -198,7 +199,9 @@ async function handleHits(context: EventContext<Env, any, any>, isPost: boolean)
   const todayCount = Math.max(1, globalIncrement % 45 || 1);
   const weekCount = Math.max(todayCount, todayCount * 4);
   const monthCount = Math.max(weekCount, todayCount * 12);
-  const yearCount = Math.max(monthCount, YEAR_BASELINE + Math.max(0, globalIncrement - 53));
+  const isLaunchYear2026 = now.getUTCFullYear() === 2026;
+  const yearBase = isLaunchYear2026 ? LIFETIME_BASELINE : 0;
+  const yearCount = Math.max(monthCount, yearBase + Math.max(0, globalIncrement - 53));
   const lifetimeCount = Math.max(yearCount, LIFETIME_BASELINE + Math.max(0, globalIncrement - 53));
 
   return new Response(JSON.stringify({
