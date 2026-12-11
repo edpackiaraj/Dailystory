@@ -1,6 +1,6 @@
 ---
 import brandConfig from '../../../config/brand.json';
-import { getT } from '../../lib/i18n';
+import { getHowToUseT } from '../../locales/how-to-use-i18n';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 export function getStaticPaths() {
@@ -11,26 +11,12 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const currentLang = lang || 'en';
-const t = getT(currentLang);
-
-const titles: Record<string, { h1: string; sub: string }> = {
-  en: { h1: 'How to Use Daily Tale', sub: 'A quick step-by-step guide for students, families, teachers, and school administrators.' },
-  ta: { h1: 'Daily Tale தளத்தை எப்படிப் பயன்படுத்துவது?', sub: 'மாணவர்கள், குடும்பங்கள், ஆசிரியர்கள் மற்றும் பள்ளி நிர்வாகிகளுக்கான எளிய வழிகாட்டி.' },
-  hi: { h1: 'Daily Tale का उपयोग कैसे करें', sub: 'छात्रों, परिवारों, शिक्षकों और स्कूल प्रशासकों के लिए सरल मार्गदर्शिका।' },
-  zh: { h1: '如何使用 Daily Tale', sub: '面向学生、家庭、教师和学校管理员的快速使用指南。' },
-  ml: { h1: 'Daily Tale എങ്ങനെ ഉപയോഗിക്കാം', sub: 'വിദ്യാർത്ഥികൾക്കും കുടുംബങ്ങൾക്കും അധ്യാപകർക്കുമുള്ള ലളിതമായ വഴികാട്ടി.' },
-  te: { h1: 'Daily Tale ఎలా ఉపయోగించాలి', sub: 'విద్యార్థులు, కుటుంబాలు, ఉపాధ్యాయులు మరియు పాఠశాల నిర్వాహకులకు సులభమైన గైడ్.' },
-  kn: { h1: 'Daily Tale ಬಳಸುವುದು ಹೇಗೆ', sub: 'ವಿದ್ಯಾರ್ಥಿಗಳು, ಕುಟುಂಬಗಳು, ಶಿಕ್ಷಕರು ಮತ್ತು ಶಾಲಾ ಆಡಳಿತಗಾರರಿಗೆ ಸರಳ ಮಾರ್ಗದರ್ಶಿ.' },
-  mr: { h1: 'Daily Tale कसे वापरावे', sub: 'विद्यार्थी, कुटुंबे, शिक्षक आणि शाळा प्रशासकांसाठी सोपी मार्गदर्शिका.' },
-  ur: { h1: 'Daily Tale کیسے استعمال کریں', sub: 'طلباء، خاندانوں، اساتذہ اور اسکول منتظمین کے لیے آسان رہنمائی۔' },
-};
-
-const pageTitle = titles[currentLang] || titles.en;
+const h = getHowToUseT(currentLang);
 ---
 
 <BaseLayout
-  title={`${pageTitle.h1} — Daily Tale`}
-  description={pageTitle.sub}
+  title={`${h.h1} — Daily Tale`}
+  description={h.sub}
   lang={currentLang}
   canonicalUrl={`${brandConfig.siteUrl.replace(/\/$/, '')}/${currentLang}/how-to-use/`}
 >
@@ -39,19 +25,19 @@ const pageTitle = titles[currentLang] || titles.en;
     <!-- Header -->
     <section class="text-center max-w-3xl mx-auto space-y-3">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-[#D97706] text-xs font-bold uppercase tracking-wider">
-        <span>📘</span> Quick Start Guide
+        <span>📘</span> {h.badge}
       </div>
       <h1 class="text-3xl sm:text-5xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] tracking-tight">
-        {pageTitle.h1}
+        {h.h1}
       </h1>
       <p class="text-sm sm:text-base text-[#6B5644] dark:text-[#C8BFAF]">
-        {pageTitle.sub}
+        {h.sub}
       </p>
       <div class="flex flex-wrap justify-center gap-2 pt-2 text-xs font-bold">
-        <a href="#for-students" class="px-3.5 py-2 rounded-xl bg-[#D97706] text-white">🎒 For Students</a>
-        <a href="#for-teachers" class="px-3.5 py-2 rounded-xl bg-[#0F766E] text-white">👩‍🏫 For Teachers</a>
-        <a href="#points-and-badges" class="px-3.5 py-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] text-[#3B2A1A] dark:text-[#F3EBDD]">⭐ Points &amp; Badges</a>
-        <a href="#for-admins" class="px-3.5 py-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] text-[#3B2A1A] dark:text-[#F3EBDD]">📊 Admin Spreadsheet</a>
+        <a href="#for-students" class="px-3.5 py-2 rounded-xl bg-[#D97706] text-white">{h.navStudents}</a>
+        <a href="#for-teachers" class="px-3.5 py-2 rounded-xl bg-[#0F766E] text-white">{h.navTeachers}</a>
+        <a href="#points-and-badges" class="px-3.5 py-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] text-[#3B2A1A] dark:text-[#F3EBDD]">{h.navPoints}</a>
+        <a href="#for-admins" class="px-3.5 py-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] text-[#3B2A1A] dark:text-[#F3EBDD]">{h.navAdmins}</a>
       </div>
     </section>
 
@@ -59,29 +45,33 @@ const pageTitle = titles[currentLang] || titles.en;
     <section id="for-students" class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-5">
       <div class="flex items-center gap-3 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-3">
         <span class="text-2xl">🎒</span>
-        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">1. For Students &amp; Families</h2>
+        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{h.s1Title}</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-1.5">
-          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Step 1: Register Once</h3>
-          <p>Go to <a href={`/${currentLang}/classroom/#student`} class="text-[#D97706] font-bold underline">My Classroom → Student Desk</a>. Fill in your Name, Class/Grade, School (or choose <strong>Home Learners</strong> if studying independently), Place, District, State, Nation, and a friendly Public Nickname. Tick the parent/teacher consent box.</p>
-          <p class="text-[11px] text-[#0F766E] dark:text-[#2DD4BF] font-semibold">You will receive a unique Register Number (e.g., <code>IN-TN-S0001-5A-001</code>, short form <code>5A-001</code>). Keep it safe to sign in on any device!</p>
+          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">
+            <a href={`/${currentLang}/classroom/#student`} class="hover:text-[#D97706] underline">{h.s1Step1Title}</a>
+          </h3>
+          <p>{h.s1Step1Body}</p>
+          <p class="text-[11px] text-[#0F766E] dark:text-[#2DD4BF] font-semibold">{h.s1Step1Note}</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-1.5">
-          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Step 2: Read &amp; Listen to Stories</h3>
-          <p>Open any story from your <strong>Assigned Stories</strong> list or browse <strong>Categories</strong>. Use the <strong>Listen</strong> button to hear full narration (earns a <strong>+5 listening bonus</strong> when completed before the quiz!), adjust font/theme with <strong>Aa Settings</strong>, or save stories to <strong>Favourites</strong>.</p>
+          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{h.s1Step2Title}</h3>
+          <p>{h.s1Step2Body}</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-1.5">
-          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Step 3: Take the Quick Quiz</h3>
-          <p>Scroll to the <strong>Quick Quiz Challenge</strong> below the story. Answer all 3 gentle questions—there are no red crosses or penalties! Points are awarded once per story on your first attempt; retakes are free for practice.</p>
+          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{h.s1Step3Title}</h3>
+          <p>{h.s1Step3Body}</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-1.5">
-          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Step 4: Track Ranks &amp; Celebrate</h3>
-          <p>Visit the <strong>Leaderboards</strong> tab to view <strong>This Week</strong>, <strong>This Month</strong>, and <strong>All-Time</strong> standings across 6 levels (Class, School, District, State, National, International) in your grade band. Print your <strong>Reader of the Week</strong> certificate right from your Student Desk!</p>
+          <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">
+            <a href={`/${currentLang}/classroom/#leaderboards`} class="hover:text-[#D97706] underline">{h.s1Step4Title}</a>
+          </h3>
+          <p>{h.s1Step4Body}</p>
         </div>
       </div>
     </section>
@@ -90,40 +80,28 @@ const pageTitle = titles[currentLang] || titles.en;
     <section id="points-and-badges" class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-5">
       <div class="flex items-center gap-3 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-3">
         <span class="text-2xl">⭐</span>
-        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">2. Points, Levels &amp; Badges</h2>
+        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{h.s2Title}</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-2">
-          <h3 class="font-black text-sm text-[#D97706]">How Points Work</h3>
+          <h3 class="font-black text-sm text-[#D97706]">{h.s2PointsTitle}</h3>
           <ul class="space-y-1 text-[#6B5644] dark:text-[#C8BFAF]">
-            <li>• <strong>+10 pts</strong> per correct quiz answer</li>
-            <li>• <strong>+10 bonus</strong> for 3/3 on first attempt</li>
-            <li>• <strong>+5 bonus</strong> for listening to full narration</li>
-            <li>• <strong>+5/day</strong> daily reading streak (max +25)</li>
-            <li>• <strong>0 pts</strong> for retakes (practice anytime)</li>
+            {h.s2PointsList.map(item => <li>• {item}</li>)}
           </ul>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-2">
-          <h3 class="font-black text-sm text-[#0F766E] dark:text-[#2DD4BF]">Reader Levels</h3>
+          <h3 class="font-black text-sm text-[#0F766E] dark:text-[#2DD4BF]">{h.s2LevelsTitle}</h3>
           <ul class="space-y-1 text-[#6B5644] dark:text-[#C8BFAF]">
-            <li>• 🥉 <strong>Bronze Reader</strong>: 0 – 99 pts</li>
-            <li>• 🥈 <strong>Silver Reader</strong>: 100 – 299 pts</li>
-            <li>• 🥇 <strong>Gold Reader</strong>: 300 – 699 pts</li>
-            <li>• 👑 <strong>Story Master</strong>: 700+ pts</li>
+            {h.s2LevelsList.map(item => <li>• {item}</li>)}
           </ul>
         </div>
 
         <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-2">
-          <h3 class="font-black text-sm text-indigo-600 dark:text-indigo-400">Achievement Badges</h3>
+          <h3 class="font-black text-sm text-indigo-600 dark:text-indigo-400">{h.s2BadgesTitle}</h3>
           <ul class="space-y-1 text-[#6B5644] dark:text-[#C8BFAF]">
-            <li>• 🌱 <strong>First Story</strong>: Complete 1st quiz</li>
-            <li>• 🔥 <strong>5-Day Streak</strong>: Read 5 days in a row</li>
-            <li>• 🏆 <strong>Quiz Champion</strong>: Three 3/3 in a row</li>
-            <li>• 🎧 <strong>Listener</strong>: 10 full narrations</li>
-            <li>• 🌍 <strong>World Explorer</strong>: 5+ collections</li>
-            <li>• 🌟 <strong>Language Star</strong>: Read in 2+ languages</li>
+            {h.s2BadgesList.map(item => <li>• {item}</li>)}
           </ul>
         </div>
       </div>
@@ -133,12 +111,10 @@ const pageTitle = titles[currentLang] || titles.en;
     <section id="for-teachers" class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-4">
       <div class="flex items-center gap-3 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-3">
         <span class="text-2xl">👩‍🏫</span>
-        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">3. For Teachers</h2>
+        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{h.s3Title}</h2>
       </div>
       <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
-        <li>Open <a href={`/${currentLang}/classroom/`} class="text-[#0F766E] font-bold underline">My Classroom → Teacher Desk</a> and create your classroom with a unique <strong>Class Code</strong> (e.g., <code>CLASS-5A</code>).</li>
-        <li>Use <strong>Assign Stories to Your Classroom</strong> to pick stories and schedule dates. Share the class code or WhatsApp link with students.</li>
-        <li>On each classroom card, toggle which leaderboard levels (<strong>Class, School, District, State, National, International</strong>) are visible to your students. (Under-13 students see Class &amp; School by default until approved by a School Admin.)</li>
+        {h.s3List.map(item => <li>{item}</li>)}
       </ol>
     </section>
 
@@ -146,13 +122,10 @@ const pageTitle = titles[currentLang] || titles.en;
     <section id="for-admins" class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-4">
       <div class="flex items-center gap-3 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-3">
         <span class="text-2xl">📊</span>
-        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">4. Teacher / Admin Spreadsheet &amp; Privacy</h2>
+        <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{h.s4Title}</h2>
       </div>
       <ul class="space-y-2 text-xs sm:text-sm text-[#6B5644] dark:text-[#C8BFAF]">
-        <li>• Open the <strong>Teacher/Admin Spreadsheet</strong> tab in My Classroom, select your role (Teacher, School Admin, or Super Admin), enter your class/school code if scoped, and enter your password.</li>
-        <li>• View all <strong>Group A (Student Details)</strong> and <strong>Group B (Success Metrics &amp; 6-Level Ranks)</strong> columns in one table, or click <strong>Export CSV</strong> to open in Excel or Google Sheets.</li>
-        <li>• Review any <strong>Flagged Activity</strong> (such as ultra-fast 3/3 completions), configure <strong>Success Status</strong> thresholds (Super Admin), or remove an account if requested.</li>
-        <li>• <strong>Privacy First:</strong> Public boards never show full names, and never show school names beside an individual child on State, National, or International boards. Students can delete their own data anytime via <strong>Delete My Data</strong>.</li>
+        {h.s4List.map(item => <li>• {item}</li>)}
       </ul>
     </section>
 
