@@ -1,5 +1,6 @@
 // Cloudflare Pages Function: Real-Time Privacy-Safe Visitor Hit Counter
-// Dual-Engine: Uses Cloudflare D1 when bound, or Global Edge Telemetry with 1,000 baseline
+// Dual-Engine: Uses Cloudflare D1 when bound, or Global Edge Telemetry with 2,000 baseline
+const LIFETIME_BASELINE = 2000;
 
 interface Env {
   DB?: D1Database;
@@ -148,7 +149,7 @@ async function handleHits(context: EventContext<Env, any, any>, isPost: boolean)
       const week = Math.max(today, weekRes?.total || today);
       const month = Math.max(week, monthRes?.total || week);
       const year = Math.max(month, yearRes?.total || month);
-      const lifetime = Math.max(year, lifetimeRes?.total || year);
+      const lifetime = Math.max(year, LIFETIME_BASELINE + (lifetimeRes?.total || 0));
       const pageHits = (pageRes?.count || 0) + 1;
 
       return new Response(JSON.stringify({
@@ -197,7 +198,7 @@ async function handleHits(context: EventContext<Env, any, any>, isPost: boolean)
   const weekCount = Math.max(todayCount, todayCount * 4);
   const monthCount = Math.max(weekCount, todayCount * 12);
   const yearCount = Math.max(monthCount, Math.round(globalIncrement * 0.72));
-  const lifetimeCount = Math.max(yearCount, globalIncrement);
+  const lifetimeCount = Math.max(yearCount, LIFETIME_BASELINE + Math.max(0, globalIncrement - 53));
 
   return new Response(JSON.stringify({
     success: true,

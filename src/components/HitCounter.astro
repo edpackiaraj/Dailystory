@@ -305,7 +305,7 @@ const texts = translations[currentLang] || translations.en;
       </div>
       <div class="my-2">
         <div id="hit-count-lifetime" class="text-2xl sm:text-3xl font-black font-mono tracking-tight text-[#B45309] dark:text-[#FBBF24] transition-all duration-300">
-          1,000+
+          2,000
         </div>
       </div>
       <div class="text-[11px] text-[#8C7662] dark:text-[#A89F91] font-medium">
@@ -354,15 +354,15 @@ const texts = translations[currentLang] || translations.en;
     applyValue(elToday, metrics.today);
     applyValue(elWeek, metrics.week);
     applyValue(elMonth, metrics.month);
-    applyValue(elYear, metrics.year, '+');
-    applyValue(elLifetime, metrics.lifetime, '+');
+    applyValue(elYear, metrics.year);
+    applyValue(elLifetime, metrics.lifetime);
 
     secondaryCounters.forEach(function(badge) {
       const type = badge.getAttribute('data-sync-hit');
       if (type === 'live') {
         badge.textContent = Number(metrics.live || 1).toLocaleString();
       } else if (type === 'lifetime') {
-        badge.textContent = Number(metrics.lifetime || 0).toLocaleString() + '+';
+        badge.textContent = Number(metrics.lifetime || 0).toLocaleString();
       } else if (type === 'today') {
         badge.textContent = Number(metrics.today || 0).toLocaleString();
       }
@@ -370,7 +370,7 @@ const texts = translations[currentLang] || translations.en;
 
     const legacyEl = document.getElementById('site-hit-counter');
     if (legacyEl) {
-      legacyEl.textContent = Number(metrics.lifetime || 0).toLocaleString() + '+';
+      legacyEl.textContent = Number(metrics.lifetime || 0).toLocaleString();
     }
   }
 
