@@ -221,6 +221,7 @@ const { storyId, storyTitle, storyText, audioUrl, language } = Astro.props;
       if (idx >= sentences.length) {
         stopPlayback();
         statusLabel.textContent = 'Completed narration!';
+        window.dispatchEvent(new CustomEvent('dailytale-narration-complete', { detail: { storyId, language: lang } }));
         return;
       }
       currentSentenceIdx = idx;

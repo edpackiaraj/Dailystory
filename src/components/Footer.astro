@@ -80,6 +80,7 @@ const isHi = currentLang === 'hi';
         </h3>
         <ul class="space-y-2.5 text-xs sm:text-sm">
           <li><a href={`/${currentLang}/about/`} class="hover:text-[#D97706] transition-colors">{t.about}</a></li>
+          <li><a href={`/${currentLang}/how-to-use/`} class="hover:text-[#D97706] transition-colors">📘 {isTa ? 'பயன்படுத்தும் முறை' : (isHi ? 'उपयोग कैसे करें' : 'How to Use')}</a></li>
           <li><a href={`/${currentLang}/guide/`} class="hover:text-[#D97706] transition-colors">📖 {isTa ? 'பயனர் & கல்விக் கையேடு' : (t.guide || 'User & Educational Guide')}</a></li>
           <li><a href={`/${currentLang}/classroom/`} class="hover:text-[#D97706] transition-colors">🏫 {isTa ? 'வகுப்பறைப் பயன்முறை' : 'Classroom Mode'}</a></li>
           <li><a href={`/${currentLang}/submit/`} class="hover:text-[#D97706] transition-colors">{t.submit}</a></li>
@@ -142,7 +143,7 @@ const isHi = currentLang === 'hi';
       <div class="flex items-center gap-4 text-[#D97706]">
         <span>{isTa ? 'விளம்பரங்கள் இல்லை' : 'Zero Ads'}</span>
         <span>•</span>
-        <span>{isTa ? 'குக்கீகள் இல்லை' : 'Zero Cookies'}</span>
+        <span>{isTa ? 'விளம்பரக் குக்கீகள் இல்லை' : 'Zero Tracking Cookies'}</span>
         <span>•</span>
         <span>{isTa ? 'அனைத்து வயதினருக்கும்' : 'Kids, Teens & All Ages'}</span>
       </div>

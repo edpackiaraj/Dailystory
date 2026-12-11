@@ -641,7 +641,7 @@ const jsonLd = [
                         </span>
                         <span class="text-xs transition-transform group-open:rotate-180">▼</span>
                       </summary>
-                      <div class="pt-4 space-y-4" id="story-quiz-container" data-total-questions={story.quiz.length} data-story-title={story.title}>
+                      <div class="pt-4 space-y-4" id="story-quiz-container" data-total-questions={story.quiz.length} data-story-title={story.title} data-story-id={String(story.id || story.slug)} data-story-collection={colSlug} data-story-lang={currentLang}>
                         <!-- Real-Time Quiz Score Banner (Injected on Completion) -->
                         <div id="quiz-completion-banner" class="hidden p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-500/40 text-emerald-800 dark:text-emerald-200 text-xs font-bold flex items-center justify-between">
                           <div class="flex items-center gap-2">
@@ -1808,6 +1808,21 @@ const jsonLd = [
   function onStoryFinished() {
     clearTimeout(slugAdvanceTimeout);
 
+    // Record verified full narration completion for student points & Listener badge
+    try {
+      const curStoryId = document.getElementById('story-quiz-container')?.getAttribute('data-story-id') || document.getElementById('favourite-story-btn')?.getAttribute('data-story-id') || '';
+      const curLang = document.getElementById('story-quiz-container')?.getAttribute('data-story-lang') || document.documentElement.lang || 'en';
+      window.dispatchEvent(new CustomEvent('dailytale-narration-complete', { detail: { storyId: curStoryId, language: curLang } }));
+      const stu = JSON.parse(localStorage.getItem('dailytale_student_v2') || 'null');
+      if (stu?.id && curStoryId) {
+        fetch('/api/student/listen', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ studentId: stu.id, storyId: curStoryId, language: curLang })
+        }).catch(() => {});
+      }
+    } catch {}
+
     // If single story mode (0 min), stop here!
     if (selectedDurationMins === 0) {
       stopSpeech();
@@ -1989,16 +2004,21 @@ const jsonLd = [
     }
   });
 
-  // 4. Interactive Quiz Option Checker & Classroom Score Logging
+  // 4. Interactive Quiz Option Checker & Server-Scored Classroom Logging
   function bindQuizEvents() {
     let quizAnsweredCount = 0;
     let quizCorrectCount = 0;
+    let quizStartTime = 0;
     const quizContainer = document.getElementById('story-quiz-container');
     const totalQuestions = quizContainer ? parseInt(quizContainer.getAttribute('data-total-questions') || '0', 10) : 0;
     const currentStoryTitle = quizContainer?.getAttribute('data-story-title') || document.title;
+    const currentStoryId = quizContainer?.getAttribute('data-story-id') || document.getElementById('favourite-story-btn')?.getAttribute('data-story-id') || currentStoryTitle;
+    const currentCollection = quizContainer?.getAttribute('data-story-collection') || 'general';
+    const currentLang = quizContainer?.getAttribute('data-story-lang') || document.documentElement.lang || 'en';
 
     document.querySelectorAll('.quiz-option-btn').forEach(btn => {
       btn.addEventListener('click', () => {
+        if (!quizStartTime) quizStartTime = Date.now();
         const parent = btn.closest('.grid');
         const isCorrect = (btn.getAttribute('data-is-correct') || btn.getAttribute('data-correct')) === 'true';
 
@@ -2015,41 +2035,62 @@ const jsonLd = [
           }
         });
 
+        // Friendly non-shaming feedback (no red crosses or negative wording)
         if (!isCorrect) {
-          btn.classList.add('bg-red-100', 'border-red-500', 'text-red-900', 'dark:bg-red-950/70', 'dark:text-red-200');
+          btn.classList.add('bg-amber-100/70', 'border-amber-400', 'text-amber-900', 'dark:bg-amber-950/50', 'dark:text-amber-200');
+          const icon = btn.querySelector('.quiz-feedback-icon');
+          if (icon) {
+            icon.textContent = '💭 Good try!';
+            icon.classList.remove('hidden');
+          }
+        } else {
+          const icon = btn.querySelector('.quiz-feedback-icon');
+          if (icon) {
+            icon.textContent = '🌟';
+            icon.classList.remove('hidden');
+          }
         }
 
         // Check if all questions are answered
         if (totalQuestions > 0 && quizAnsweredCount >= totalQuestions) {
           const scorePercent = Math.round((quizCorrectCount / totalQuestions) * 100);
+          const durationMs = quizStartTime ? (Date.now() - quizStartTime) : 5000;
           const banner = document.getElementById('quiz-completion-banner');
           const text = document.getElementById('quiz-completion-text');
           if (banner && text) {
-            text.textContent = `Completed! Score: ${quizCorrectCount}/${totalQuestions} (${scorePercent}%) — Logged to Classroom`;
+            text.textContent = `Completed! Score: ${quizCorrectCount}/${totalQuestions} (${scorePercent}%)`;
             banner.classList.remove('hidden');
           }
 
-          // Automatic logging to Classroom Results
+          // Server-side scoring & leaderboard update if student is signed in
           try {
-            const studentProfile = JSON.parse(localStorage.getItem('dailytale_current_student') || 'null');
-            const studentName = studentProfile?.name || 'Reader (Guest)';
-            const urlParams = new URLSearchParams(window.location.search);
-            const classCode = urlParams.get('class') || studentProfile?.classCode || 'CLASS-5A';
-
-            const record = {
-              id: Date.now().toString(),
-              studentName,
-              classCode,
-              storyTitle: currentStoryTitle,
-              score: `${quizCorrectCount}/${totalQuestions} (${scorePercent}%)`,
-              scoreNum: scorePercent,
-              date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }),
-              status: scorePercent >= 70 ? 'Distinction' : scorePercent >= 40 ? 'Passed' : 'Review Needed'
-            };
-
-            const existingResults = JSON.parse(localStorage.getItem('dailytale_classroom_results') || '[]');
-            existingResults.unshift(record);
-            localStorage.setItem('dailytale_classroom_results', JSON.stringify(existingResults.slice(0, 100)));
+            const stu = JSON.parse(localStorage.getItem('dailytale_student_v2') || 'null');
+            if (stu?.id) {
+              fetch('/api/student/quiz', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  studentId: stu.id,
+                  storyId: currentStoryId,
+                  storyTitle: currentStoryTitle,
+                  collection: currentCollection,
+                  language: currentLang,
+                  totalQuestions,
+                  correctCount: quizCorrectCount,
+                  durationMs
+                })
+              })
+                .then(r => r.json())
+                .then(d => {
+                  if (d.success && text) {
+                    const badgeNote = (d.newBadges && d.newBadges.length) ? ` • New Badge: ${d.newBadges.map(b => b.name).join(', ')}!` : '';
+                    text.textContent = `${d.friendlyMessage} (Total: ${d.totalPoints} pts, Streak: ${d.currentStreak}d)${badgeNote}`;
+                  }
+                })
+                .catch(() => {});
+            } else if (text) {
+              text.textContent = `Great reading! Score: ${quizCorrectCount}/${totalQuestions} (${scorePercent}%). Sign in at My Classroom to earn points & badges!`;
+            }
           } catch(e) {}
         }
       });
@@ -2123,7 +2164,7 @@ const jsonLd = [
               <span class="flex items-center gap-2.5"><span>🎯</span> ${quizTitle}</span>
               <span class="text-xs transition-transform group-open:rotate-180">▼</span>
             </summary>
-            <div class="pt-4 space-y-4" id="story-quiz-container" data-total-questions="${st.quiz.length}" data-story-title="${(st.title || '').replace(/"/g, '&quot;')}">
+            <div class="pt-4 space-y-4" id="story-quiz-container" data-total-questions="${st.quiz.length}" data-story-title="${(st.title || '').replace(/"/g, '&quot;')}" data-story-id="${st.id || st.slug || ''}" data-story-collection="${st.collection || ''}" data-story-lang="${lang}">
               <div id="quiz-completion-banner" class="hidden p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-500/40 text-emerald-800 dark:text-emerald-200 text-xs font-bold flex items-center justify-between">
                 <div class="flex items-center gap-2">
                   <span class="text-lg">🎉</span>

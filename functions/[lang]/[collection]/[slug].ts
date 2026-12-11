@@ -368,7 +368,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
           </span>
           <span class="text-xs transition-transform group-open:rotate-180">▼</span>
         </summary>
-        <div class="pt-4 space-y-4" id="story-quiz-container" data-total-questions="${story.quiz.length}" data-story-title="${escapeAttr(cleanTitle)}">
+        <div class="pt-4 space-y-4" id="story-quiz-container" data-total-questions="${story.quiz.length}" data-story-title="${escapeAttr(cleanTitle)}" data-story-id="${escapeAttr(String(story.id || slug))}" data-story-collection="${escapeAttr(collection)}" data-story-lang="${escapeAttr(lang)}">
           <div id="quiz-completion-banner" class="hidden p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-500/40 text-emerald-800 dark:text-emerald-200 text-xs font-bold flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="text-lg">🎉</span>

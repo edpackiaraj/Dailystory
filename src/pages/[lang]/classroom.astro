@@ -1,6 +1,7 @@
 ---
 import brandConfig from '../../../config/brand.json';
 import { getT, getLanguageMeta } from '../../lib/i18n';
+import { getClassroomT } from '../../locales/classroom-i18n';
 import { getAllReviewedStories, getStoryUrl } from '../../lib/stories';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -13,11 +14,11 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const currentLang = lang || 'en';
 const t = getT(currentLang);
+const ct = getClassroomT(currentLang);
 const currentLangObj = getLanguageMeta(currentLang);
 
-// Get a representative sample of popular stories for schedule preparation
 const allStories = getAllReviewedStories(currentLang);
-const sampleStories = allStories.slice(0, 40).map(s => ({
+const sampleStories = allStories.slice(0, 60).map(s => ({
   id: s.id,
   title: s.title,
   collection: s.collection,
@@ -26,15 +27,15 @@ const sampleStories = allStories.slice(0, 40).map(s => ({
 ---
 
 <BaseLayout
-  title={`My Classroom & Reading Schedule — Daily Tale`}
-  description={`Teacher and student learning portal: create classrooms, prepare reading schedules, share stories, and track student quiz results.`}
+  title={`${ct.teacherDesk} & ${ct.studentDesk} — Daily Tale`}
+  description={`Teacher and student learning portal: register students, assign stories, track reading streaks, and view 6-level leaderboards.`}
   lang={currentLang}
   canonicalUrl={`${brandConfig.siteUrl.replace(/\/$/, '')}/${currentLang}/classroom/`}
-  activeNavTab="stories"
+  activeNavTab="classroom"
 >
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-8">
     
-    <!-- Hero Banner (Novatool-inspired Minimalist SaaS Aesthetic) -->
+    <!-- Hero Banner -->
     <section class="text-center max-w-3xl mx-auto space-y-4">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-700 dark:text-teal-300 text-xs font-bold tracking-wide uppercase">
         <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
@@ -42,146 +43,123 @@ const sampleStories = allStories.slice(0, 40).map(s => ({
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-black font-display text-[#3B2A1A] dark:text-[#F3EBDD] tracking-tight">
-        My Classroom
+        {t.classroom || 'My Classroom'}
       </h1>
 
       <p class="text-sm sm:text-base text-[#6B5644] dark:text-[#C8BFAF] leading-relaxed">
-        Foster daily reading habits through scheduled cultural stories, collaborative classroom assignments, and automatic quiz comprehension tracking.
+        Foster daily reading habits through scheduled cultural stories, collaborative classroom assignments, and friendly 6-level motivation.
+        <a href={`/${currentLang}/how-to-use/`} class="inline-block ml-1 text-[#0F766E] dark:text-[#2DD4BF] font-bold underline">📘 How to Use</a>
       </p>
 
-      <!-- Active Navigation Tabs (Teacher / Student / Results) -->
-      <div class="flex items-center justify-center gap-2 pt-2">
-        <div class="inline-flex p-1.5 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs text-xs font-bold">
-          <button
-            type="button"
-            id="tab-btn-teacher"
-            class="classroom-tab-btn px-4 py-2 rounded-xl transition-all bg-[#0F766E] text-white shadow-xs"
-            data-target="panel-teacher"
-          >
-            👩‍🏫 Teacher Desk
+      <!-- Active Navigation Tabs -->
+      <div class="flex items-center justify-center pt-2 overflow-x-auto">
+        <div class="inline-flex flex-wrap justify-center gap-1 p-1.5 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs text-xs font-bold">
+          <button type="button" id="tab-btn-teacher" class="classroom-tab-btn px-3.5 py-2 rounded-xl transition-all bg-[#0F766E] text-white shadow-xs" data-target="panel-teacher">
+            👩‍🏫 {ct.teacherDesk}
           </button>
-          <button
-            type="button"
-            id="tab-btn-student"
-            class="classroom-tab-btn px-4 py-2 rounded-xl transition-all text-[#6B5644] dark:text-[#C8BFAF] hover:text-[#0F766E]"
-            data-target="panel-student"
-          >
-            🎒 Student Desk
+          <button type="button" id="tab-btn-student" class="classroom-tab-btn px-3.5 py-2 rounded-xl transition-all text-[#6B5644] dark:text-[#C8BFAF] hover:text-[#0F766E]" data-target="panel-student">
+            🎒 {ct.studentDesk}
           </button>
-          <button
-            type="button"
-            id="tab-btn-results"
-            class="classroom-tab-btn px-4 py-2 rounded-xl transition-all text-[#6B5644] dark:text-[#C8BFAF] hover:text-[#0F766E]"
-            data-target="panel-results"
-          >
-            📊 Quiz Results Table
+          <button type="button" id="tab-btn-leaderboards" class="classroom-tab-btn px-3.5 py-2 rounded-xl transition-all text-[#6B5644] dark:text-[#C8BFAF] hover:text-[#0F766E]" data-target="panel-leaderboards">
+            🏆 {ct.leaderboards}
+          </button>
+          <button type="button" id="tab-btn-results" class="classroom-tab-btn px-3.5 py-2 rounded-xl transition-all text-[#6B5644] dark:text-[#C8BFAF] hover:text-[#0F766E]" data-target="panel-results">
+            📊 {ct.spreadsheetTab}
           </button>
         </div>
       </div>
     </section>
 
-    <!-- PANEL 1: TEACHER DESK (Class Creation, Schedule Preparation & Sharing) -->
+    <!-- PANEL 1: TEACHER DESK -->
     <div id="panel-teacher" class="classroom-panel space-y-8">
-      
-      <!-- Pedagogy & Educational Psychology Guide Callout for Teachers -->
       <div class="p-4 sm:p-5 rounded-3xl bg-linear-to-r from-[#EFF6FF] via-[#EEF2FF] to-[#FAF5FF] dark:from-[#1E1D36] dark:via-[#1B1A30] dark:to-[#17162B] border border-[#BFDBFE] dark:border-[#383659] flex flex-col sm:flex-row items-center justify-between gap-4">
         <div class="flex items-center gap-3.5">
-          <div class="w-10 h-10 rounded-2xl bg-blue-600/15 text-blue-600 dark:text-blue-400 flex items-center justify-center text-xl shrink-0">
-            📖
-          </div>
+          <div class="w-10 h-10 rounded-2xl bg-blue-600/15 text-blue-600 dark:text-blue-400 flex items-center justify-center text-xl shrink-0">📖</div>
           <div>
             <h3 class="text-sm font-black text-[#1E3A8A] dark:text-[#93C5FD]">
               {currentLang === 'ta' ? 'ஆசிரியர்களுக்கான 5E கற்பித்தல் மாதிரி & கல்வி உளவியல் கையேடு' : '5E Pedagogical Model & Educational Psychology Guide for Educators'}
             </h3>
             <p class="text-xs text-[#475569] dark:text-[#C8BFAF]">
-              {currentLang === 'ta' ? 'பியாஜே, வைகோட்ஸ்கி ZPD, கோல்பெர்க் அறநெறி மற்றும் வகுப்பறைச் செயல்பாடுகள் அடங்கிய முழுமையான வழிகாட்டி.' : 'Cognitive scaffolding, Bloom\'s taxonomy, and structured school implementation framework.'}
+              Cognitive scaffolding, Bloom's taxonomy, and structured school implementation framework.
             </p>
           </div>
         </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <a
-            href={`/${currentLang}/guide/`}
-            class="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-xs transition-all"
-          >
-            {currentLang === 'ta' ? 'கையேட்டைப் படிக்க' : 'Read Guide'}
-          </a>
-        </div>
+        <a href={`/${currentLang}/guide/`} class="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-xs transition-all shrink-0">
+          Read Guide
+        </a>
       </div>
 
-      <!-- Top Row: Create Class & Active Classrooms -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        
         <!-- Create Classroom Card -->
-        <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-5">
+        <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] flex items-center justify-center text-xl">
-              🏫
-            </div>
+            <div class="w-10 h-10 rounded-2xl bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] flex items-center justify-center text-xl">🏫</div>
             <div>
               <h2 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Create Classroom</h2>
-              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">Set up a new grade or literature group</p>
+              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">Saved on server for your school</p>
             </div>
           </div>
 
-          <form id="create-class-form" class="space-y-4 text-xs">
+          <form id="create-class-form" class="space-y-3 text-xs">
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Class / Grade *</label>
+                <input type="text" id="new-class-name" required placeholder="e.g. 5A" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Grade Band *</label>
+                <select id="new-class-band" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium">
+                  <option value="1-2">Grades 1–2</option>
+                  <option value="3-5" selected>Grades 3–5</option>
+                  <option value="6-8">Grades 6–8</option>
+                  <option value="9-12">Grades 9–12</option>
+                  <option value="Open">Open / Mixed</option>
+                </select>
+              </div>
+            </div>
+
             <div>
-              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Class / Grade Name</label>
-              <input
-                type="text"
-                id="new-class-name"
-                required
-                placeholder="e.g. Grade 5 - Alpha"
-                class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-              />
+              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">School Name *</label>
+              <input type="text" id="new-class-school" required placeholder="e.g. Govt High School" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">District *</label>
+                <input type="text" id="new-class-district" required placeholder="e.g. Tiruchirappalli" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">State *</label>
+                <input type="text" id="new-class-state" required placeholder="e.g. Tamil Nadu" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Nation *</label>
+                <input type="text" id="new-class-nation" required value="India" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Teacher Name *</label>
+                <input type="text" id="new-class-teacher" required placeholder="e.g. Mrs. Malar" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
+              </div>
             </div>
 
             <div>
               <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Subject / Focus</label>
-              <input
-                type="text"
-                id="new-class-subject"
-                placeholder="e.g. Moral Science &amp; Tamil Literature"
-                class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-              />
+              <input type="text" id="new-class-subject" placeholder="e.g. Moral Science & Literature" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium" />
             </div>
 
             <div>
-              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Teacher / Instructor Name</label>
-              <input
-                type="text"
-                id="new-class-teacher"
-                required
-                placeholder="e.g. Dr. S. Edward Packiaraj"
-                class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-              />
-            </div>
-
-            <div>
-              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Class Code (Unique)</label>
+              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Class Code (Unique) *</label>
               <div class="flex items-center gap-2">
-                <input
-                  type="text"
-                  id="new-class-code"
-                  required
-                  placeholder="e.g. CLASS-5A"
-                  class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-mono text-xs uppercase font-bold focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-                />
-                <button
-                  type="button"
-                  id="btn-gen-code"
-                  class="px-3 py-2.5 rounded-xl border border-[#EEDFC8] dark:border-[#383659] hover:bg-[#EEDFC8]/50 text-xs font-bold shrink-0"
-                >
-                  🎲 Auto
-                </button>
+                <input type="text" id="new-class-code" required placeholder="e.g. CLASS-5A" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-mono text-xs uppercase font-bold" />
+                <button type="button" id="btn-gen-code" class="px-3 py-2.5 rounded-xl border border-[#EEDFC8] dark:border-[#383659] hover:bg-[#EEDFC8]/50 text-xs font-bold shrink-0">🎲 Auto</button>
               </div>
             </div>
 
-            <button
-              type="submit"
-              class="w-full py-3 rounded-xl bg-[#0F766E] hover:bg-[#0D655E] text-white font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 min-h-[42px]"
-            >
-              <span>➕</span>
-              <span>Register Classroom</span>
+            <button type="submit" class="w-full py-3 rounded-xl bg-[#0F766E] hover:bg-[#0D655E] text-white font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 min-h-[42px]">
+              <span>➕</span><span>Register Classroom</span>
             </button>
           </form>
         </div>
@@ -191,54 +169,41 @@ const sampleStories = allStories.slice(0, 40).map(s => ({
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="text-xl">📋</span>
-              <h2 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Active Classrooms</h2>
+              <h2 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Active Classrooms &amp; Leaderboard Visibility</h2>
             </div>
-            <span class="text-xs text-[#8C7A6B] dark:text-[#A89F91]">Share codes with students</span>
+            <span class="text-xs text-[#8C7A6B] dark:text-[#A89F91]">Toggle which boards students see</span>
           </div>
 
           <div id="classrooms-cards-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <!-- Dynamically populated via JS -->
+            <div class="p-4 text-xs text-[#8C7A6B]">Loading classrooms...</div>
           </div>
         </div>
-
       </div>
 
-      <!-- Schedule Preparation Section (Teacher assigns story for students) -->
+      <!-- Schedule Preparation Section -->
       <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-4">
           <div>
             <div class="inline-flex items-center gap-1.5 text-xs font-bold text-[#D97706] uppercase tracking-wider">
-              <span>📅</span> Reading Schedule Preparation
+              <span>📅</span> Reading Schedule &amp; Story Assignments
             </div>
             <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD] mt-0.5">
-              Assign Stories &amp; Prepare Learning Schedule
+              Assign Stories to Your Classroom
             </h2>
           </div>
           <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF] max-w-sm">
-            Select stories from the 2,873 library collection, set scheduled reading dates, and share them directly with your students.
+            Assigned stories appear directly on your students' desks with reading &amp; quiz tracking.
           </p>
         </div>
 
-        <!-- Schedule Preparation Form -->
         <form id="create-schedule-form" class="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs">
           <div>
             <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Target Classroom</label>
-            <select
-              id="schedule-class-select"
-              required
-              class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-medium focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-            >
-              <!-- Filled via JS -->
-            </select>
+            <select id="schedule-class-select" required class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-medium"></select>
           </div>
-
           <div>
             <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Select Story</label>
-            <select
-              id="schedule-story-select"
-              required
-              class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-medium focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-            >
+            <select id="schedule-story-select" required class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-medium">
               {sampleStories.map(s => (
                 <option value={s.id} data-url={s.url} data-title={s.title} data-col={s.collection}>
                   {s.title} ({s.collection})
@@ -246,35 +211,22 @@ const sampleStories = allStories.slice(0, 40).map(s => ({
               ))}
             </select>
           </div>
-
           <div>
             <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Scheduled Date</label>
-            <input
-              type="date"
-              id="schedule-date-input"
-              required
-              class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-medium focus:ring-2 focus:ring-[#0F766E] focus:outline-none"
-            />
+            <input type="date" id="schedule-date-input" required class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-medium" />
           </div>
-
           <div class="flex items-end">
-            <button
-              type="submit"
-              class="w-full py-2.5 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 min-h-[40px]"
-            >
-              <span>📌</span>
-              <span>Add to Schedule</span>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 min-h-[40px]">
+              <span>📌</span><span>Assign Story</span>
             </button>
           </div>
         </form>
 
-        <!-- Scheduled Stories Table with Sharing Links -->
         <div class="space-y-3 pt-2">
           <div class="flex items-center justify-between text-xs font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">
             <span>Scheduled Assignments &amp; Sharing Links</span>
             <span id="schedule-count-badge" class="px-2 py-0.5 rounded-md bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF]">0 scheduled</span>
           </div>
-
           <div class="overflow-x-auto rounded-2xl border border-[#EEDFC8] dark:border-[#383659]">
             <table class="w-full text-left border-collapse text-xs">
               <thead>
@@ -285,114 +237,235 @@ const sampleStories = allStories.slice(0, 40).map(s => ({
                   <th class="p-3 font-bold">Action / Sharing</th>
                 </tr>
               </thead>
-              <tbody id="schedule-table-body" class="divide-y divide-[#EEDFC8]/60 dark:divide-[#383659]/60">
-                <!-- Injected via JS -->
-              </tbody>
+              <tbody id="schedule-table-body" class="divide-y divide-[#EEDFC8]/60 dark:divide-[#383659]/60"></tbody>
             </table>
           </div>
         </div>
-
       </div>
-
     </div>
 
-    <!-- PANEL 2: STUDENT DESK (Registration, Daily Tasks & Motivation) -->
+    <!-- PANEL 2: STUDENT DESK -->
     <div id="panel-student" class="classroom-panel hidden space-y-8">
-      
-      <!-- Student Profile & Registration Card -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         
-        <!-- Registration Form -->
-        <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl">
-              ✍️
-            </div>
-            <div>
-              <h2 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Student Sign-In</h2>
-              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">Join your classroom to track stories</p>
+        <!-- Registration & Sign-In Card (5 cols) -->
+        <div class="lg:col-span-5 p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-4">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl">✍️</div>
+              <div>
+                <h2 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Student Sign-In</h2>
+                <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">Register once, earn points &amp; badges</p>
+              </div>
             </div>
           </div>
 
-          <form id="student-register-form" class="space-y-4 text-xs">
+          <!-- Sub-tabs: New Student vs Returning Student -->
+          <div class="grid grid-cols-2 gap-1 p-1 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-bold">
+            <button type="button" id="subtab-register" class="py-2 rounded-lg bg-[#D97706] text-white transition-all">{ct.registerTab}</button>
+            <button type="button" id="subtab-signin" class="py-2 rounded-lg text-[#6B5644] dark:text-[#C8BFAF] transition-all">{ct.signInTab}</button>
+          </div>
+
+          <!-- Form A: New Student Registration -->
+          <form id="student-register-form" class="space-y-3 text-xs">
+            <div id="reg-feedback-box" class="hidden p-3 rounded-xl text-xs font-semibold"></div>
+
             <div>
-              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Your Full Name</label>
-              <input
-                type="text"
-                id="student-name-input"
-                required
-                placeholder="e.g. Ananya or David"
-                class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-medium focus:ring-2 focus:ring-[#D97706] focus:outline-none"
-              />
+              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.fullName} *</label>
+              <input type="text" id="reg-full-name" required placeholder="e.g. Ananya Sharma" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.classGrade} *</label>
+                <input type="text" id="reg-class-name" required placeholder="e.g. 5A" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Grade Band *</label>
+                <select id="reg-grade-band" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]">
+                  <option value="1-2">Grades 1–2</option>
+                  <option value="3-5" selected>Grades 3–5</option>
+                  <option value="6-8">Grades 6–8</option>
+                  <option value="9-12">Grades 9–12</option>
+                  <option value="Open">Lifelong / Open</option>
+                </select>
+              </div>
             </div>
 
             <div>
-              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">Classroom Code</label>
-              <input
-                type="text"
-                id="student-class-code-input"
-                required
-                placeholder="e.g. CLASS-5A"
-                class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-mono text-xs uppercase font-bold focus:ring-2 focus:ring-[#D97706] focus:outline-none"
-              />
+              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.school} *</label>
+              <select id="reg-school-select" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]">
+                <option value="__HOME__">{ct.homeLearnersOpt}</option>
+                <option value="__NEW__">{ct.addNewSchoolOpt}</option>
+              </select>
+              <input type="text" id="reg-school-custom" placeholder="Enter your school name" class="hidden mt-2 w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
             </div>
 
-            <button
-              type="submit"
-              class="w-full py-3 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 min-h-[42px]"
-            >
-              <span>🚀</span>
-              <span>Join Classroom</span>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.place} *</label>
+                <input type="text" id="reg-place" required placeholder="Village / Town / City" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.district} *</label>
+                <input type="text" id="reg-district" required placeholder="e.g. Tiruchirappalli" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.state} *</label>
+                <input type="text" id="reg-state" required placeholder="e.g. Tamil Nadu" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.nation} *</label>
+                <select id="reg-nation" required class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]">
+                  <option value="India" selected>India</option>
+                  <option value="United States">United States</option>
+                  <option value="United Kingdom">United Kingdom</option>
+                  <option value="Singapore">Singapore</option>
+                  <option value="Malaysia">Malaysia</option>
+                  <option value="Sri Lanka">Sri Lanka</option>
+                  <option value="UAE">UAE</option>
+                  <option value="Canada">Canada</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.nickname} *</label>
+                <input type="text" id="reg-nickname" required placeholder="e.g. StarReader" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]" />
+              </div>
+              <div>
+                <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.classroomCodeOpt}</label>
+                <input type="text" id="reg-class-code" placeholder="e.g. CLASS-5A" class="w-full p-2.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-mono uppercase" />
+              </div>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <label class="flex items-center gap-2 text-[11px] text-[#6B5644] dark:text-[#C8BFAF] cursor-pointer">
+                <input type="checkbox" id="reg-under13" checked class="rounded text-[#D97706]" />
+                <span>{ct.under13Label}</span>
+              </label>
+              <label class="flex items-start gap-2 text-[11px] text-[#3B2A1A] dark:text-[#F3EBDD] cursor-pointer">
+                <input type="checkbox" id="reg-consent" required class="rounded text-[#0F766E] mt-0.5" />
+                <span>{ct.consentLabel}</span>
+              </label>
+            </div>
+
+            <button type="submit" class="w-full py-3 rounded-xl bg-[#D97706] hover:bg-[#B45309] text-white font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5 min-h-[42px]">
+              <span>🚀</span><span>{ct.registerBtn}</span>
+            </button>
+          </form>
+
+          <!-- Form B: Returning Student Sign-In -->
+          <form id="student-signin-form" class="hidden space-y-4 text-xs">
+            <div id="signin-feedback-box" class="hidden p-3 rounded-xl text-xs font-semibold"></div>
+            <div>
+              <label class="block font-bold text-[#3B2A1A] dark:text-[#F3EBDD] mb-1">{ct.signInRegLabel}</label>
+              <input type="text" id="signin-reg-input" required placeholder="e.g. IN-TN-S0001-5A-001 or 5A-001" class="w-full p-3 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-mono text-xs uppercase font-bold" />
+              <p class="text-[11px] text-[#8C7A6B] mt-1">Enter your full register number or short code.</p>
+            </div>
+            <button type="submit" class="w-full py-3 rounded-xl bg-[#0F766E] hover:bg-[#0D655E] text-white font-bold text-xs shadow-xs transition-all">
+              🔑 {ct.signInBtn}
             </button>
           </form>
         </div>
 
-        <!-- Student Motivational Dashboard -->
-        <div class="md:col-span-2 p-6 sm:p-8 rounded-3xl bg-linear-to-br from-[#FFF8EC] to-white dark:from-[#1E1D36] dark:to-[#151426] border border-[#EEDFC8] dark:border-[#383659] shadow-xs flex flex-col justify-between space-y-6">
+        <!-- Student Motivational Dashboard (7 cols) -->
+        <div class="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-linear-to-br from-[#FFF8EC] to-white dark:from-[#1E1D36] dark:to-[#151426] border border-[#EEDFC8] dark:border-[#383659] shadow-xs flex flex-col justify-between space-y-5">
           <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span id="student-badge-role" class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 text-xs font-bold">
-                Registered Reader
-              </span>
-              <button
-                type="button"
-                id="btn-switch-student"
-                class="text-xs text-[#8C7A6B] hover:text-[#D97706] underline"
-              >
-                Change Student
-              </button>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span id="student-level-pill" class="px-3 py-1 rounded-full bg-amber-500/15 text-amber-800 dark:text-amber-300 text-xs font-bold">
+                  🥉 Bronze Reader
+                </span>
+                <span id="student-reg-badge" class="px-2.5 py-1 rounded-full bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] font-mono text-xs font-bold">
+                  Not Signed In
+                </span>
+              </div>
+              <div class="flex items-center gap-3">
+                <button type="button" id="btn-print-certificate" class="hidden text-xs font-bold text-[#0F766E] dark:text-[#2DD4BF] hover:underline">
+                  🏅 {ct.printCertificate}
+                </button>
+                <button type="button" id="btn-delete-my-data" class="hidden text-xs text-red-600 hover:underline">
+                  🗑️ {ct.deleteMyData}
+                </button>
+              </div>
             </div>
 
             <h3 id="student-greeting" class="text-2xl sm:text-3xl font-black text-[#3B2A1A] dark:text-[#F3EBDD]">
-              Welcome, Reader! 🌟
+              Welcome, Explorer! 🌟
             </h3>
             <p id="student-class-info" class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">
-              Enrolled in Classroom: <strong class="text-[#0F766E] dark:text-[#2DD4BF]">CLASS-5A</strong>
+              Register or sign in on the left to save your points, streaks, and badges.
             </p>
           </div>
 
-          <!-- Motivational Achievement Badges -->
-          <div class="grid grid-cols-3 gap-3 text-center">
-            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-2xs">
-              <div class="text-2xl mb-1">🌟</div>
-              <div class="font-black text-sm text-[#3B2A1A] dark:text-[#F3EBDD]" id="stat-stories-read">3</div>
-              <div class="text-[10px] text-[#8C7A6B] dark:text-[#A89F91]">Stories Read</div>
+          <!-- Level Progress Bar -->
+          <div class="p-4 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] space-y-2">
+            <div class="flex items-center justify-between text-xs font-bold">
+              <span id="student-progress-label" class="text-[#3B2A1A] dark:text-[#F3EBDD]">Progress to Silver Reader</span>
+              <span id="student-progress-pts" class="text-[#D97706]">0 / 100 pts</span>
             </div>
-
-            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-2xs">
-              <div class="text-2xl mb-1">🎯</div>
-              <div class="font-black text-sm text-[#3B2A1A] dark:text-[#F3EBDD]" id="stat-quiz-score">100%</div>
-              <div class="text-[10px] text-[#8C7A6B] dark:text-[#A89F91]">Quiz Accuracy</div>
+            <div class="w-full h-3 rounded-full bg-[#FFF8EC] dark:bg-[#151426] overflow-hidden border border-[#EEDFC8] dark:border-[#383659]">
+              <div id="student-progress-bar" class="h-full bg-linear-to-r from-[#D97706] to-[#0F766E] transition-all duration-500" style="width: 0%"></div>
             </div>
+          </div>
 
-            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-2xs">
-              <div class="text-2xl mb-1">🏅</div>
-              <div class="font-black text-sm text-[#3B2A1A] dark:text-[#F3EBDD]" id="stat-stars">5 ★</div>
-              <div class="text-[10px] text-[#8C7A6B] dark:text-[#A89F91]">Gold Stars</div>
+          <!-- Core Stats Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">
+              <div class="text-xl mb-0.5">⭐</div>
+              <div class="font-black text-base text-[#D97706]" id="stat-total-points">0</div>
+              <div class="text-[10px] text-[#8C7A6B]">{ct.totalPoints}</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">
+              <div class="text-xl mb-0.5">🔥</div>
+              <div class="font-black text-base text-[#3B2A1A] dark:text-[#F3EBDD]" id="stat-streak">0</div>
+              <div class="text-[10px] text-[#8C7A6B]">{ct.currentStreak}</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">
+              <div class="text-xl mb-0.5">📖</div>
+              <div class="font-black text-base text-[#3B2A1A] dark:text-[#F3EBDD]" id="stat-stories-read">0</div>
+              <div class="text-[10px] text-[#8C7A6B]">Stories / Listened: <span id="stat-stories-listened">0</span></div>
+            </div>
+            <div class="p-3 rounded-2xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">
+              <div class="text-xl mb-0.5">🎯</div>
+              <div class="font-black text-base text-[#0F766E] dark:text-[#2DD4BF]" id="stat-quiz-score">0%</div>
+              <div class="text-[10px] text-[#8C7A6B]">Quiz Accuracy</div>
+            </div>
+          </div>
+
+          <!-- 6 Badges Showcase -->
+          <div class="space-y-2">
+            <div class="text-xs font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">{ct.badgesEarned}</div>
+            <div id="student-badges-grid" class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center text-[10px]">
+              <div data-badge="first_story" class="badge-tile opacity-40 p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">🌱<div class="font-bold mt-0.5">First Story</div></div>
+              <div data-badge="streak_5" class="badge-tile opacity-40 p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">🔥<div class="font-bold mt-0.5">5-Day Streak</div></div>
+              <div data-badge="quiz_champion" class="badge-tile opacity-40 p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">🏆<div class="font-bold mt-0.5">Quiz Champ</div></div>
+              <div data-badge="listener_10" class="badge-tile opacity-40 p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">🎧<div class="font-bold mt-0.5">Listener</div></div>
+              <div data-badge="world_explorer" class="badge-tile opacity-40 p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">🌍<div class="font-bold mt-0.5">Explorer</div></div>
+              <div data-badge="language_star" class="badge-tile opacity-40 p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">🌟<div class="font-bold mt-0.5">Lang Star</div></div>
+            </div>
+          </div>
+
+          <!-- My Ranks Across 6 Levels -->
+          <div class="space-y-2">
+            <div class="text-xs font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">{ct.myRanks}</div>
+            <div id="student-ranks-grid" class="grid grid-cols-3 sm:grid-cols-6 gap-2 text-center text-[11px]">
+              <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">Class</div><div class="font-black" id="rank-val-class">—</div></div>
+              <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">School</div><div class="font-black" id="rank-val-school">—</div></div>
+              <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">District</div><div class="font-black" id="rank-val-district">—</div></div>
+              <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">State</div><div class="font-black" id="rank-val-state">—</div></div>
+              <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">Nation</div><div class="font-black" id="rank-val-national">—</div></div>
+              <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">World</div><div class="font-black" id="rank-val-international">—</div></div>
             </div>
           </div>
         </div>
-
       </div>
 
       <!-- Assigned Schedule Story List for Student -->
@@ -400,542 +473,845 @@ const sampleStories = allStories.slice(0, 40).map(s => ({
         <div class="flex items-center justify-between border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-3">
           <div class="flex items-center gap-2">
             <span class="text-xl">📚</span>
-            <h3 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Your Scheduled Stories to Learn</h3>
+            <h3 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Your Assigned Stories</h3>
           </div>
-          <span class="text-xs text-[#0F766E] dark:text-[#2DD4BF] font-bold">Read &bull; Learn Words &bull; Attend Quiz</span>
+          <span class="text-xs text-[#0F766E] dark:text-[#2DD4BF] font-bold">Listen (+5) &bull; Quiz (+10/q) &bull; Perfect (+10)</span>
         </div>
-
-        <div id="student-scheduled-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <!-- Injected via JS -->
-        </div>
+        <div id="student-scheduled-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
       </div>
-
     </div>
 
-    <!-- PANEL 3: STUDENT LEARNING & QUIZ RESULTS TABLE -->
-    <div id="panel-results" class="classroom-panel hidden space-y-6">
-      
+    <!-- PANEL 3: 6-LEVEL LEADERBOARDS TAB -->
+    <div id="panel-leaderboards" class="classroom-panel hidden space-y-6">
       <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-6">
         
-        <!-- Results Table Header & Controls -->
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-4">
-          <div>
-            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0F766E] uppercase tracking-wider">
-              <span>📊</span> Assessment &amp; Evaluation Ledger
-            </div>
-            <h2 class="text-xl font-black text-[#3B2A1A] dark:text-[#F3EBDD] mt-0.5">
-              Student Learning &amp; Quiz Results
-            </h2>
+        <!-- Controls: 6 Levels + 3 Time Views + Grade Band -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-4">
+          <div class="flex flex-wrap gap-1.5" id="lb-level-pills">
+            <button type="button" class="lb-level-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#0F766E] text-white" data-level="class">{ct.levelClass}</button>
+            <button type="button" class="lb-level-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#FFF8EC] dark:bg-[#151426] text-[#6B5644] dark:text-[#C8BFAF]" data-level="school">{ct.levelSchool}</button>
+            <button type="button" class="lb-level-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#FFF8EC] dark:bg-[#151426] text-[#6B5644] dark:text-[#C8BFAF]" data-level="district">{ct.levelDistrict}</button>
+            <button type="button" class="lb-level-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#FFF8EC] dark:bg-[#151426] text-[#6B5644] dark:text-[#C8BFAF]" data-level="state">{ct.levelState}</button>
+            <button type="button" class="lb-level-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#FFF8EC] dark:bg-[#151426] text-[#6B5644] dark:text-[#C8BFAF]" data-level="national">{ct.levelNational}</button>
+            <button type="button" class="lb-level-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-[#FFF8EC] dark:bg-[#151426] text-[#6B5644] dark:text-[#C8BFAF]" data-level="international">{ct.levelInternational}</button>
           </div>
 
-          <div class="flex items-center gap-2.5 flex-wrap">
-            <!-- Filter by Class -->
-            <select
-              id="filter-results-class"
-              class="px-3 py-1.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] text-xs font-semibold"
-            >
-              <option value="ALL">All Classrooms</option>
-              <option value="CLASS-5A">CLASS-5A</option>
-              <option value="CLASS-6L">CLASS-6L</option>
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <div class="inline-flex p-1 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659]">
+              <button type="button" class="lb-period-btn px-2.5 py-1 rounded-lg font-bold bg-[#D97706] text-white" data-period="week">{ct.thisWeek}</button>
+              <button type="button" class="lb-period-btn px-2.5 py-1 rounded-lg font-bold text-[#6B5644] dark:text-[#C8BFAF]" data-period="month">{ct.thisMonth}</button>
+              <button type="button" class="lb-period-btn px-2.5 py-1 rounded-lg font-bold text-[#6B5644] dark:text-[#C8BFAF]" data-period="all">{ct.allTime}</button>
+            </div>
+            <select id="lb-grade-band" class="px-3 py-1.5 rounded-xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] font-bold">
+              <option value="ALL">All Grade Bands</option>
+              <option value="1-2">Grades 1–2</option>
+              <option value="3-5">Grades 3–5</option>
+              <option value="6-8">Grades 6–8</option>
+              <option value="9-12">Grades 9–12</option>
             </select>
+          </div>
+        </div>
 
-            <!-- Export to CSV -->
-            <button
-              type="button"
-              id="btn-export-csv"
-              class="px-3.5 py-1.5 rounded-xl border border-[#0F766E] text-[#0F766E] dark:text-[#2DD4BF] hover:bg-[#0F766E]/10 font-bold text-xs transition-all flex items-center gap-1"
-            >
-              <span>📥</span> Export CSV
+        <!-- Blocked / Privacy Notice -->
+        <div id="lb-blocked-banner" class="hidden p-5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 text-xs font-semibold text-amber-900 dark:text-amber-200"></div>
+
+        <!-- My Personal Standing Banner -->
+        <div id="lb-my-standing" class="hidden p-4 rounded-2xl bg-linear-to-r from-emerald-50 to-teal-50 dark:from-emerald-950/40 dark:to-teal-950/40 border border-emerald-200 dark:border-emerald-800 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-[11px] font-bold uppercase text-emerald-700 dark:text-emerald-400">Your Standing</div>
+            <div id="lb-my-standing-text" class="text-sm font-black text-[#3B2A1A] dark:text-[#F3EBDD]"></div>
+          </div>
+          <span id="lb-my-percentile-pill" class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-bold"></span>
+        </div>
+
+        <!-- Individual Top 10 & Group vs Group -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="space-y-3">
+            <h3 class="text-sm font-black text-[#3B2A1A] dark:text-[#F3EBDD] flex items-center gap-2">
+              <span>🏅</span> Top 10 Readers (Privacy-Safe Nicknames)
+            </h3>
+            <div class="overflow-x-auto rounded-2xl border border-[#EEDFC8] dark:border-[#383659]">
+              <table class="w-full text-left text-xs">
+                <thead>
+                  <tr class="bg-[#FFF8EC] dark:bg-[#151426] text-[#8C7A6B]">
+                    <th class="p-3">#</th>
+                    <th class="p-3">Nickname</th>
+                    <th class="p-3">Code</th>
+                    <th class="p-3">Level</th>
+                    <th class="p-3 text-right">Points</th>
+                  </tr>
+                </thead>
+                <tbody id="lb-individual-body" class="divide-y divide-[#EEDFC8]/50 dark:divide-[#383659]/50"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h3 id="lb-group-title" class="text-sm font-black text-[#3B2A1A] dark:text-[#F3EBDD] flex items-center gap-2">
+              <span>🏫</span> Group Leaderboard (Average Points)
+            </h3>
+            <div class="overflow-x-auto rounded-2xl border border-[#EEDFC8] dark:border-[#383659]">
+              <table class="w-full text-left text-xs">
+                <thead>
+                  <tr class="bg-[#FFF8EC] dark:bg-[#151426] text-[#8C7A6B]">
+                    <th class="p-3">#</th>
+                    <th class="p-3">Group</th>
+                    <th class="p-3 text-center">Active</th>
+                    <th class="p-3 text-right">Avg Pts</th>
+                  </tr>
+                </thead>
+                <tbody id="lb-group-body" class="divide-y divide-[#EEDFC8]/50 dark:divide-[#383659]/50"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extra Boards: Most Improved, Longest Streak, Most Listened -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] space-y-2">
+            <h4 class="text-xs font-black text-[#D97706]">📈 Most Improved This Week</h4>
+            <ul id="lb-extra-improved" class="space-y-1.5 text-xs"></ul>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] space-y-2">
+            <h4 class="text-xs font-black text-[#0F766E] dark:text-[#2DD4BF]">🔥 Longest Streak</h4>
+            <ul id="lb-extra-streak" class="space-y-1.5 text-xs"></ul>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] space-y-2">
+            <h4 class="text-xs font-black text-indigo-600 dark:text-indigo-400">🎧 Most Stories Listened</h4>
+            <ul id="lb-extra-listened" class="space-y-1.5 text-xs"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 4: TEACHER / ADMIN SPREADSHEET -->
+    <div id="panel-results" class="classroom-panel hidden space-y-6">
+      <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-6">
+        
+        <!-- Password Gate -->
+        <form id="admin-unlock-form" class="p-5 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] grid grid-cols-1 sm:grid-cols-4 gap-3 items-end text-xs">
+          <div>
+            <label class="block font-bold mb-1">Role</label>
+            <select id="admin-role-select" class="w-full p-2.5 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]">
+              <option value="teacher">Teacher (Own Class)</option>
+              <option value="school_admin">School Admin (Own School)</option>
+              <option value="super_admin">Super Admin (All Data)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-bold mb-1">Class / School Code (if scoped)</label>
+            <input type="text" id="admin-scope-input" placeholder="e.g. CLASS-5A or S0001" class="w-full p-2.5 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] font-mono uppercase" />
+          </div>
+          <div>
+            <label class="block font-bold mb-1">Password</label>
+            <input type="password" id="admin-pass-input" required placeholder="Enter teacher/admin password" class="w-full p-2.5 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]" />
+          </div>
+          <button type="submit" class="py-2.5 px-4 rounded-xl bg-[#0F766E] hover:bg-[#0D655E] text-white font-bold">
+            🔓 Unlock Spreadsheet
+          </button>
+        </form>
+
+        <!-- Spreadsheet Content (shown after unlock) -->
+        <div id="admin-spreadsheet-content" class="hidden space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">Student Success Spreadsheet</h2>
+              <p id="spreadsheet-count-label" class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">0 students</p>
+            </div>
+            <button type="button" id="btn-export-csv" class="px-4 py-2 rounded-xl bg-[#0F766E] text-white font-bold text-xs flex items-center gap-1.5">
+              <span>📥</span> {ct.exportCsv}
             </button>
           </div>
-        </div>
 
-        <!-- Clean Novatool-Inspired Results Table -->
-        <div class="overflow-x-auto rounded-2xl border border-[#EEDFC8] dark:border-[#383659]">
-          <table class="w-full text-left border-collapse text-xs">
-            <thead>
-              <tr class="bg-[#FFF8EC] dark:bg-[#151426] text-[#8C7A6B] dark:text-[#A89F91] border-b border-[#EEDFC8] dark:border-[#383659]">
-                <th class="p-3.5 font-bold">Student Name</th>
-                <th class="p-3.5 font-bold">Class Code</th>
-                <th class="p-3.5 font-bold">Story Title</th>
-                <th class="p-3.5 font-bold text-center">Score</th>
-                <th class="p-3.5 font-bold">Date &amp; Time</th>
-                <th class="p-3.5 font-bold text-right">Status</th>
-              </tr>
-            </thead>
-            <tbody id="results-table-body" class="divide-y divide-[#EEDFC8]/60 dark:divide-[#383659]/60 font-medium">
-              <!-- Dynamically populated from localStorage -->
-            </tbody>
-          </table>
-        </div>
+          <div class="overflow-x-auto rounded-2xl border border-[#EEDFC8] dark:border-[#383659]">
+            <table class="w-full text-left border-collapse text-[11px] whitespace-nowrap">
+              <thead>
+                <tr class="bg-[#FFF8EC] dark:bg-[#151426] text-[#8C7A6B] border-b border-[#EEDFC8] dark:border-[#383659]">
+                  <th class="p-2.5 font-bold">Name</th>
+                  <th class="p-2.5 font-bold">Reg No</th>
+                  <th class="p-2.5 font-bold">Class</th>
+                  <th class="p-2.5 font-bold">School</th>
+                  <th class="p-2.5 font-bold">Place</th>
+                  <th class="p-2.5 font-bold">District</th>
+                  <th class="p-2.5 font-bold">State</th>
+                  <th class="p-2.5 font-bold">Nation</th>
+                  <th class="p-2.5 font-bold">Registered</th>
+                  <th class="p-2.5 font-bold">Read</th>
+                  <th class="p-2.5 font-bold">Listened</th>
+                  <th class="p-2.5 font-bold">Quizzes</th>
+                  <th class="p-2.5 font-bold">Correct</th>
+                  <th class="p-2.5 font-bold">Accuracy</th>
+                  <th class="p-2.5 font-bold">Points</th>
+                  <th class="p-2.5 font-bold">Streak</th>
+                  <th class="p-2.5 font-bold">Level</th>
+                  <th class="p-2.5 font-bold">Badges</th>
+                  <th class="p-2.5 font-bold">Ranks (C/S/D/St/N/W)</th>
+                  <th class="p-2.5 font-bold">Success Status</th>
+                  <th class="p-2.5 font-bold">Last Active</th>
+                  <th class="p-2.5 font-bold">Action</th>
+                </tr>
+              </thead>
+              <tbody id="spreadsheet-body" class="divide-y divide-[#EEDFC8]/50 dark:divide-[#383659]/50"></tbody>
+            </table>
+          </div>
 
-        <div class="flex items-center justify-between text-xs text-[#8C7A6B] dark:text-[#A89F91] pt-2">
-          <span id="results-count-label">Showing results</span>
-          <button
-            type="button"
-            id="btn-clear-results"
-            class="text-red-500 hover:text-red-700 text-xs"
-          >
-            Reset Test Ledger
-          </button>
-        </div>
+          <!-- Flagged Attempts Review -->
+          <div id="flagged-review-section" class="space-y-2">
+            <h3 class="text-sm font-black text-[#3B2A1A] dark:text-[#F3EBDD]">🛡️ Flagged Activity Review</h3>
+            <div id="flagged-list" class="space-y-2 text-xs"></div>
+          </div>
 
+          <!-- Super Admin Thresholds Config -->
+          <form id="thresholds-form" class="hidden p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] space-y-3 text-xs">
+            <h3 class="font-black text-[#3B2A1A] dark:text-[#F3EBDD]">⚙️ Configurable Success Status &amp; Group Thresholds (Super Admin)</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+              <div><label class="block font-bold mb-1">Excellent Min %</label><input type="number" id="th-excellent" class="w-full p-2 rounded-lg border" /></div>
+              <div><label class="block font-bold mb-1">Good Min %</label><input type="number" id="th-good" class="w-full p-2 rounded-lg border" /></div>
+              <div><label class="block font-bold mb-1">Needs Support &lt; %</label><input type="number" id="th-support" class="w-full p-2 rounded-lg border" /></div>
+              <div><label class="block font-bold mb-1">Active Days</label><input type="number" id="th-days" class="w-full p-2 rounded-lg border" /></div>
+              <div><label class="block font-bold mb-1">Min Group Active</label><input type="number" id="th-mingroup" class="w-full p-2 rounded-lg border" /></div>
+            </div>
+            <button type="submit" class="px-4 py-2 rounded-xl bg-[#D97706] text-white font-bold">Save Thresholds</button>
+          </form>
+        </div>
       </div>
+    </div>
 
+    <!-- Printable Reader of the Week Certificate Modal -->
+    <div id="certificate-modal" class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+      <div class="bg-white text-[#3B2A1A] max-w-xl w-full p-8 rounded-3xl border-8 border-double border-[#D97706] text-center space-y-4 shadow-2xl">
+        <div class="text-4xl">🏅 📖 🌟</div>
+        <h2 class="text-2xl font-black font-display uppercase tracking-wider text-[#0F766E]">Reader of the Week</h2>
+        <p class="text-sm text-[#6B5644]">This certificate is proudly presented to</p>
+        <div id="cert-student-name" class="text-3xl font-black text-[#D97706] border-b-2 border-[#EEDFC8] pb-2">Student Name</div>
+        <p id="cert-details" class="text-xs text-[#6B5644]"></p>
+        <div class="pt-4 flex items-center justify-center gap-3 print:hidden">
+          <button type="button" id="btn-cert-print" class="px-5 py-2 rounded-xl bg-[#0F766E] text-white font-bold text-xs">🖨️ Print / Save PDF</button>
+          <button type="button" id="btn-cert-close" class="px-5 py-2 rounded-xl border border-[#EEDFC8] font-bold text-xs">Close</button>
+        </div>
+      </div>
     </div>
 
   </div>
 </BaseLayout>
 
 <script is:inline>
-  (function initClassroomPortal() {
-    // Automatically switch to school mode when visiting classroom
-    document.documentElement.setAttribute('data-mode', 'school');
-    localStorage.setItem('dailytale_user_mode', 'school');
+(function initClassroomPortal() {
+  document.documentElement.setAttribute('data-mode', 'school');
+  localStorage.setItem('dailytale_user_mode', 'school');
 
-    // 1. Tab Navigation Controller
-    const tabs = document.querySelectorAll('.classroom-tab-btn');
-    const panels = document.querySelectorAll('.classroom-panel');
+  // 1. Tab Navigation
+  const tabs = document.querySelectorAll('.classroom-tab-btn');
+  const panels = document.querySelectorAll('.classroom-panel');
 
-    tabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        const targetId = tab.getAttribute('data-target');
-        
-        // Update tabs styling
-        tabs.forEach(t => {
-          t.classList.remove('bg-[#0F766E]', 'text-white', 'shadow-xs');
-          t.classList.add('text-[#6B5644]', 'dark:text-[#C8BFAF]');
-        });
-        tab.classList.add('bg-[#0F766E]', 'text-white', 'shadow-xs');
-        tab.classList.remove('text-[#6B5644]', 'dark:text-[#C8BFAF]');
-
-        // Update panels visibility
-        panels.forEach(p => p.classList.add('hidden'));
-        const activePanel = document.getElementById(targetId);
-        if (activePanel) activePanel.classList.remove('hidden');
-      });
+  function activateTab(targetId) {
+    tabs.forEach(t => {
+      const active = t.getAttribute('data-target') === targetId;
+      t.classList.toggle('bg-[#0F766E]', active);
+      t.classList.toggle('text-white', active);
+      t.classList.toggle('shadow-xs', active);
+      t.classList.toggle('text-[#6B5644]', !active);
+      t.classList.toggle('dark:text-[#C8BFAF]', !active);
     });
+    panels.forEach(p => p.classList.toggle('hidden', p.id !== targetId));
+    if (targetId === 'panel-leaderboards') loadLeaderboard();
+  }
 
-    // 2. Default Seed Classrooms if none exist
-    const defaultClasses = [
-      { id: '1', name: 'Grade 5 - Alpha', subject: 'Moral Values & World Folklore', teacher: 'Dr. S. Edward Packiaraj', code: 'CLASS-5A' },
-      { id: '2', name: 'Grade 6 - Literature', subject: 'Tamil Heritage Stories & Aesop', teacher: 'Mrs. Malar', code: 'CLASS-6L' }
-    ];
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => activateTab(tab.getAttribute('data-target')));
+  });
 
-    function getClassrooms() {
-      try {
-        const stored = localStorage.getItem('dailytale_classrooms');
-        if (stored) return JSON.parse(stored);
-      } catch(e) {}
-      localStorage.setItem('dailytale_classrooms', JSON.stringify(defaultClasses));
-      return defaultClasses;
+  if (window.location.hash === '#leaderboards') activateTab('panel-leaderboards');
+  else if (window.location.hash === '#student') activateTab('panel-student');
+
+  // 2. Load Schools & Classrooms from Server
+  let currentStudent = null;
+  try {
+    currentStudent = JSON.parse(localStorage.getItem('dailytale_student_v2') || 'null');
+  } catch {}
+
+  async function loadClassroomMeta() {
+    try {
+      const res = await fetch('/api/classroom/manage?action=all');
+      const data = await res.json();
+      if (!data.success) return;
+
+      renderClassrooms(data.classrooms || []);
+      renderAssignments(data.assignments || []);
+      populateSchoolDropdown(data.schools || []);
+    } catch (e) {
+      console.warn('Classroom meta load fallback', e);
+    }
+  }
+
+  function populateSchoolDropdown(schools) {
+    const sel = document.getElementById('reg-school-select');
+    if (!sel) return;
+    const opts = schools
+      .filter(s => !s.is_home_learners)
+      .map(s => `<option value="${s.name}">${s.name} (${s.place})</option>`)
+      .join('');
+    sel.innerHTML = opts + `<option value="__HOME__">Home Learners (No School / Independent)</option><option value="__NEW__">+ Add New School</option>`;
+  }
+
+  const schoolSel = document.getElementById('reg-school-select');
+  const schoolCustom = document.getElementById('reg-school-custom');
+  if (schoolSel && schoolCustom) {
+    schoolSel.addEventListener('change', () => {
+      schoolCustom.classList.toggle('hidden', schoolSel.value !== '__NEW__');
+      schoolCustom.required = schoolSel.value === '__NEW__';
+    });
+  }
+
+  function renderClassrooms(list) {
+    const container = document.getElementById('classrooms-cards-container');
+    const select = document.getElementById('schedule-class-select');
+    if (select) {
+      select.innerHTML = list.length
+        ? list.map(c => `<option value="${c.code}">${c.code} — ${c.class_name}</option>`).join('')
+        : `<option value="CLASS-5A">CLASS-5A</option>`;
+    }
+    if (!container) return;
+    if (!list.length) {
+      container.innerHTML = `<div class="p-4 text-xs text-[#8C7A6B] col-span-2">No classrooms yet. Create one on the left!</div>`;
+      return;
     }
 
-    function saveClassrooms(classes) {
-      localStorage.setItem('dailytale_classrooms', JSON.stringify(classes));
-      renderClassrooms();
-    }
-
-    function renderClassrooms() {
-      const list = getClassrooms();
-      const container = document.getElementById('classrooms-cards-container');
-      const select = document.getElementById('schedule-class-select');
-      const filterSelect = document.getElementById('filter-results-class');
-
-      if (container) {
-        container.innerHTML = list.map(c => `
-          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] flex flex-col justify-between space-y-3">
-            <div>
-              <div class="flex items-center justify-between">
-                <span class="px-2.5 py-0.5 rounded-md bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] font-mono font-black text-xs">
-                  ${c.code}
-                </span>
-                <button type="button" class="copy-code-btn text-xs text-[#D97706] hover:underline" data-code="${c.code}">
-                  Copy Code
-                </button>
-              </div>
-              <h4 class="font-black text-sm text-[#3B2A1A] dark:text-[#F3EBDD] mt-2">${c.name}</h4>
-              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">${c.subject || 'Stories'}</p>
-              <p class="text-[11px] text-[#8C7A6B] dark:text-[#A89F91] mt-1">Teacher: ${c.teacher}</p>
-            </div>
-            <div class="flex items-center justify-between text-xs pt-2 border-t border-[#EEDFC8]/60 dark:border-[#383659]/60">
-              <button type="button" class="btn-share-class text-emerald-600 dark:text-emerald-400 font-bold" data-code="${c.code}" data-name="${c.name}">
-                💬 Share Class Code
-              </button>
+    container.innerHTML = list.map(c => {
+      let vis = { class: true, school: true, district: false, state: false, national: false, international: false };
+      try { if (c.visible_levels_json) vis = { ...vis, ...JSON.parse(c.visible_levels_json) }; } catch {}
+      const levels = ['class', 'school', 'district', 'state', 'national', 'international'];
+      return `
+        <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-0.5 rounded-md bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] font-mono font-black text-xs">${c.code}</span>
+            <span class="text-[10px] text-[#8C7A6B]">Band ${c.grade_band || '3-5'}</span>
+          </div>
+          <div>
+            <h4 class="font-black text-sm text-[#3B2A1A] dark:text-[#F3EBDD]">${c.class_name}</h4>
+            <p class="text-[11px] text-[#6B5644] dark:text-[#C8BFAF]">${c.school_name || ''} &bull; ${c.teacher_name}</p>
+          </div>
+          <div class="pt-2 border-t border-[#EEDFC8]/60 dark:border-[#383659]/60">
+            <div class="text-[10px] font-bold text-[#8C7A6B] mb-1.5">Visible Leaderboards:</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${levels.map(lv => `
+                <label class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] text-[10px] cursor-pointer">
+                  <input type="checkbox" class="vis-toggle" data-code="${c.code}" data-level="${lv}" ${vis[lv] ? 'checked' : ''} />
+                  <span class="capitalize">${lv}</span>
+                </label>
+              `).join('')}
             </div>
           </div>
-        `).join('');
+        </div>
+      `;
+    }).join('');
 
-        // Copy Code handler
-        container.querySelectorAll('.copy-code-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            const code = btn.getAttribute('data-code');
-            navigator.clipboard.writeText(code).then(() => {
-              btn.textContent = 'Copied!';
-              setTimeout(() => { btn.textContent = 'Copy Code'; }, 2000);
-            });
-          });
+    container.querySelectorAll('.vis-toggle').forEach(chk => {
+      chk.addEventListener('change', async () => {
+        const code = chk.getAttribute('data-code');
+        const allForCode = Array.from(container.querySelectorAll(`.vis-toggle[data-code="${code}"]`));
+        const visibleLevels = {};
+        allForCode.forEach(el => { visibleLevels[el.getAttribute('data-level')] = el.checked; });
+        await fetch('/api/classroom/manage', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ action: 'update_visibility', classroomCode: code, visibleLevels })
         });
-
-        // Share via WhatsApp
-        container.querySelectorAll('.btn-share-class').forEach(btn => {
-          btn.addEventListener('click', () => {
-            const code = btn.getAttribute('data-code');
-            const name = btn.getAttribute('data-name');
-            const url = `https://api.whatsapp.com/send?text=${encodeURIComponent(`🏫 Join our Daily Tale Classroom: *${name}*\nClass Code: *${code}*\nAccess here: ${window.location.origin}/${document.documentElement.lang || 'en'}/classroom/`)}`;
-            window.open(url, '_blank');
-          });
-        });
-      }
-
-      if (select) {
-        select.innerHTML = list.map(c => `<option value="${c.code}">${c.code} — ${c.name}</option>`).join('');
-      }
-
-      if (filterSelect) {
-        filterSelect.innerHTML = `<option value="ALL">All Classrooms</option>` + list.map(c => `<option value="${c.code}">${c.code}</option>`).join('');
-      }
-    }
-
-    renderClassrooms();
-
-    // Create Classroom Submit Form
-    const createClassForm = document.getElementById('create-class-form');
-    if (createClassForm) {
-      createClassForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('new-class-name').value.trim();
-        const subject = document.getElementById('new-class-subject').value.trim();
-        const teacher = document.getElementById('new-class-teacher').value.trim();
-        const code = document.getElementById('new-class-code').value.trim().toUpperCase();
-
-        const classes = getClassrooms();
-        classes.unshift({
-          id: Date.now().toString(),
-          name,
-          subject,
-          teacher,
-          code
-        });
-        saveClassrooms(classes);
-        createClassForm.reset();
-        alert(`Classroom "${name}" (Code: ${code}) created successfully!`);
       });
+    });
+  }
+
+  function renderAssignments(list) {
+    const tbody = document.getElementById('schedule-table-body');
+    const badge = document.getElementById('schedule-count-badge');
+    if (badge) badge.textContent = `${list.length} scheduled`;
+    if (tbody) {
+      tbody.innerHTML = list.length
+        ? list.map(s => `
+          <tr>
+            <td class="p-3 font-bold">${s.scheduled_date}</td>
+            <td class="p-3"><span class="px-2 py-0.5 rounded font-mono font-bold bg-[#0F766E]/15 text-[#0F766E]">${s.classroom_code}</span></td>
+            <td class="p-3 font-semibold"><a href="${s.story_url}?class=${s.classroom_code}" class="hover:text-[#D97706] hover:underline">${s.story_title}</a></td>
+            <td class="p-3"><a href="https://api.whatsapp.com/send?text=${encodeURIComponent(`Read ${s.story_title}: ${window.location.origin}${s.story_url}?class=${s.classroom_code}`)}" target="_blank" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white font-bold">💬 Share</a></td>
+          </tr>`).join('')
+        : `<tr><td colspan="4" class="p-6 text-center text-[#8C7A6B]">No stories assigned yet.</td></tr>`;
     }
 
-    // Auto generate code button
-    const genCodeBtn = document.getElementById('btn-gen-code');
-    if (genCodeBtn) {
-      genCodeBtn.addEventListener('click', () => {
-        const rand = Math.floor(100 + Math.random() * 900);
-        document.getElementById('new-class-code').value = `CLASS-${rand}`;
-      });
-    }
-
-    // 3. Story Schedule Preparation
-    const defaultSchedules = [
-      {
-        id: 's1',
-        classCode: 'CLASS-5A',
-        storyTitle: 'The Fox and the Grapes',
-        storyUrl: `/${document.documentElement.lang || 'en'}/aesop-s-fables/aesops-fables-1-the-fox-and-the-grapes/`,
-        date: new Date().toISOString().split('T')[0]
-      },
-      {
-        id: 's2',
-        classCode: 'CLASS-5A',
-        storyTitle: 'The Tortoise and the Hare',
-        storyUrl: `/${document.documentElement.lang || 'en'}/aesop-s-fables/aesops-fables-2-the-tortoise-and-the-hare/`,
-        date: new Date(Date.now() + 86400000).toISOString().split('T')[0]
-      }
-    ];
-
-    function getSchedules() {
-      try {
-        const stored = localStorage.getItem('dailytale_schedules');
-        if (stored) return JSON.parse(stored);
-      } catch(e) {}
-      localStorage.setItem('dailytale_schedules', JSON.stringify(defaultSchedules));
-      return defaultSchedules;
-    }
-
-    function saveSchedules(schedules) {
-      localStorage.setItem('dailytale_schedules', JSON.stringify(schedules));
-      renderSchedules();
-      renderStudentScheduledList();
-    }
-
-    function renderSchedules() {
-      const schedules = getSchedules();
-      const tbody = document.getElementById('schedule-table-body');
-      const badge = document.getElementById('schedule-count-badge');
-
-      if (badge) badge.textContent = `${schedules.length} scheduled`;
-
-      if (tbody) {
-        if (schedules.length === 0) {
-          tbody.innerHTML = `<tr><td colspan="4" class="p-6 text-center text-[#8C7A6B]">No stories scheduled yet. Add one above!</td></tr>`;
-          return;
-        }
-
-        tbody.innerHTML = schedules.map(s => `
-          <tr class="hover:bg-[#FFF8EC]/60 dark:hover:bg-[#151426]/60">
-            <td class="p-3 text-[#3B2A1A] dark:text-[#F3EBDD] font-bold whitespace-nowrap">${s.date}</td>
-            <td class="p-3"><span class="px-2 py-0.5 rounded font-mono font-bold bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF]">${s.classCode}</span></td>
-            <td class="p-3 font-semibold text-[#3B2A1A] dark:text-[#F3EBDD]">
-              <a href="${s.storyUrl}?class=${s.classCode}" class="hover:text-[#D97706] hover:underline">${s.storyTitle}</a>
-            </td>
-            <td class="p-3 whitespace-nowrap space-x-2">
-              <button
-                type="button"
-                class="btn-copy-story-link px-2.5 py-1 rounded-lg border border-[#0F766E] text-[#0F766E] dark:text-[#2DD4BF] hover:bg-[#0F766E]/10 font-bold"
-                data-url="${window.location.origin}${s.storyUrl}?class=${s.classCode}"
-              >
-                📋 Copy Link
-              </button>
-              <a
-                href="https://api.whatsapp.com/send?text=${encodeURIComponent(`📚 Today's Classroom Assignment (${s.classCode}):\n*${s.storyTitle}*\nRead & complete quiz: ${window.location.origin}${s.storyUrl}?class=${s.classCode}`)}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold inline-flex items-center gap-1"
-              >
-                💬 WhatsApp
-              </a>
-            </td>
-          </tr>
-        `).join('');
-
-        tbody.querySelectorAll('.btn-copy-story-link').forEach(btn => {
-          btn.addEventListener('click', () => {
-            const url = btn.getAttribute('data-url');
-            navigator.clipboard.writeText(url).then(() => {
-              btn.textContent = 'Copied!';
-              setTimeout(() => { btn.textContent = '📋 Copy Link'; }, 2000);
-            });
-          });
-        });
-      }
-    }
-
-    renderSchedules();
-
-    // Create Schedule Form Submit
-    const createScheduleForm = document.getElementById('create-schedule-form');
-    const scheduleDateInput = document.getElementById('schedule-date-input');
-    if (scheduleDateInput) {
-      scheduleDateInput.value = new Date().toISOString().split('T')[0];
-    }
-
-    if (createScheduleForm) {
-      createScheduleForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const classCode = document.getElementById('schedule-class-select').value;
-        const storySelect = document.getElementById('schedule-story-select');
-        const selectedOption = storySelect.options[storySelect.selectedIndex];
-        const storyTitle = selectedOption.getAttribute('data-title');
-        const storyUrl = selectedOption.getAttribute('data-url');
-        const date = document.getElementById('schedule-date-input').value;
-
-        const schedules = getSchedules();
-        schedules.unshift({
-          id: Date.now().toString(),
-          classCode,
-          storyTitle,
-          storyUrl,
-          date
-        });
-        saveSchedules(schedules);
-        alert(`Story "${storyTitle}" scheduled for ${classCode} on ${date}!`);
-      });
-    }
-
-    // 4. Student Registration & Personal Dashboard
-    function getCurrentStudent() {
-      try {
-        const s = localStorage.getItem('dailytale_current_student');
-        if (s) return JSON.parse(s);
-      } catch(e) {}
-      return { name: 'Kavitha', classCode: 'CLASS-5A' };
-    }
-
-    function syncStudentUI() {
-      const student = getCurrentStudent();
-      const greeting = document.getElementById('student-greeting');
-      const classInfo = document.getElementById('student-class-info');
-      const nameInput = document.getElementById('student-name-input');
-      const codeInput = document.getElementById('student-class-code-input');
-
-      if (greeting) greeting.textContent = `Welcome, ${student.name}! 🌟`;
-      if (classInfo) classInfo.innerHTML = `Enrolled in Classroom: <strong class="text-[#0F766E] dark:text-[#2DD4BF]">${student.classCode}</strong>`;
-      if (nameInput) nameInput.value = student.name;
-      if (codeInput) codeInput.value = student.classCode;
-
-      renderStudentScheduledList();
-    }
-
-    function renderStudentScheduledList() {
-      const student = getCurrentStudent();
-      const schedules = getSchedules().filter(s => s.classCode === student.classCode);
-      const container = document.getElementById('student-scheduled-list');
-
-      if (container) {
-        if (schedules.length === 0) {
-          container.innerHTML = `<div class="p-6 text-center text-[#8C7A6B] col-span-2">No stories scheduled for your class code (${student.classCode}) yet. Check back soon!</div>`;
-          return;
-        }
-
-        container.innerHTML = schedules.map(s => `
+    const stuList = document.getElementById('student-scheduled-list');
+    if (stuList) {
+      const myCode = currentStudent?.classroomCode;
+      const filtered = myCode ? list.filter(a => a.classroom_code === myCode) : list.slice(0, 6);
+      stuList.innerHTML = filtered.length
+        ? filtered.map(s => `
           <div class="p-5 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8] dark:border-[#383659] flex flex-col justify-between space-y-3">
             <div>
               <div class="flex items-center justify-between text-xs">
-                <span class="font-bold text-[#D97706]">Scheduled for: ${s.date}</span>
-                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold">Today's Task</span>
+                <span class="font-bold text-[#D97706]">Date: ${s.scheduled_date}</span>
+                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-700 font-bold">${s.classroom_code}</span>
               </div>
-              <h4 class="font-black text-base text-[#3B2A1A] dark:text-[#F3EBDD] mt-1">${s.storyTitle}</h4>
-              <p class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">Read the story text, review the vocabulary words, and attend the comprehension quiz challenge.</p>
+              <h4 class="font-black text-base text-[#3B2A1A] dark:text-[#F3EBDD] mt-1">${s.story_title}</h4>
             </div>
-            <div class="pt-2 border-t border-[#EEDFC8]/60 dark:border-[#383659]/60 flex items-center justify-between">
-              <a
-                href="${s.storyUrl}?class=${s.classCode}"
-                class="px-4 py-2 rounded-xl bg-[#0F766E] hover:bg-[#0D655E] text-white font-bold text-xs transition-all flex items-center gap-1.5"
-              >
-                <span>📖</span> Read &amp; Take Quiz →
-              </a>
-            </div>
-          </div>
-        `).join('');
-      }
+            <a href="${s.story_url}?class=${s.classroom_code}" class="px-4 py-2 rounded-xl bg-[#0F766E] text-white font-bold text-xs text-center">📖 Read, Listen &amp; Take Quiz →</a>
+          </div>`).join('')
+        : `<div class="p-6 text-center text-[#8C7A6B] col-span-2">No stories assigned to your classroom yet.</div>`;
     }
+  }
 
-    syncStudentUI();
-
-    const studentForm = document.getElementById('student-register-form');
-    if (studentForm) {
-      studentForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const name = document.getElementById('student-name-input').value.trim();
-        const classCode = document.getElementById('student-class-code-input').value.trim().toUpperCase();
-
-        const student = { name, classCode };
-        localStorage.setItem('dailytale_current_student', JSON.stringify(student));
-        syncStudentUI();
-        alert(`Welcome to Daily Tale Classroom, ${name}! Your assigned stories are ready below.`);
+  // Create Classroom submit
+  const createClassForm = document.getElementById('create-class-form');
+  if (createClassForm) {
+    createClassForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const payload = {
+        action: 'create_classroom',
+        className: document.getElementById('new-class-name').value.trim(),
+        gradeBand: document.getElementById('new-class-band').value,
+        schoolName: document.getElementById('new-class-school').value.trim(),
+        district: document.getElementById('new-class-district').value.trim(),
+        state: document.getElementById('new-class-state').value.trim(),
+        nation: document.getElementById('new-class-nation').value.trim(),
+        teacherName: document.getElementById('new-class-teacher').value.trim(),
+        subject: document.getElementById('new-class-subject').value.trim(),
+        code: document.getElementById('new-class-code').value.trim().toUpperCase(),
+      };
+      const res = await fetch('/api/classroom/manage', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
       });
-    }
-
-    const switchStudentBtn = document.getElementById('btn-switch-student');
-    if (switchStudentBtn) {
-      switchStudentBtn.addEventListener('click', () => {
-        const newName = prompt('Enter student name:');
-        if (newName) {
-          const student = getCurrentStudent();
-          student.name = newName.trim();
-          localStorage.setItem('dailytale_current_student', JSON.stringify(student));
-          syncStudentUI();
-        }
-      });
-    }
-
-    // 5. Quiz Results Table & Ledger
-    const defaultResults = [
-      { id: 'r1', studentName: 'Ananya Sharma', classCode: 'CLASS-5A', storyTitle: 'The Fox and the Grapes', score: '3/3 (100%)', scoreNum: 100, date: 'Nov 5, 2026, 07:15 PM', status: 'Distinction' },
-      { id: 'r2', studentName: 'Kavitha R.', classCode: 'CLASS-5A', storyTitle: 'The Fox and the Grapes', score: '3/3 (100%)', scoreNum: 100, date: 'Nov 5, 2026, 06:40 PM', status: 'Distinction' },
-      { id: 'r3', studentName: 'Rahul Verma', classCode: 'CLASS-5A', storyTitle: 'The Tortoise and the Hare', score: '2/3 (66%)', scoreNum: 66, date: 'Nov 5, 2026, 05:20 PM', status: 'Passed' },
-      { id: 'r4', studentName: 'David Sundaram', classCode: 'CLASS-6L', storyTitle: 'The Ant and the Grasshopper', score: '3/3 (100%)', scoreNum: 100, date: 'Nov 5, 2026, 04:10 PM', status: 'Distinction' }
-    ];
-
-    function getResults() {
-      try {
-        const stored = localStorage.getItem('dailytale_classroom_results');
-        if (stored) return JSON.parse(stored);
-      } catch(e) {}
-      localStorage.setItem('dailytale_classroom_results', JSON.stringify(defaultResults));
-      return defaultResults;
-    }
-
-    function renderResultsTable() {
-      const results = getResults();
-      const filter = document.getElementById('filter-results-class')?.value || 'ALL';
-      const filtered = filter === 'ALL' ? results : results.filter(r => r.classCode === filter);
-      const tbody = document.getElementById('results-table-body');
-      const countLabel = document.getElementById('results-count-label');
-
-      if (countLabel) countLabel.textContent = `Showing ${filtered.length} submissions`;
-
-      if (tbody) {
-        if (filtered.length === 0) {
-          tbody.innerHTML = `<tr><td colspan="6" class="p-8 text-center text-[#8C7A6B]">No quiz submissions recorded yet for ${filter}.</td></tr>`;
-          return;
-        }
-
-        tbody.innerHTML = filtered.map(r => {
-          const isDistinction = (r.scoreNum || 100) >= 70;
-          return `
-            <tr class="hover:bg-[#FFF8EC]/60 dark:hover:bg-[#151426]/60 transition-colors">
-              <td class="p-3.5">
-                <div class="flex items-center gap-2.5">
-                  <div class="w-7 h-7 rounded-full bg-[#0F766E]/15 text-[#0F766E] dark:text-[#2DD4BF] font-black flex items-center justify-center text-xs">
-                    ${r.studentName.charAt(0)}
-                  </div>
-                  <span class="font-bold text-[#3B2A1A] dark:text-[#F3EBDD]">${r.studentName}</span>
-                </div>
-              </td>
-              <td class="p-3.5">
-                <span class="px-2 py-0.5 rounded font-mono font-bold bg-[#EEDFC8]/60 dark:bg-[#383659]/60 text-[#3B2A1A] dark:text-[#F3EBDD] text-[11px]">
-                  ${r.classCode}
-                </span>
-              </td>
-              <td class="p-3.5 font-semibold text-[#3B2A1A] dark:text-[#F3EBDD]">${r.storyTitle}</td>
-              <td class="p-3.5 text-center">
-                <span class="px-2.5 py-1 rounded-full font-bold text-xs ${isDistinction ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300' : 'bg-amber-500/15 text-amber-700 dark:text-amber-300'}">
-                  ${r.score}
-                </span>
-              </td>
-              <td class="p-3.5 text-[#8C7A6B] dark:text-[#A89F91] whitespace-nowrap text-[11px]">${r.date}</td>
-              <td class="p-3.5 text-right">
-                <span class="inline-flex items-center gap-1 font-bold ${isDistinction ? 'text-emerald-600 dark:text-emerald-400' : 'text-blue-600 dark:text-blue-400'}">
-                  ${isDistinction ? '🎯 Distinction' : '✅ Completed'}
-                </span>
-              </td>
-            </tr>
-          `;
-        }).join('');
+      const data = await res.json();
+      if (data.success) {
+        createClassForm.reset();
+        await loadClassroomMeta();
+        alert(`Classroom ${data.classroom.code} created!`);
+      } else {
+        alert(data.error || 'Could not create classroom');
       }
-    }
+    });
+  }
 
-    renderResultsTable();
+  const genCodeBtn = document.getElementById('btn-gen-code');
+  if (genCodeBtn) {
+    genCodeBtn.addEventListener('click', () => {
+      document.getElementById('new-class-code').value = `CLASS-${Math.floor(100 + Math.random() * 900)}`;
+    });
+  }
 
-    const filterSelect = document.getElementById('filter-results-class');
-    if (filterSelect) {
-      filterSelect.addEventListener('change', renderResultsTable);
-    }
+  const scheduleDateInput = document.getElementById('schedule-date-input');
+  if (scheduleDateInput) scheduleDateInput.value = new Date().toISOString().split('T')[0];
 
-    // Export to CSV button
-    const exportBtn = document.getElementById('btn-export-csv');
-    if (exportBtn) {
-      exportBtn.addEventListener('click', () => {
-        const results = getResults();
-        let csv = 'Student Name,Class Code,Story Title,Score,Date,Status\n';
-        results.forEach(r => {
-          csv += `"${r.studentName}","${r.classCode}","${r.storyTitle}","${r.score}","${r.date}","${r.status}"\n`;
+  const createScheduleForm = document.getElementById('create-schedule-form');
+  if (createScheduleForm) {
+    createScheduleForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const sel = document.getElementById('schedule-story-select');
+      const opt = sel.options[sel.selectedIndex];
+      const res = await fetch('/api/classroom/manage', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'assign_story',
+          classroomCode: document.getElementById('schedule-class-select').value,
+          storyId: sel.value,
+          storyTitle: opt.getAttribute('data-title'),
+          storyUrl: opt.getAttribute('data-url'),
+          collection: opt.getAttribute('data-col'),
+          scheduledDate: document.getElementById('schedule-date-input').value,
+        })
+      });
+      const data = await res.json();
+      if (data.success) await loadClassroomMeta();
+      else alert(data.error || 'Failed to assign story');
+    });
+  }
+
+  // 3. Student Sub-tabs, Registration & Sign-In
+  const subReg = document.getElementById('subtab-register');
+  const subSign = document.getElementById('subtab-signin');
+  const formReg = document.getElementById('student-register-form');
+  const formSign = document.getElementById('student-signin-form');
+
+  function showStudentSubtab(mode) {
+    const isReg = mode === 'register';
+    formReg.classList.toggle('hidden', !isReg);
+    formSign.classList.toggle('hidden', isReg);
+    subReg.classList.toggle('bg-[#D97706]', isReg);
+    subReg.classList.toggle('text-white', isReg);
+    subSign.classList.toggle('bg-[#D97706]', !isReg);
+    subSign.classList.toggle('text-white', !isReg);
+  }
+  if (subReg && subSign) {
+    subReg.addEventListener('click', () => showStudentSubtab('register'));
+    subSign.addEventListener('click', () => showStudentSubtab('signin'));
+  }
+
+  function renderStudentDashboard(stu) {
+    currentStudent = stu;
+    localStorage.setItem('dailytale_student_v2', JSON.stringify(stu));
+    localStorage.setItem('dailytale_current_student', JSON.stringify({ name: stu.fullName, classCode: stu.classroomCode || stu.shortCode }));
+
+    document.getElementById('student-greeting').textContent = `Welcome, ${stu.nickname}! 🌟`;
+    document.getElementById('student-reg-badge').textContent = `${stu.registerNumber} (${stu.shortCode})`;
+    document.getElementById('student-class-info').textContent = `${stu.fullName} • Class ${stu.className} • ${stu.schoolName}, ${stu.districtName}, ${stu.stateName}`;
+
+    const st = stu.stats || {};
+    const lv = st.level || { name: 'Bronze Reader', emoji: '🥉', progressPct: 0, nextLevelName: 'Silver Reader', nextLevelPoints: 100 };
+    document.getElementById('student-level-pill').textContent = `${lv.emoji} ${lv.name}`;
+    document.getElementById('student-progress-label').textContent = lv.nextLevelName ? `Progress to ${lv.nextLevelName}` : 'Maximum Level Reached!';
+    document.getElementById('student-progress-pts').textContent = lv.nextLevelPoints ? `${st.totalPoints || 0} / ${lv.nextLevelPoints} pts` : `${st.totalPoints || 0} pts`;
+    document.getElementById('student-progress-bar').style.width = `${lv.progressPct || 0}%`;
+
+    document.getElementById('stat-total-points').textContent = st.totalPoints || 0;
+    document.getElementById('stat-streak').textContent = st.currentStreak || 0;
+    document.getElementById('stat-stories-read').textContent = st.storiesRead || 0;
+    document.getElementById('stat-stories-listened').textContent = st.storiesListened || 0;
+    document.getElementById('stat-quiz-score').textContent = `${st.accuracyPct || 0}%`;
+
+    const earnedKeys = new Set((st.badges || []).map(b => b.badge_key));
+    document.querySelectorAll('.badge-tile').forEach(tile => {
+      const k = tile.getAttribute('data-badge');
+      tile.classList.toggle('opacity-40', !earnedKeys.has(k));
+      tile.classList.toggle('border-[#D97706]', earnedKeys.has(k));
+    });
+
+    const ranks = st.ranks || {};
+    ['class', 'school', 'district', 'state', 'national', 'international'].forEach(lvKey => {
+      const el = document.getElementById(`rank-val-${lvKey}`);
+      if (el && ranks[lvKey]) el.textContent = `#${ranks[lvKey].rank} (Top ${ranks[lvKey].topPct}%)`;
+    });
+
+    document.getElementById('btn-print-certificate').classList.remove('hidden');
+    document.getElementById('btn-delete-my-data').classList.remove('hidden');
+  }
+
+  if (currentStudent?.id) {
+    fetch(`/api/student/register?student_id=${encodeURIComponent(currentStudent.id)}`)
+      .then(r => r.json())
+      .then(d => { if (d.success && d.student) renderStudentDashboard(d.student); })
+      .catch(() => renderStudentDashboard(currentStudent));
+  }
+
+  if (formReg) {
+    formReg.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const box = document.getElementById('reg-feedback-box');
+      const schoolVal = schoolSel.value;
+      const isHome = schoolVal === '__HOME__';
+      const schoolName = isHome ? 'Home Learners' : (schoolVal === '__NEW__' ? schoolCustom.value.trim() : schoolVal);
+
+      const res = await fetch('/api/student/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          fullName: document.getElementById('reg-full-name').value.trim(),
+          className: document.getElementById('reg-class-name').value.trim(),
+          gradeBand: document.getElementById('reg-grade-band').value,
+          school: schoolName,
+          isHomeLearner: isHome,
+          place: document.getElementById('reg-place').value.trim(),
+          district: document.getElementById('reg-district').value.trim(),
+          state: document.getElementById('reg-state').value.trim(),
+          nation: document.getElementById('reg-nation').value,
+          nickname: document.getElementById('reg-nickname').value.trim(),
+          classroomCode: document.getElementById('reg-class-code').value.trim(),
+          ageUnder13: document.getElementById('reg-under13').checked,
+          parentConsent: document.getElementById('reg-consent').checked,
+        })
+      });
+      const data = await res.json();
+      box.classList.remove('hidden');
+      if (data.success) {
+        box.className = 'p-3 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-300';
+        box.textContent = data.message;
+        renderStudentDashboard(data.student);
+      } else if (data.duplicate) {
+        box.className = 'p-3 rounded-xl text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-300';
+        box.innerHTML = `${data.error} <button type="button" id="btn-switch-to-signin" class="underline font-bold ml-1">Sign in now →</button>`;
+        document.getElementById('btn-switch-to-signin')?.addEventListener('click', () => {
+          showStudentSubtab('signin');
+          document.getElementById('signin-reg-input').value = data.existingShortCode || '';
         });
-        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
-        const link = document.createElement('a');
-        link.href = URL.createObjectURL(blob);
-        link.download = `DailyTale_Classroom_Quiz_Results_${new Date().toISOString().split('T')[0]}.csv`;
-        link.click();
+      } else {
+        box.className = 'p-3 rounded-xl text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-300';
+        box.textContent = data.error || 'Registration failed.';
+      }
+    });
+  }
+
+  if (formSign) {
+    formSign.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const box = document.getElementById('signin-feedback-box');
+      const regNo = document.getElementById('signin-reg-input').value.trim();
+      const res = await fetch(`/api/student/register?register_number=${encodeURIComponent(regNo)}`);
+      const data = await res.json();
+      box.classList.remove('hidden');
+      if (data.success) {
+        box.className = 'p-3 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-800';
+        box.textContent = `Signed in as ${data.student.nickname} (${data.student.registerNumber})`;
+        renderStudentDashboard(data.student);
+      } else {
+        box.className = 'p-3 rounded-xl text-xs font-semibold bg-amber-50 text-amber-900';
+        box.textContent = data.error || 'Not found';
+      }
+    });
+  }
+
+  document.getElementById('btn-delete-my-data')?.addEventListener('click', async () => {
+    if (!currentStudent) return;
+    if (!confirm('Are you sure you want to permanently delete your student profile and points?')) return;
+    const res = await fetch('/api/student/delete', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ studentId: currentStudent.id, registerNumber: currentStudent.registerNumber })
+    });
+    const data = await res.json();
+    if (data.success) {
+      localStorage.removeItem('dailytale_student_v2');
+      currentStudent = null;
+      alert(data.message);
+      window.location.reload();
+    }
+  });
+
+  const certModal = document.getElementById('certificate-modal');
+  document.getElementById('btn-print-certificate')?.addEventListener('click', () => {
+    if (!currentStudent) return;
+    document.getElementById('cert-student-name').textContent = `${currentStudent.fullName} (${currentStudent.shortCode})`;
+    document.getElementById('cert-details').textContent = `${currentStudent.schoolName} • ${currentStudent.stats?.totalPoints || 0} Points • ${currentStudent.stats?.level?.name || 'Bronze Reader'}`;
+    certModal.classList.remove('hidden');
+  });
+  document.getElementById('btn-cert-close')?.addEventListener('click', () => certModal.classList.add('hidden'));
+  document.getElementById('btn-cert-print')?.addEventListener('click', () => window.print());
+
+  // 4. Leaderboards Controller
+  let lbLevel = 'class';
+  let lbPeriod = 'week';
+
+  document.querySelectorAll('.lb-level-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      lbLevel = btn.getAttribute('data-level');
+      document.querySelectorAll('.lb-level-btn').forEach(b => {
+        const active = b.getAttribute('data-level') === lbLevel;
+        b.classList.toggle('bg-[#0F766E]', active);
+        b.classList.toggle('text-white', active);
+        b.classList.toggle('bg-[#FFF8EC]', !active);
       });
+      loadLeaderboard();
+    });
+  });
+
+  document.querySelectorAll('.lb-period-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      lbPeriod = btn.getAttribute('data-period');
+      document.querySelectorAll('.lb-period-btn').forEach(b => {
+        const active = b.getAttribute('data-period') === lbPeriod;
+        b.classList.toggle('bg-[#D97706]', active);
+        b.classList.toggle('text-white', active);
+      });
+      loadLeaderboard();
+    });
+  });
+
+  document.getElementById('lb-grade-band')?.addEventListener('change', loadLeaderboard);
+
+  async function loadLeaderboard() {
+    const band = document.getElementById('lb-grade-band')?.value || 'ALL';
+    const qs = new URLSearchParams({ level: lbLevel, period: lbPeriod, grade_band: band });
+    if (currentStudent?.id) qs.set('student_id', currentStudent.id);
+
+    const res = await fetch(`/api/leaderboards?${qs.toString()}`);
+    const data = await res.json();
+    const blocked = document.getElementById('lb-blocked-banner');
+    if (data.blocked) {
+      blocked.textContent = data.message;
+      blocked.classList.remove('hidden');
+      return;
+    }
+    blocked.classList.add('hidden');
+
+    const myBox = document.getElementById('lb-my-standing');
+    if (data.myStanding) {
+      myBox.classList.remove('hidden');
+      document.getElementById('lb-my-standing-text').textContent = `${data.myStanding.nickname} (${data.myStanding.shortCode}) — Rank #${data.myStanding.rank} of ${data.myStanding.total} (${data.myStanding.points} pts)`;
+      document.getElementById('lb-my-percentile-pill').textContent = data.myStanding.percentileLabel;
+    } else {
+      myBox.classList.add('hidden');
     }
 
-    // Clear Results button
-    const clearBtn = document.getElementById('btn-clear-results');
-    if (clearBtn) {
-      clearBtn.addEventListener('click', () => {
-        if (confirm('Are you sure you want to clear the student test ledger?')) {
-          localStorage.setItem('dailytale_classroom_results', JSON.stringify([]));
-          renderResultsTable();
-        }
-      });
+    const indBody = document.getElementById('lb-individual-body');
+    indBody.innerHTML = (data.individualTop10 || []).length
+      ? data.individualTop10.map(r => `
+        <tr>
+          <td class="p-3 font-black">${r.rank}</td>
+          <td class="p-3 font-bold">${r.nickname}</td>
+          <td class="p-3 font-mono text-[11px]">${r.shortCode}</td>
+          <td class="p-3">${r.levelEmoji} ${r.level}</td>
+          <td class="p-3 text-right font-black text-[#D97706]">${r.points}</td>
+        </tr>`).join('')
+      : `<tr><td colspan="5" class="p-6 text-center text-[#8C7A6B]">No readers in this board yet.</td></tr>`;
+
+    const grpTitle = document.getElementById('lb-group-title');
+    const grpBody = document.getElementById('lb-group-body');
+    grpTitle.textContent = data.groupType ? `🏫 ${data.groupType} (Avg Points, Min ${data.minGroupActiveStudents || 5} Active)` : '🏫 Group Leaderboard (Available at School+ levels)';
+    grpBody.innerHTML = (data.groupBoard || []).length
+      ? data.groupBoard.map(g => `
+        <tr>
+          <td class="p-3 font-black">${g.rank}</td>
+          <td class="p-3 font-bold">${g.groupName}</td>
+          <td class="p-3 text-center">${g.activeStudents}</td>
+          <td class="p-3 text-right font-black text-[#0F766E]">${g.avgPoints}</td>
+        </tr>`).join('')
+      : `<tr><td colspan="4" class="p-6 text-center text-[#8C7A6B]">Groups appear once they have at least ${data.minGroupActiveStudents || 5} active students.</td></tr>`;
+
+    const renderExtra = (elId, items) => {
+      const el = document.getElementById(elId);
+      if (!el) return;
+      el.innerHTML = (items || []).length
+        ? items.map(x => `<li class="flex justify-between"><span>${x.rank}. <strong>${x.nickname}</strong> (${x.shortCode})</span><span class="font-bold">${x.value}</span></li>`).join('')
+        : `<li class="text-[#8C7A6B]">No entries yet</li>`;
+    };
+    renderExtra('lb-extra-improved', data.extraBoards?.mostImproved);
+    renderExtra('lb-extra-streak', data.extraBoards?.longestStreak);
+    renderExtra('lb-extra-listened', data.extraBoards?.mostListened);
+  }
+
+  // 5. Admin / Teacher Spreadsheet
+  let adminCreds = null;
+
+  async function loadSpreadsheet() {
+    if (!adminCreds) return;
+    const res = await fetch('/api/admin/spreadsheet', {
+      headers: {
+        'Authorization': `Bearer ${adminCreds.pass}`,
+        'X-Admin-Role': adminCreds.role,
+        'X-Admin-Scope': adminCreds.scope,
+      }
+    });
+    const data = await res.json();
+    if (!data.success) {
+      alert(data.error || 'Access denied');
+      return;
     }
-  })();
+    document.getElementById('admin-spreadsheet-content').classList.remove('hidden');
+    document.getElementById('spreadsheet-count-label').textContent = `${data.rows.length} students (${data.role})`;
+
+    const tbody = document.getElementById('spreadsheet-body');
+    tbody.innerHTML = data.rows.map(r => `
+      <tr>
+        <td class="p-2.5 font-bold">${r.full_name}</td>
+        <td class="p-2.5 font-mono">${r.register_number}</td>
+        <td class="p-2.5">${r.class_name}</td>
+        <td class="p-2.5">${r.school_name}</td>
+        <td class="p-2.5">${r.place}</td>
+        <td class="p-2.5">${r.district_name}</td>
+        <td class="p-2.5">${r.state_name}</td>
+        <td class="p-2.5">${r.nation_name}</td>
+        <td class="p-2.5">${(r.registered_at || '').slice(0, 10)}</td>
+        <td class="p-2.5">${r.stories_read ?? 0}</td>
+        <td class="p-2.5">${r.stories_listened ?? 0}</td>
+        <td class="p-2.5">${r.quizzes_taken ?? 0}</td>
+        <td class="p-2.5">${r.correct_answers ?? 0}</td>
+        <td class="p-2.5">${Math.round(r.accuracy_pct ?? 0)}%</td>
+        <td class="p-2.5 font-bold text-[#D97706]">${r.total_points ?? 0}</td>
+        <td class="p-2.5">${r.current_streak ?? 0}</td>
+        <td class="p-2.5">${r.level_name}</td>
+        <td class="p-2.5">${r.badges_earned_count ?? 0}</td>
+        <td class="p-2.5 font-mono">${r.rank_class ?? '-'}/${r.rank_school ?? '-'}/${r.rank_district ?? '-'}/${r.rank_state ?? '-'}/${r.rank_nation ?? '-'}/${r.rank_world ?? '-'}</td>
+        <td class="p-2.5 font-bold">${r.success_status}</td>
+        <td class="p-2.5">${(r.last_active || '').slice(0, 10)}</td>
+        <td class="p-2.5"><button type="button" class="btn-del-stu text-red-600 underline" data-id="${r.id}">Remove</button></td>
+      </tr>
+    `).join('');
+
+    tbody.querySelectorAll('.btn-del-stu').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        if (!confirm('Remove this student account and recalculate leaderboards?')) return;
+        const r = await fetch(`/api/admin/spreadsheet?student_id=${encodeURIComponent(btn.getAttribute('data-id'))}`, {
+          method: 'DELETE',
+          headers: { 'Authorization': `Bearer ${adminCreds.pass}`, 'X-Admin-Role': adminCreds.role, 'X-Admin-Scope': adminCreds.scope }
+        });
+        const d = await r.json();
+        if (d.success) loadSpreadsheet();
+        else alert(d.error);
+      });
+    });
+
+    const flList = document.getElementById('flagged-list');
+    flList.innerHTML = (data.flaggedAttempts || []).length
+      ? data.flaggedAttempts.map(f => `
+        <div class="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 flex items-center justify-between gap-2">
+          <span><strong>${f.full_name}</strong> (${f.register_number}) • ${f.story_title} • ${f.flag_reason} (${f.points_awarded} pts held)</span>
+          <div class="flex gap-2">
+            <button type="button" class="btn-rev-flag px-2.5 py-1 rounded bg-emerald-600 text-white font-bold" data-id="${f.id}" data-dec="approve">Approve</button>
+            <button type="button" class="btn-rev-flag px-2.5 py-1 rounded bg-red-600 text-white font-bold" data-id="${f.id}" data-dec="reject">Reject</button>
+          </div>
+        </div>`).join('')
+      : `<div class="text-[#8C7A6B]">No flagged attempts pending review.</div>`;
+
+    flList.querySelectorAll('.btn-rev-flag').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        await fetch('/api/admin/spreadsheet', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${adminCreds.pass}`, 'X-Admin-Role': adminCreds.role, 'X-Admin-Scope': adminCreds.scope },
+          body: JSON.stringify({ action: 'review_attempt', attemptId: btn.getAttribute('data-id'), decision: btn.getAttribute('data-dec') })
+        });
+        loadSpreadsheet();
+      });
+    });
+
+    if (data.role === 'super_admin' && data.thresholds) {
+      const tf = document.getElementById('thresholds-form');
+      tf.classList.remove('hidden');
+      document.getElementById('th-excellent').value = data.thresholds.excellent_min_accuracy;
+      document.getElementById('th-good').value = data.thresholds.good_min_accuracy;
+      document.getElementById('th-support').value = data.thresholds.needs_support_max_accuracy;
+      document.getElementById('th-days').value = data.thresholds.active_days_window;
+      document.getElementById('th-mingroup').value = data.thresholds.min_group_active_students;
+    }
+  }
+
+  document.getElementById('admin-unlock-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    adminCreds = {
+      role: document.getElementById('admin-role-select').value,
+      scope: document.getElementById('admin-scope-input').value.trim(),
+      pass: document.getElementById('admin-pass-input').value,
+    };
+    loadSpreadsheet();
+  });
+
+  document.getElementById('btn-export-csv')?.addEventListener('click', async () => {
+    if (!adminCreds) return;
+    const res = await fetch('/api/admin/spreadsheet?format=csv', {
+      headers: { 'Authorization': `Bearer ${adminCreds.pass}`, 'X-Admin-Role': adminCreds.role, 'X-Admin-Scope': adminCreds.scope }
+    });
+    const blob = await res.blob();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `DailyTale_Student_Success_${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+  });
+
+  document.getElementById('thresholds-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!adminCreds) return;
+    await fetch('/api/admin/spreadsheet', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${adminCreds.pass}`, 'X-Admin-Role': adminCreds.role, 'X-Admin-Scope': adminCreds.scope },
+      body: JSON.stringify({
+        action: 'update_thresholds',
+        excellent_min_accuracy: document.getElementById('th-excellent').value,
+        good_min_accuracy: document.getElementById('th-good').value,
+        needs_support_max_accuracy: document.getElementById('th-support').value,
+        active_days_window: document.getElementById('th-days').value,
+        min_group_active_students: document.getElementById('th-mingroup').value,
+      })
+    });
+    loadSpreadsheet();
+    alert('Thresholds updated!');
+  });
+
+  loadClassroomMeta();
+})();
 </script>

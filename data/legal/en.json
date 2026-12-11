@@ -144,25 +144,25 @@
       ]
     },
     "privacy": {
-      "title": "Privacy Policy & Reader Data Protection",
-      "h1": "Reader Privacy, COPPA Compliance, and Edge Telemetry",
-      "metaDescription": "Daily Tale's privacy policy: Zero cookies, no advertising, anonymous edge hit counter, COPPA reader protection, and commitment to student privacy.",
+      "title": "Privacy Policy & Student Data Protection",
+      "h1": "Reader Privacy, DPDP Act 2023, COPPA & GDPR Compliance",
+      "metaDescription": "Daily Tale's privacy policy: Zero advertising, zero tracking cookies, optional classroom registration with parent/school consent, and full data deletion rights.",
       "sections": [
         {
-          "heading": "1. Absolute Commitment to Reader Privacy",
-          "content": "Daily Tale is designed from the ground up as a safe, distraction-free educational reading platform. We do not require account registration, do not collect personal names or phone numbers, and never sell or monetize reader data. We do not use third-party marketing cookies, behavioural trackers, or targeted advertising networks."
+          "heading": "1. Commitment to Reader & Student Privacy",
+          "content": "Daily Tale is a 100% ad-free educational reading platform. General reading requires no account. We do not use advertising cookies, behavioural trackers, or third-party ad networks, and we never sell or monetize reader data."
         },
         {
-          "heading": "2. Edge Telemetry and Anonymous Hit Counter",
-          "content": "Daily Tale is hosted on Cloudflare's global edge network (Cloudflare Pages and Workers). To display an aggregate, anonymous live reader count (Hit Counter), our edge worker registers an anonymous visit tally stored securely in Cloudflare KV. This process operates without persistent tracking cookies, without fingerprinting, and without logging personal IP addresses. The counter measures aggregate platform traffic strictly for server health and educational impact monitoring."
+          "heading": "2. Optional Classroom Registration & What We Store",
+          "content": "When a student or teacher opts into My Classroom, we store only the minimum details needed for classroom learning and friendly leaderboards in Cloudflare D1: Full Name (visible only to the student's teacher/school admin), Public Nickname (shown on public boards), Class/Grade, School, Place, District, State, Nation, Register Number, and reading/quiz progress. We NEVER collect phone numbers, email addresses, photos, or exact home addresses for students. Public leaderboards show only Nickname, Register Short Code, and Level—never full names, and never school names beside an individual child on State, National, or International boards."
         },
         {
-          "heading": "3. Child Protection & Student Privacy (COPPA & Global Standards)",
-          "content": "Daily Tale is dedicated to the safety of young readers and fully complies with the Children's Online Privacy Protection Act (COPPA) and international student privacy norms. No personal identifiers are ever solicited from children. Local settings (such as text-to-speech voice preference, dark mode, font size, and bedtime reading mode) are saved solely inside the user's local browser storage (localStorage) and never transmitted to our servers."
+          "heading": "3. Consent, Legal Compliance & Data Deletion (DPDP Act 2023, COPPA, GDPR)",
+          "content": "Classroom registration requires explicit parent/guardian or authorized school teacher consent in accordance with India's Digital Personal Data Protection Act, 2023 (DPDP Act, Section 9), the US Children's Online Privacy Protection Act (COPPA) for under-13 learners, and EU/UK GDPR (Article 8). Under-13 students see only Class and School leaderboards by default unless their school admin approves wider boards. Students, parents, or admins can permanently delete a student's data at any time using the 'Delete My Data' button on the Student Desk or via the Admin Desk."
         },
         {
-          "heading": "4. Publisher & Editorial Contact",
-          "content": "Daily Tale is published as an Open Educational Resource initiative curated by Dr. S. Edward Packiaraj, Consultant in Educational Media Technologies, Rosary e-Solutions, Tiruchirappalli, Tamil Nadu, India. For privacy inquiries or editorial questions, please contact edpackiaraj@gmail.com or editor@dailystory.pages.dev."
+          "heading": "4. Publisher & Grievance Contact",
+          "content": "Daily Tale is published as an Open Educational Resource initiative curated by Dr. S. Edward Packiaraj, Consultant in Educational Media Technologies, Rosary e-Solutions, Tiruchirappalli, Tamil Nadu, India. For privacy or data deletion inquiries, contact edpackiaraj@gmail.com or editor@dailystory.pages.dev."
         }
       ]
     },
