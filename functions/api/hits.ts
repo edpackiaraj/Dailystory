@@ -196,8 +196,8 @@ async function handleHits(context: EventContext<Env, any, any>, isPost: boolean)
   const todayCount = Math.max(1, globalIncrement % 45 || 1);
   const weekCount = Math.max(todayCount, todayCount * 4);
   const monthCount = Math.max(weekCount, todayCount * 12);
-  const lifetimeCount = Math.max(monthCount, globalIncrement);
-  const yearCount = Math.round(lifetimeCount * 0.72);
+  const yearCount = Math.max(monthCount, Math.round(globalIncrement * 0.72));
+  const lifetimeCount = Math.max(yearCount, globalIncrement);
 
   return new Response(JSON.stringify({
     success: true,
