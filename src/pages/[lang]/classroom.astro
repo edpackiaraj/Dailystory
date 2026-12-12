@@ -2,6 +2,7 @@
 import brandConfig from '../../../config/brand.json';
 import { getT, getLanguageMeta } from '../../lib/i18n';
 import { getClassroomT } from '../../locales/classroom-i18n';
+import { getHowToUseT } from '../../locales/how-to-use-i18n';
 import { getAllReviewedStories, getStoryUrl } from '../../lib/stories';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
@@ -15,6 +16,7 @@ const { lang } = Astro.params;
 const currentLang = lang || 'en';
 const t = getT(currentLang);
 const ct = getClassroomT(currentLang);
+const ht = getHowToUseT(currentLang);
 const currentLangObj = getLanguageMeta(currentLang);
 
 const allStories = getAllReviewedStories(currentLang);
@@ -464,6 +466,37 @@ const sampleStories = allStories.slice(0, 60).map(s => ({
               <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">Nation</div><div class="font-black" id="rank-val-national">—</div></div>
               <div class="p-2 rounded-xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659]"><div class="text-[10px] text-[#8C7A6B]">World</div><div class="font-black" id="rank-val-international">—</div></div>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick-Reference: Points, 4 Reader Levels & 6 Achievement Badges -->
+      <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#1E1D36] border border-[#EEDFC8] dark:border-[#383659] shadow-xs space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#EEDFC8]/60 dark:border-[#383659]/60 pb-3">
+          <div class="flex items-center gap-2">
+            <span class="text-xl">⭐</span>
+            <h3 class="text-lg font-black text-[#3B2A1A] dark:text-[#F3EBDD]">{ht.s2Title}</h3>
+          </div>
+          <span class="text-xs text-[#6B5644] dark:text-[#C8BFAF]">Home Learners &amp; School Students compete fairly by Grade Band</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-2">
+            <h4 class="font-black text-sm text-[#D97706]">{ht.s2PointsTitle}</h4>
+            <ul class="space-y-1 text-[#6B5644] dark:text-[#C8BFAF]">
+              {ht.s2PointsList.map(item => <li>• {item}</li>)}
+            </ul>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-2">
+            <h4 class="font-black text-sm text-[#0F766E] dark:text-[#2DD4BF]">{ht.s2LevelsTitle}</h4>
+            <ul class="space-y-1 text-[#6B5644] dark:text-[#C8BFAF]">
+              {ht.s2LevelsList.map(item => <li>• {item}</li>)}
+            </ul>
+          </div>
+          <div class="p-4 rounded-2xl bg-[#FFF8EC] dark:bg-[#151426] border border-[#EEDFC8]/70 dark:border-[#383659] space-y-2">
+            <h4 class="font-black text-sm text-indigo-600 dark:text-indigo-400">{ht.s2BadgesTitle}</h4>
+            <ul class="space-y-1 text-[#6B5644] dark:text-[#C8BFAF]">
+              {ht.s2BadgesList.map(item => <li>• {item}</li>)}
+            </ul>
           </div>
         </div>
       </div>

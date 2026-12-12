@@ -40,7 +40,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
 
   if (studentId) {
     studentRow = await env.DB.prepare(
-      `SELECT s.*, sc.name AS school_name, sc.under13_wider_approved,
+      `SELECT s.*, sc.name AS school_name, sc.is_home_learners, sc.under13_wider_approved,
               d.name AS district_name, st.name AS state_name, n.name AS nation_name,
               c.visible_levels_json
        FROM students s
@@ -65,7 +65,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
         if (studentRow.visible_levels_json) vis = { ...vis, ...JSON.parse(studentRow.visible_levels_json) };
       } catch {}
 
-      if (studentRow.age_under_13 && !studentRow.under13_wider_approved && ['district', 'state', 'national', 'international'].includes(level)) {
+      if (studentRow.age_under_13 && !studentRow.is_home_learners && !studentRow.under13_wider_approved && ['district', 'state', 'national', 'international'].includes(level)) {
         blockedReason = 'Wider leaderboards (District, State, National, International) require school-admin approval for under-13 students.';
       } else if (studentRow.classroom_code && vis[level] === false) {
         blockedReason = `Your teacher has currently turned off the ${level} leaderboard for your class.`;
