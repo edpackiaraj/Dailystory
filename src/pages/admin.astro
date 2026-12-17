@@ -1,7 +1,7 @@
 ---
 import brandConfig from '../../config/brand.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getAllReviewedStories } from '../lib/stories';
+import { getAllReviewedStories, getStoryUrl } from '../lib/stories';
 
 const sampleStories = getAllReviewedStories('en');
 ---
@@ -228,7 +228,7 @@ const sampleStories = getAllReviewedStories('en');
                     </span>
                   </td>
                   <td class="p-3">
-                    <a href={`/${s.language}/stories/${s.slug}/`} target="_blank" class="text-amber-600 hover:underline font-bold text-xs">
+                    <a href={getStoryUrl(s, s.language)} target="_blank" class="text-amber-600 hover:underline font-bold text-xs">
                       View Story ↗
                     </a>
                   </td>
