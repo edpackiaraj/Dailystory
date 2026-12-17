@@ -28,11 +28,19 @@ function escapeAttr(str: any): string {
     .replace(/>/g, '&gt;');
 }
 
+const SUPPORTED_LANGS = new Set(['en', 'ta', 'hi', 'zh', 'ml', 'te', 'kn', 'mr', 'ur']);
+
 export const onRequestGet: PagesFunction<Env> = async (context) => {
   try {
     const { request, params, env } = context;
-  const lang = (params.lang as string) || 'en';
+  const lang = (params.lang as string) || '';
   const rawCol = (params.collection as string) || '';
+
+  // Let static assets (e.g. /images/stories/*, /data/collections/*) and static collection
+  // listing pages (/<lang>/collections/<collection>/) pass straight through to Pages assets.
+  if (!SUPPORTED_LANGS.has(lang) || rawCol.toLowerCase() === 'collections') {
+    return context.next();
+  }
 
   // Canonical collection normalization
   let collection = rawCol.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
